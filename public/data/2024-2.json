@@ -1,0 +1,2262 @@
+{
+ "edicao": "2024-2",
+ "rotulo": "2º sem 2024",
+ "exame": "2024-06-30",
+ "simulado": false,
+ "gabaritoRetificado": true,
+ "totalQuestoes": 54,
+ "apoios": {
+  "2024-2-apoio-02-03": {
+   "id": "2024-2-apoio-02-03",
+   "questoes": [
+    2,
+    3
+   ],
+   "texto": "A expressão América Latina está mais associada a questões econômicas e sociais dos países que a compõem do que a um aspecto meramente territorial. Não se trata de um continente, mas, sim, de uma alusão aos 20 países da América colonizados, principalmente, por Espanha e Portugal. Territorialmente, compreende quase toda a América do Sul e Central, mais especificamente: Argentina, Bolívia, Brasil, Chile, Colômbia, Costa Rica, Cuba, El Salvador, Equador, Guatemala, Haiti, Honduras, Nicarágua, Panamá, Paraguai, Peru, República Dominicana, Uruguai e Venezuela. O México, localizado na América do Norte, também a integra. Países como Guiana, Suriname, Jamaica e Belize não a integram.\n\n<small>RODRIGUES, L. S. Topônimos latino-americanos: um estudo etimológico. In: *Revista de Estudos de Linguagem*. Vol. 26, n.º 3. Belo Horizonte: UFMG, pp.1031-1055. Adaptado.</small>",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-2/apoio-02-03.webp"
+   ]
+  },
+  "2024-2-apoio-06-08": {
+   "id": "2024-2-apoio-06-08",
+   "questoes": [
+    6,
+    7,
+    8
+   ],
+   "texto": "O Canal do Panamá é uma construção de aproximadamente 82 km de comprimento, criado para facilitar o comércio marítimo mundial pela ligação dos oceanos Pacífico e Atlântico. O canal permite que os navios evitem a longa rota de, aproximadamente, 19 000 km, que passa pelo Cabo Horn. Essa trajetória ocorre em torno da ponta mais meridional do continente americano, onde ventos fortes, correntes marítimas frias e icebergs fazem dessas águas uma das mais difíceis do mundo para navegação. Durante a realização da obra do canal, devido a uma diferença de nível entre o continente e os oceanos mencionados, foi necessária a construção de diversas eclusas e comportas. Para atravessar esse canal, um navio pode levar entre 6 e 10 horas.\n\nA França iniciou a construção do canal em 1881, e a abandonou em 1889. Entretanto, para alcançar seus interesses geopolíticos e econômicos, os Estados Unidos incentivaram a independência do Panamá em relação à Colômbia. Após esse evento, de 1903 a 1914, os Estados Unidos concluíram a obra e controlaram o canal até 1999, quando a administração foi transferida para o Panamá.\n\n<small>&lt;http://tinyurl.com/ysw4r7b3&gt; Acesso em: 23.01.2024. Adaptado.</small>",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-2/apoio-06-08.webp"
+   ]
+  },
+  "2024-2-apoio-09-11": {
+   "id": "2024-2-apoio-09-11",
+   "questoes": [
+    9,
+    10,
+    11
+   ],
+   "texto": "A Comissão Econômica para a América Latina e o Caribe (CEPAL) apresentou, em seu último relatório anual, as projeções atualizadas para o crescimento do PIB dos países da região da América Latina e do Caribe.\n\nA tabela apresenta essas projeções para alguns dos países dessa região.\n\n| País | Crescimento do PIB (%) — Ano de 2023 | Crescimento do PIB (%) — Ano de 2024 |\n|---|---:|---:|\n| Argentina | −2,5 | −1,0 |\n| Brasil | 3,0 | 1,6 |\n| Costa Rica | 4,9 | 3,8 |\n| El Salvador | 2,3 | 2,0 |\n| Haiti | −1,8 | 1,0 |\n| Jamaica | 2,1 | 1,9 |\n| México | 3,6 | 2,5 |\n| Panamá | 6,1 | 4,2 |\n| Peru | 0,3 | 2,4 |\n| Suriname | 2,0 | 3,0 |\n| Uruguai | 1,0 | 3,2 |\n| Venezuela | 3,0 | 4,0 |\n\n<small>Fonte dos dados: &lt;http://tinyurl.com/3nejy632&gt; Acesso em: 12.01.2024.</small>",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-2/apoio-09-11.webp"
+   ]
+  },
+  "2024-2-apoio-13-14": {
+   "id": "2024-2-apoio-13-14",
+   "questoes": [
+    13,
+    14
+   ],
+   "texto": "**Latin America in 2024**\n\n*Despite mediocre growth, political risk is declining and cautious optimism is increasingly warranted.*\n\nSÃO PAULO – Despite a challenging macroeconomic and geopolitical scenario, 2023 was not a bad year for Latin America. Throughout the past twelve months, a cautiously optimistic outlook among analysts has become increasingly common. Economic growth in 2023 is expected to end up at 2.2 % – somewhat better than the 1.7 % initially projected, but still below the global average of 3.2 %. Most analysts expect growth to decline slightly to 1.9 % this year, too little to decisively overcome the deep-seated public discontent that has been so prevalent across Latin America in recent years.\n\n<small>&lt;https://tinyurl.com/2zpnfdct&gt; Acesso em: 16.01.2024. Adaptado.</small>",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-2/apoio-13-14.webp"
+   ]
+  },
+  "2024-2-apoio-15-18": {
+   "id": "2024-2-apoio-15-18",
+   "questoes": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "texto": "No extremo sul do Chile, foi inaugurada, em 2022, a primeira planta industrial do mundo para produção de combustíveis ecológicos. O processo utiliza dois recursos: o vento e a água, que são abundantes na região.\n\nO vento é responsável pela geração de energia elétrica limpa fornecida à usina. Essa energia é utilizada a fim de realizar a eletrólise da água para obtenção de hidrogênio, substância usada na produção do combustível sintético (denominado *e-fuel*).\n\nUma estação aspira o ar atmosférico e separa o dióxido de carbono dos demais componentes do ar. Por meio de pressurizadores, condensadores e filtros, o CO$_2$ é armazenado no estado líquido. Feito isso, o próximo passo é reagir o CO$_2$ com o hidrogênio, gerando o metanol sintético que, refinado, resulta na gasolina sintética, conforme o esquema.\n\n**PRODUÇÃO DE GASOLINA SINTÉTICA** (ver figura)\n\n- água → H$_2$; ar → (I) → CO$_2$ (líquido)\n- (II) $x\\,\\mathrm{CO_2} + y\\,\\mathrm{H_2} \\rightarrow 1\\,\\mathrm{CH_3OH} + 1\\,\\mathrm{H_2O}$\n- Metanol Sintético (CH$_3$OH) → Gasolina Sintética → Combustão incompleta: CO / Combustão completa: CO$_2$ (reaproveitamento na produção de metanol)\n\n<small>Fonte dos dados: &lt;http://tinyurl.com/2p853jje&gt; Acesso em: 23.01.2024.</small>",
+   "figura": "questoes/2024-2/fig-apoio-15-18.webp",
+   "imagemOriginal": [
+    "questoes/2024-2/apoio-15-18.webp"
+   ]
+  },
+  "2024-2-apoio-26-27": {
+   "id": "2024-2-apoio-26-27",
+   "questoes": [
+    26,
+    27
+   ],
+   "texto": "Leia uma passagem da obra *O Livro dos Abraços*, de Eduardo Galeano, escritor uruguaio que retratou a América Latina entre as décadas de 1970 e 1980.\n\n> A tevê dispara imagens que reproduzem o sistema e as vozes que lhe fazem eco; e não há canto do mundo que ela não alcance. O planeta inteiro é um vasto subúrbio de Dallas. Nós comemos emoções importadas como se fossem salsichas em lata, enquanto os jovens filhos da televisão, treinados para contemplar a vida em vez de fazê-la, sacodem os ombros.\n>\n> Na América Latina, a liberdade de expressão consiste no direito ao resmungo em algum rádio ou em jornais de escassa circulação. Os livros não precisam ser proibidos pela polícia: os preços já os proíbem.",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-2/apoio-26-27.webp"
+   ]
+  },
+  "2024-2-apoio-28-30": {
+   "id": "2024-2-apoio-28-30",
+   "questoes": [
+    28,
+    29,
+    30
+   ],
+   "texto": "Em 1977, o Centro Médico Especializado de Ciudad Juárez adquiriu um equipamento médico para diagnóstico que continha material radioativo. Após seis anos, um técnico de manutenção, inadvertidamente, desmontou parte desse equipamento e extraiu de lá uma peça em cujo interior havia 6 mil grânulos do radioisótopo cobalto-60.\n\nOs grânulos desse radioisótopo são minúsculos e podem ser descritos como cilindros circulares retos que possuem diâmetro e altura com a mesma medida de 1,0 mm. Todavia, mesmo pequenos, esses grânulos representam uma fonte de radioatividade cuja meia vida é estimada em 5 anos.\n\nAparentemente, o objetivo do técnico era vender as peças da unidade de tratamento como sucata. No entanto, a maneira como o dispositivo foi perfurado e transportado fez com que uma quantidade indefinida de grânulos fosse espalhada na caminhonete usada, nos demais veículos comerciais e até em ruas de Ciudad Juárez.\n\nEsse é um dos maiores incidentes nucleares registrado nas Américas.\n\n<small>Fonte dos dados: &lt;http://tinyurl.com/ym4uh6su&gt; e &lt;http://tinyurl.com/bddbw4y6&gt; Acesso em: 10.01.2024. Adaptado.</small>",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-2/apoio-28-30.webp"
+   ]
+  },
+  "2024-2-apoio-34-35": {
+   "id": "2024-2-apoio-34-35",
+   "questoes": [
+    34,
+    35
+   ],
+   "texto": "**Texto I** (figura: mapa desenhado à mão da América do Sul, invertido)\n\n<small>&lt;http://tinyurl.com/uptfzk7z&gt; Acesso em: 16.02.2024.</small>\n\n**Texto II**\n\nEste não é um mapa como os convencionais, **que** costumam ser validados na ciência geográfica pelo emprego de escala, legenda, título ou dados georreferenciados. Também não é uma obra de arte usual, pois visualizamos claramente uma estética ou um contorno que reconhecemos como cartográfico. Por ser tanto um mapa, quanto uma obra de arte, enquadra-se no que é chamado de mapa artístico.\n\nSeu autor, Joaquín Torres-García, publicou-**o** em 1943 para inaugurar um movimento artístico inovador e original, em Montevidéu, **o qual** objetivava ser capaz de igualar a arte aqui desenvolvida à arte de Paris. Entretanto, o artista encontrou dificuldades devido ao gosto predominante nas artes uruguaias de copiar cânones estéticos importados da Europa.\n\nEm sua obra, esse autor exaltava a cultura e os motivos do Uruguai e da América do Sul, combatendo o comportamento que **ele** chamou de “exilados da Europa”. Uma consciência que não era só de Torres-García, como também de outros artistas modernistas da América Latina, incomodados com as principais capitais latinas **que** não se apresentavam como sedes de sua sociedade.\n\n<small>SALES, C.M. “Cartografia, Arte e Visões de Mundo na Reprodução do ‘Mapa Invertido da América do Sul’”. In: Espaço e Cultura, UERJ, RJ, n.39, p. 158. Adaptado.</small>",
+   "figura": "questoes/2024-2/fig-apoio-34-35.webp",
+   "imagemOriginal": [
+    "questoes/2024-2/apoio-34-35.webp"
+   ]
+  },
+  "2024-2-apoio-46-47": {
+   "id": "2024-2-apoio-46-47",
+   "questoes": [
+    46,
+    47
+   ],
+   "texto": "**What´s the Difference Between the Metric and Imperial System?**\n\n*Aug 11, 2021*\n\nWhile most of the world uses the International System of Units, aka the Metric System, Liberia, Myanmar and the United States are the only countries that have not officially adopted the Metric System. The United States has its own system, based on the old British Imperial System of inches and pounds.\n\n**What Is the Metric System?**\n\nThe Metric System, or SI (Système International), is based off this original meter and currently the official system of measurement for almost all countries in Latin America, Asia, Africa, Europe and Oceania. The SI units–fundamental units not based on any other units–are meter, kilogram, second, ampere (electricity), kelvin (although Celsius is a more practical measurement for nonscientific applications), mole (chemistry), and candela (luminous intensity).\n\n**What Is the Imperial System?**\n\nThe British Imperial System was the official system of weights and measures in the United Kingdom from 1824 until they adopted the Metric System in 1965. The Imperial System standardized measurements for units like pound and foot that had different meanings in different places.\n\n<small>&lt;https://tinyurl.com/yc5v9dh7&gt; Acesso em: 16.02.2024. Adaptado.</small>",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-2/apoio-46-47.webp"
+   ]
+  },
+  "2024-2-apoio-49-51": {
+   "id": "2024-2-apoio-49-51",
+   "questoes": [
+    49,
+    50,
+    51
+   ],
+   "texto": "**Huge ancient lost city found in the Amazon**\n\nThe discovery changes what we know about the history of people living in the Amazon. The houses and plazas in the Upano area in eastern Ecuador were connected by an astounding network of roads and canals. The area lies in the shadow of a volcano that created rich local soils but also may have led to the destruction of the society.\n\nWhile we knew about cities in the highlands of South America, like Machu Picchu in Peru, it was believed that people only lived nomadically or in tiny settlements in the Amazon. “This is older than any other site we know in the Amazon. We have a Eurocentric view of civilisation, but this shows we have to change our idea about what is culture and civilisation,” says Prof Stephen Rostain, director of investigation at the National Centre for Scientific Research in France, who led the research.\n\n“It changes the way we see Amazonian cultures. Most people picture small groups, probably naked, living in huts and clearing land – this shows ancient people lived in complicated urban societies,” says co-author Antoine Dorison.\n\nThe city was built around 2,500 years ago, and people lived there for up to 1,000 years, according to archaeologists. A network of straight roads and paths connected many platforms, including one that extended 25 km (16 miles).\n\nDr Dorison said these roads were the most striking part of the research. “The road network is very sophisticated. It extends over a vast distance, everything is connected. And there are right angles, which is very impressive,” he says, explaining that it is much harder to build a straight road than one that fits in with the landscape.\n\nThe societies were clearly well-organised and interconnected and the Upano people living there probably mostly focussed on agriculture.\n\n<small>&lt;https://tinyurl.com/37cbjmbk&gt; Acesso em: 20.01.2024. Adaptado.</small>",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-2/apoio-49-51.webp"
+   ]
+  }
+ },
+ "questoes": [
+  {
+   "id": "2024-2-q01",
+   "edicao": "2024-2",
+   "numero": 1,
+   "disciplina": "História",
+   "topico": "Pré-história",
+   "assunto": "Povoamento da América",
+   "apoioId": null,
+   "enunciado": "**OS CAMINHOS DO SER HUMANO PARA A AMÉRICA** — mapa: *Prováveis rotas do ser humano para a América* (ver figura).\n\n<small>Fonte dos dados: &lt;http://tinyurl.com/yc26bf4v&gt; Acesso em: 07.02.2024.</small>\n\nA leitura do mapa permite concluir, corretamente, que",
+   "figura": "questoes/2024-2/fig-q01.webp",
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-2/q01.webp"
+   ],
+   "alternativas": {
+    "A": "os povoadores da América do Norte tiveram sua origem na Oceania, passaram pela Polinésia e seguiram viagem por mar, utilizando embarcações primitivas.",
+    "B": "os primeiros povoadores da América partiram de um ponto de origem comum e realizaram diferentes rotas em direção aos territórios da atual América Latina.",
+    "C": "a rota dos primeiros habitantes da América se originou na Europa e, desse continente, rumou para a Ásia, de onde foi possível finalizar a travessia por terra.",
+    "D": "os territórios da atual América Latina foram tanto destino quanto origem de parte dos fluxos migratórios pré-históricos.",
+    "E": "a impossibilidade de realizar os percursos por terra forçou o desenvolvimento de viagens marítimas como única forma de alcançar o Continente Americano."
+   },
+   "resposta": "B",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "A questão cobra leitura de mapa histórico: observe de onde partem as setas e para onde elas vão.",
+    "dica2": "Siga as setas a partir da origem comum (África/Ásia) e veja como elas se dividem antes de chegar à América.",
+    "resolucao": "O mapa mostra rotas que saem de uma mesma região do Velho Mundo e se ramificam: uma atravessa o Estreito de Bering (Sibéria → Alasca) e outras seguem pelo Pacífico (Filipinas, Nova Guiné, Polinésia) até a América do Sul. Ou seja, um ponto de origem comum e rotas diferentes rumo ao continente — alternativa **B**.",
+    "porQueErrada": {
+     "A": "O mapa não mostra a Oceania como origem dos povoadores da América do Norte; essa região recebeu a rota terrestre via Bering.",
+     "C": "A Europa não aparece como ponto de partida das rotas; o deslocamento é da África/Ásia para a América.",
+     "D": "As setas só chegam à América Latina; o mapa não mostra fluxos partindo dela.",
+     "E": "Há uma rota terrestre (Sibéria–Alasca); o mar não foi a única forma de chegar."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q02",
+   "edicao": "2024-2",
+   "numero": 2,
+   "disciplina": "Matemática",
+   "topico": "Análise combinatória",
+   "assunto": "Análise combinatória (anagramas)",
+   "apoioId": "2024-2-apoio-02-03",
+   "enunciado": "Assinale a alternativa em que é apresentado um país da América Latina cujo nome tem o maior número de anagramas.",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q02.webp"
+   ],
+   "alternativas": {
+    "A": "Canadá",
+    "B": "Guiana",
+    "C": "Jamaica",
+    "D": "México",
+    "E": "Panamá"
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Dois filtros: o país precisa ser da América Latina (segundo o texto) e ter o maior número de anagramas.",
+    "dica2": "Elimine primeiro quem não é latino-americano pelo texto (Canadá, Guiana, Jamaica). Depois compare México e Panamá: anagramas = $n!$ dividido pelos fatoriais das letras repetidas.",
+    "resolucao": "Pelo texto, Guiana e Jamaica não integram a América Latina, e o Canadá também não. Restam México e Panamá.\n\n- MÉXICO: 6 letras distintas → $6! = 720$.\n- PANAMÁ: 6 letras com A repetido 3 vezes → $\\dfrac{6!}{3!} = 120$.\n\nO maior é México — **D**.",
+    "porQueErrada": {
+     "A": "Canadá não é latino-americano (e tem só $6!/3! = 120$ anagramas).",
+     "B": "O texto diz que a Guiana não integra a América Latina.",
+     "C": "Jamaica teria muitos anagramas ($7!/3! = 840$), mas o texto a exclui da América Latina — é a pegadinha.",
+     "E": "Panamá é latino-americano, mas tem só $6!/3! = 120$ anagramas, menos que México."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q03",
+   "edicao": "2024-2",
+   "numero": 3,
+   "disciplina": "Raciocínio Lógico",
+   "topico": "Conjuntos e diagramas",
+   "assunto": "Conjuntos (operações)",
+   "apoioId": "2024-2-apoio-02-03",
+   "enunciado": "Considere os conjuntos:\n\n- $X = \\{x \\mid x \\text{ é um país da América Latina}\\}$;\n- $Y = \\{y \\mid y \\text{ é um país cujo idioma oficial não é o espanhol}\\}$.\n\nSe um país pertence ao conjunto $C = Y - X$, então, geograficamente, esse país",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q03.webp"
+   ],
+   "alternativas": {
+    "A": "não existe, uma vez que o conjunto C é vazio.",
+    "B": "está localizado na América Latina e o idioma oficial é o espanhol.",
+    "C": "não está localizado na América Latina e o idioma oficial é o espanhol.",
+    "D": "está localizado na América Latina e o idioma oficial não é o espanhol.",
+    "E": "não está localizado na América Latina e o idioma oficial não é o espanhol."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "A questão cobra diferença de conjuntos: $C = Y - X$ são os elementos de Y que não estão em X.",
+    "dica2": "Traduza: estar em Y = idioma oficial não é o espanhol; não estar em X = não ser da América Latina.",
+    "resolucao": "$Y - X$ reúne os países que pertencem a Y e não pertencem a X. Logo, o país tem idioma oficial diferente do espanhol (está em Y) e não fica na América Latina (não está em X). Alternativa **E**.",
+    "porQueErrada": {
+     "A": "C não é vazio: há vários países fora da América Latina cujo idioma não é o espanhol (Canadá, Jamaica...).",
+     "B": "Isso descreve quem está em X e fora de Y — seria $X - Y$.",
+     "C": "Quem não é da América Latina e fala espanhol está fora de Y, então não pertence a C.",
+     "D": "Estar na América Latina significa pertencer a X, e C exclui X."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q04",
+   "edicao": "2024-2",
+   "numero": 4,
+   "disciplina": "Biologia",
+   "topico": "Evolução e classificação",
+   "assunto": "Classificação dos vertebrados",
+   "apoioId": null,
+   "enunciado": "A América Latina é uma região rica em biodiversidade, abrigando uma grande variedade de espécies de mamíferos, como as capivaras (*Hydrochoerus hydrochaeris*), maiores roedores vivos do mundo.\n\nEntre as características que pertencem exclusivamente a classe dos animais citados no texto, destaca-se corretamente a presença de",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q04.webp"
+   ],
+   "alternativas": {
+    "A": "escamas, coração com quatro cavidades e ectotermia.",
+    "B": "escamas, coração com três cavidades e diafragma.",
+    "C": "pelos, coração com três cavidades e diafragma.",
+    "D": "pelos, glândulas mamárias e ectotermia.",
+    "E": "pelos, glândulas mamárias e diafragma."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Capivaras são mamíferos: pense no que só os mamíferos têm.",
+    "dica2": "Teste cada característica: escamas, número de cavidades do coração, endotermia/ectotermia, pelos, glândulas mamárias, diafragma.",
+    "resolucao": "Exclusivos dos mamíferos: pelos, glândulas mamárias e diafragma (músculo que separa tórax e abdome). Eles são endotérmicos e têm coração com quatro cavidades. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "Escamas e ectotermia são de répteis/peixes; mamíferos são endotérmicos.",
+     "B": "Mamíferos não têm escamas e o coração tem quatro cavidades, não três.",
+     "C": "O coração dos mamíferos tem quatro cavidades (três é típico de anfíbios e da maioria dos répteis).",
+     "D": "Mamíferos são endotérmicos, não ectotérmicos."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q05",
+   "edicao": "2024-2",
+   "numero": 5,
+   "disciplina": "História",
+   "topico": "América Latina",
+   "assunto": "Revolução Cubana",
+   "apoioId": null,
+   "enunciado": "Colônia espanhola até o final do século XIX, o país conquistou a independência em 1898, com a intervenção dos Estados Unidos, país do qual passou a ser praticamente um quintal. A influência de empresas estadunidenses ali cresceu consideravelmente ao longo do século XX. A ascensão de Fulgêncio Batista ao poder e a instalação de uma ditadura, que perseguiu opositores e implantou a censura para atender aos interesses estadunidenses, foram responsáveis por iniciar um movimento revolucionário de oposição.\n\nO texto faz referência à",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q05.webp"
+   ],
+   "alternativas": {
+    "A": "Independência do Haiti.",
+    "B": "Revolta de Demerara.",
+    "C": "Revolução Francesa.",
+    "D": "Revolução Cubana.",
+    "E": "Revolução Russa."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Identifique o país pelas pistas: ex-colônia espanhola, independência em 1898 com ajuda dos EUA, ditadura de Fulgêncio Batista.",
+    "dica2": "Fulgêncio Batista governou Cuba e foi derrubado em 1959.",
+    "resolucao": "Cuba tornou-se independente da Espanha em 1898 (Guerra Hispano-Americana), passou à forte influência dos EUA e teve a ditadura de Batista, derrubada pelo movimento liderado por Fidel Castro em 1959: a Revolução Cubana — **D**.",
+    "porQueErrada": {
+     "A": "O Haiti se tornou independente da França em 1804, sem relação com Batista.",
+     "B": "A Revolta de Demerara (1823) foi uma rebelião de escravizados na Guiana britânica.",
+     "C": "A Revolução Francesa (1789) ocorreu na Europa.",
+     "E": "A Revolução Russa (1917) derrubou o czarismo na Rússia."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q06",
+   "edicao": "2024-2",
+   "numero": 6,
+   "disciplina": "Física",
+   "topico": "Hidrostática",
+   "assunto": "Hidrostática",
+   "apoioId": "2024-2-apoio-06-08",
+   "enunciado": "Segundo o texto, é possível afirmar corretamente que a mencionada obra de engenharia atingiu seu propósito por meio de construções de eclusas e comportas, que se baseiam",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q06.webp"
+   ],
+   "alternativas": {
+    "A": "no princípio de Pascal e no conceito da termodinâmica.",
+    "B": "no princípio da Inércia e no conceito de força da gravidade.",
+    "C": "no princípio de Arquimedes e no conceito de vasos comunicantes.",
+    "D": "no princípio da Conservação da Energia e no conceito de momento linear.",
+    "E": "no princípio da Reversibilidade da Luz e no conceito de decomposição luminosa."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Eclusas funcionam enchendo ou esvaziando câmaras de água para o navio subir ou descer de nível.",
+    "dica2": "Pense em dois conceitos de hidrostática: líquidos em recipientes ligados buscam o mesmo nível, e corpos flutuam por causa do empuxo.",
+    "resolucao": "Na eclusa, a câmara é ligada ao trecho de cima ou de baixo e a água se nivela (vasos comunicantes); o navio sobe ou desce porque flutua, sustentado pelo empuxo (princípio de Arquimedes). Alternativa **C**.",
+    "porQueErrada": {
+     "A": "O princípio de Pascal trata da transmissão de pressão (prensa hidráulica); termodinâmica não explica a eclusa.",
+     "B": "Inércia e gravidade não explicam o funcionamento por nivelamento de água.",
+     "D": "Momento linear não tem papel no enchimento das câmaras.",
+     "E": "Reversibilidade da luz e decomposição luminosa são temas de óptica."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q07",
+   "edicao": "2024-2",
+   "numero": 7,
+   "disciplina": "Geografia",
+   "topico": "Geopolítica",
+   "assunto": "Geopolítica e transportes nas Américas",
+   "apoioId": "2024-2-apoio-06-08",
+   "enunciado": "Com base no texto, é correto afirmar que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q07.webp"
+   ],
+   "alternativas": {
+    "A": "a independência colombiana ocorreu em função da pressão estadunidense sobre o Panamá, que não aceitava a construção do Canal na América do Sul.",
+    "B": "a França transferiu a administração do Canal do Panamá para os Estados Unidos em 1999, uma vez que este país assumiu a construção das eclusas, parte mais onerosa que compõe a obra.",
+    "C": "a diferença de nível entre os oceanos Atlântico e Pacífico foi resolvida com a construção de eclusas no oceano Índico, com o intuito de permitir uma travessia sem sobressaltos do Canal do Panamá.",
+    "D": "a construção do Canal do Panamá permitiu que os navios evitassem a rota do Cabo Horn, situado no extremo norte do Canadá, uma região de difícil navegação em função da existência de correntes marítimas frias.",
+    "E": "a utilização do Canal do Panamá reduz a distância percorrida por um navio, que parte do Leste dos Estados Unidos para o Oeste deste mesmo país, em comparação a um navio que faz a mesma ligação, porém contornando o extremo sul do continente americano."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Confira cada afirmação com o texto: datas, quem construiu, onde ficam o canal e o Cabo Horn.",
+    "dica2": "Lembre que o Cabo Horn fica no extremo sul da América do Sul (Chile) e pense em um navio indo da costa leste à costa oeste dos EUA.",
+    "resolucao": "Sem o canal, um navio entre as costas leste e oeste dos EUA precisa contornar o sul do continente (cerca de 19 000 km). O canal encurta muito esse percurso. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "Foi o Panamá que se tornou independente da Colômbia, com incentivo dos EUA.",
+     "B": "Os EUA transferiram o canal ao Panamá em 1999; a França abandonou a obra em 1889.",
+     "C": "As eclusas ficam no próprio canal, entre Atlântico e Pacífico; o Índico não tem relação.",
+     "D": "O Cabo Horn fica no extremo sul do continente americano, não no norte do Canadá."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q08",
+   "edicao": "2024-2",
+   "numero": 8,
+   "disciplina": "Física",
+   "topico": "Cinemática",
+   "assunto": "Cinemática (velocidade média)",
+   "apoioId": "2024-2-apoio-06-08",
+   "enunciado": "Antes da construção do canal, um navio cargueiro, que fosse do ponto Atlântico do Canal do Panamá até o ponto Pacífico desse canal, precisaria passar pelo Cabo Horn, conforme descrito no texto.\n\nSuponha que esse navio conseguisse percorrer o trecho, citado no parágrafo anterior, navegando, sem paradas ou intercorrências, a uma velocidade média de cruzeiro de aproximadamente 20 nós.\n\nAdotando 1 nó como 1,9 km/h, é correto afirmar que o navio faria essa viagem, aproximadamente, em",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q08.webp"
+   ],
+   "alternativas": {
+    "A": "10 horas.",
+    "B": "20 horas.",
+    "C": "50 horas.",
+    "D": "20 dias.",
+    "E": "10 dias."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "É velocidade média: tempo = distância ÷ velocidade. Converta nós para km/h.",
+    "dica2": "A distância contornando o Cabo Horn é cerca de 19 000 km; a velocidade é $20 \\times 1{,}9 = 38$ km/h.",
+    "resolucao": "$\\Delta t = \\dfrac{19\\,000}{38} = 500$ h. Em dias: $500 \\div 24 \\approx 20{,}8$ dias, ou seja, cerca de 20 dias — **D**.",
+    "porQueErrada": {
+     "A": "10 h é o tempo de travessia pelo canal citado no texto, não o percurso pelo Cabo Horn.",
+     "B": "Usou 20 nós como se fossem km/h e ainda errou a ordem de grandeza; o resultado em horas é 500.",
+     "C": "50 h corresponderia a cerca de 1 900 km — dividiu por 10 a mais.",
+     "E": "10 dias seriam 240 h; o valor certo é o dobro."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q09",
+   "edicao": "2024-2",
+   "numero": 9,
+   "disciplina": "Multidisciplinar",
+   "topico": "Estatística",
+   "assunto": "Média aritmética e regionalização da América",
+   "apoioId": "2024-2-apoio-09-11",
+   "enunciado": "Se considerarmos apenas os países dessa lista que fazem parte da América do Sul, podemos calcular a média aritmética referente à projeção do crescimento percentual desses países para o ano de 2024.\n\nAssinale, dentre as alternativas apresentadas, aquela na qual há um país da América do Sul cujo crescimento do PIB, em 2024, é mais próximo de M.",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q09.webp"
+   ],
+   "alternativas": {
+    "A": "Costa Rica",
+    "B": "El Salvador",
+    "C": "Jamaica",
+    "D": "Peru",
+    "E": "Uruguai"
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [
+    "O enunciado original usa “M” sem defini-lo explicitamente (subentende-se a média calculada). Transcrito como está."
+   ],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Primeiro selecione, na tabela, só os países da América do Sul; depois calcule a média das projeções de 2024.",
+    "dica2": "Da América do Sul há: Argentina (−1,0), Brasil (1,6), Peru (2,4), Suriname (3,0), Uruguai (3,2) e Venezuela (4,0).",
+    "resolucao": "$M = \\dfrac{-1{,}0 + 1{,}6 + 2{,}4 + 3{,}0 + 3{,}2 + 4{,}0}{6} = \\dfrac{13{,}2}{6} = 2{,}2$.\n\nEntre as alternativas, os países da América do Sul são Peru (2,4) e Uruguai (3,2). O mais próximo de 2,2 é o Peru — **D**.",
+    "porQueErrada": {
+     "A": "Costa Rica é da América Central, não entra no critério.",
+     "B": "El Salvador é da América Central.",
+     "C": "Jamaica é do Caribe.",
+     "E": "Uruguai é sul-americano, mas 3,2 está mais longe de 2,2 que o 2,4 do Peru."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q10",
+   "edicao": "2024-2",
+   "numero": 10,
+   "disciplina": "Matemática",
+   "topico": "Porcentagem",
+   "assunto": "Porcentagem (aumentos sucessivos)",
+   "apoioId": "2024-2-apoio-09-11",
+   "enunciado": "Considere que o PIB da Venezuela, no ano de 2022, foi estimado em cerca de US\\$ 196 bilhões. Então, de acordo com as previsões da CEPAL, a projeção para o ano de 2024, em bilhões, deve ser próxima de",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q10.webp"
+   ],
+   "alternativas": {
+    "A": "US\\$ 209,96.",
+    "B": "US\\$ 209,57.",
+    "C": "US\\$ 205,67.",
+    "D": "US\\$ 202,86.",
+    "E": "US\\$ 196,70."
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "São dois aumentos percentuais sucessivos: 2023 e 2024 aplicados sobre o PIB de 2022.",
+    "dica2": "Multiplique 196 por $(1 + 0{,}03)$ e depois por $(1 + 0{,}04)$.",
+    "resolucao": "$196 \\times 1{,}03 = 201{,}88$; $201{,}88 \\times 1{,}04 = 209{,}9552 \\approx 209{,}96$ bilhões de dólares — **A**.",
+    "porQueErrada": {
+     "B": "Somar 3% + 4% = 7% de uma vez ignora o efeito composto: $196 \\times 1{,}07 = 209{,}72$; não é o valor certo.",
+     "C": "Corresponde a aplicar só cerca de 4,9%, o crescimento de outro país da tabela.",
+     "D": "Corresponde a aplicar só o crescimento de um dos anos.",
+     "E": "Um aumento ínfimo; esquece de aplicar as taxas."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q11",
+   "edicao": "2024-2",
+   "numero": 11,
+   "disciplina": "Multidisciplinar",
+   "topico": "Leitura de gráficos e tabelas",
+   "assunto": "Leitura de tabelas e regionalização da América",
+   "apoioId": "2024-2-apoio-09-11",
+   "enunciado": "A partir dos dados apresentados no quadro, o país que teve a maior variação percentual no crescimento do PIB, de 2023 a 2024, foi",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q11.webp"
+   ],
+   "alternativas": {
+    "A": "Panamá, localizado na América Central.",
+    "B": "Argentina, localizado na América do Sul.",
+    "C": "México, localizado na América do Norte.",
+    "D": "Brasil, localizado na América do Sul.",
+    "E": "Haiti, localizado na América Central."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "“Variação” é a diferença entre 2024 e 2023 para cada país das alternativas.",
+    "dica2": "Calcule 2024 − 2023: Panamá, Argentina, México, Brasil e Haiti.",
+    "resolucao": "Panamá: $4{,}2 - 6{,}1 = -1{,}9$; Argentina: $-1{,}0 - (-2{,}5) = +1{,}5$; México: $2{,}5 - 3{,}6 = -1{,}1$; Brasil: $1{,}6 - 3{,}0 = -1{,}4$; Haiti: $1{,}0 - (-1{,}8) = +2{,}8$. A maior variação é a do Haiti — **E**.",
+    "porQueErrada": {
+     "A": "O Panamá tem a maior taxa absoluta, mas a variação foi uma queda de 1,9.",
+     "B": "A Argentina variou +1,5, menos que o Haiti.",
+     "C": "O México caiu 1,1.",
+     "D": "O Brasil caiu 1,4."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q12",
+   "edicao": "2024-2",
+   "numero": 12,
+   "disciplina": "Geografia",
+   "topico": "Geopolítica",
+   "assunto": "Geopolítica da América Latina",
+   "apoioId": null,
+   "enunciado": "O termo “república de bananas” foi cunhado pelo escritor estadunidense William Sydney Porter, no conto *O Almirante*, de 1904. A história do conto se passa na Anchuria, país fictício descrito pelo autor como “uma pequena república de bananas”. Acredita-se, porém, que Porter tenha se inspirado em Honduras, onde morava quando escreveu a história.\n\nAté o fim do século XIX e começo do século XX, algumas empresas estadunidenses começaram a fazer plantações de bananas em série e criaram enclaves modernos em repúblicas da América Central. As \"repúblicas de bananas\" eram literalmente os países produtores de bananas e, com isso, dependentes da renda de empresas estadunidenses.\n\nO termo acabou ganhando um significado mais amplo ao migrar para os estudos políticos. A expressão passou a fazer referência a países marcados pela monocultura, dotados de instituições governamentais fracas e corruptas, onde uma ou várias empresas estrangeiras têm o poder de influir nas decisões nacionais.\n\nO que chama a atenção é que os anglo-saxões não aplicam a expressão a países que estejam fora da América Latina.\n\n<small>&lt;http://tinyurl.com/36j5hyn6&gt; Acesso em: 26.01.2024. Adaptado.</small>\n\nDe acordo com o texto, é correto afirmar que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q12.webp"
+   ],
+   "alternativas": {
+    "A": "Honduras exemplifica a expressão “república de bananas” por ser o maior produtor e exportador asiático de bananas, posição assumida desde o final do século XIX.",
+    "B": "a expressão “repúblicas de bananas” refere-se a países latino-americanos monocultores, cuja vida política e econômica sofriam ingerência de empresas estrangeiras.",
+    "C": "William Sydney Porter, presidente dos Estados Unidos no início do século XX, batizou os países da América Central de “república de bananas” para caracterizar o principal produto de exportação desses países.",
+    "D": "os anglo-saxões criaram a denominação “república de bananas” para designar países que não são latino-americanos, que são exportadores de bananas e que sofrem com o imperialismo estadunidense.",
+    "E": "países africanos, governados por empresas estadunidenses, são os principais produtores mundiais de frutas tropicais, pois utilizam tecnologias agrícolas avançadas e, por isso, são chamados de “república de bananas”."
+   },
+   "resposta": "B",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Releia o terceiro parágrafo: ele explica o sentido político da expressão.",
+    "dica2": "Procure a alternativa que junte monocultura, países latino-americanos e influência de empresas estrangeiras.",
+    "resolucao": "O texto diz que “república de bananas” passou a designar países marcados pela monocultura, com instituições fracas, onde empresas estrangeiras influem nas decisões nacionais, e que só é aplicada à América Latina. Alternativa **B**.",
+    "porQueErrada": {
+     "A": "Honduras fica na América Central, não na Ásia.",
+     "C": "Porter era escritor, não presidente dos EUA.",
+     "D": "O texto diz o oposto: a expressão não é aplicada a países fora da América Latina.",
+     "E": "O texto não fala de países africanos."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q13",
+   "edicao": "2024-2",
+   "numero": 13,
+   "disciplina": "Inglês",
+   "topico": "Interpretação de texto em inglês",
+   "assunto": "Interpretação de texto",
+   "apoioId": "2024-2-apoio-13-14",
+   "enunciado": "A partir da leitura do texto, infere-se que, na América Latina,",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q13.webp"
+   ],
+   "alternativas": {
+    "A": "a mediocridade política impedirá o crescimento econômico.",
+    "B": "o crescimento negativo será agravado pelo cenário geopolítico.",
+    "C": "os desafios macroeconômicos contribuirão para um enorme pessimismo.",
+    "D": "há um certo otimismo diante de um crescimento econômico melhor do que o esperado.",
+    "E": "há uma onda bastante otimista indicando crescimento econômico acima da média mundial."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Atenção ao contraste entre os números: crescimento esperado de 1,7% e realizado de 2,2%.",
+    "dica2": "Junte o que o texto diz sobre o clima (“cautiously optimistic outlook”) e sobre o crescimento (“somewhat better than initially projected”).",
+    "resolucao": "O texto afirma que, apesar do cenário difícil, há otimismo cauteloso e que o crescimento de 2023 (2,2%) foi melhor que o projetado (1,7%). Alternativa **D**.",
+    "porQueErrada": {
+     "A": "O texto diz que o risco político está diminuindo, não que a política impedirá o crescimento.",
+     "B": "O crescimento é positivo (2,2% e 1,9%), não negativo.",
+     "C": "Fala-se de otimismo cauteloso, não de pessimismo.",
+     "E": "O crescimento fica abaixo da média mundial (3,2%), e o otimismo é cauteloso."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q14",
+   "edicao": "2024-2",
+   "numero": 14,
+   "disciplina": "Inglês",
+   "topico": "Coesão e conectivos",
+   "assunto": "Conectivos e coesão",
+   "apoioId": "2024-2-apoio-13-14",
+   "enunciado": "A palavra *Despite*, no texto, é usada para",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q14.webp"
+   ],
+   "alternativas": {
+    "A": "retomar as causas dos problemas apresentados.",
+    "B": "apresentar informações contrastantes.",
+    "C": "introduzir exemplos de uma tese.",
+    "D": "suprimir o tom negativo do texto.",
+    "E": "marcar as consequências de um temor."
+   },
+   "resposta": "B",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Pense no significado de *despite* (“apesar de”) e na relação que ele cria entre as ideias.",
+    "dica2": "Veja o que vem antes e depois: “apesar do crescimento medíocre, o risco político está diminuindo”.",
+    "resolucao": "*Despite* é um conector concessivo: introduz uma informação que contrasta com a principal (crescimento fraco × otimismo). Alternativa **B**.",
+    "porQueErrada": {
+     "A": "Não retoma causas; introduz uma oposição.",
+     "C": "Para exemplos usaríamos *for example* ou *such as*.",
+     "D": "Não elimina o tom negativo; apenas o contrapõe a algo positivo.",
+     "E": "Consequência seria *therefore* ou *so*."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q15",
+   "edicao": "2024-2",
+   "numero": 15,
+   "disciplina": "Química",
+   "topico": "Misturas e estados físicos",
+   "assunto": "Mudanças de estado físico",
+   "apoioId": "2024-2-apoio-15-18",
+   "enunciado": "Assinale a alternativa que contém o nome correto da mudança de estado físico, ocorrida com o dióxido de carbono, no processo indicado em (I).",
+   "figura": null,
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-2/q15.webp"
+   ],
+   "alternativas": {
+    "A": "Condensação",
+    "B": "Vaporização",
+    "C": "Sublimação",
+    "D": "Fusão",
+    "E": "Ebulição"
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Em (I), veja o estado inicial e o final do CO₂ no esquema.",
+    "dica2": "O CO₂ vem do ar (gás) e é armazenado no estado líquido.",
+    "resolucao": "Passagem de gás para líquido é condensação (ou liquefação) — **A**.",
+    "porQueErrada": {
+     "B": "Vaporização é o contrário: de líquido para gás.",
+     "C": "Sublimação é a passagem direta entre sólido e gás.",
+     "D": "Fusão é de sólido para líquido.",
+     "E": "Ebulição é um tipo de vaporização (líquido → gás)."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q16",
+   "edicao": "2024-2",
+   "numero": 16,
+   "disciplina": "Química",
+   "topico": "Estequiometria e mol",
+   "assunto": "Balanceamento de equações",
+   "apoioId": "2024-2-apoio-15-18",
+   "enunciado": "Considerando a equação química (II), que representa a reação de produção de metanol, os valores de $x$ e $y$, que tornam a equação corretamente balanceada, são, respectivamente,\n\n$$x\\,\\mathrm{CO_2} + y\\,\\mathrm{H_2} \\rightarrow 1\\,\\mathrm{CH_3OH} + 1\\,\\mathrm{H_2O}$$",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q16.webp"
+   ],
+   "alternativas": {
+    "A": "1 e 1.",
+    "B": "1 e 2.",
+    "C": "1 e 3.",
+    "D": "2 e 1.",
+    "E": "2 e 3."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Balanceie contando os átomos de cada elemento dos dois lados da equação (II).",
+    "dica2": "Comece pelo carbono (só há 1 C em CH₃OH) e depois ajuste o hidrogênio.",
+    "resolucao": "Carbono: 1 C no produto → $x = 1$. Hidrogênio no produto: 4 (CH₃OH) + 2 (H₂O) = 6 → $y = 3$ (3 H₂). Oxigênio confere: 2 (CO₂) = 1 + 1. Logo, 1 e 3 — **C**.",
+    "porQueErrada": {
+     "A": "Com $y = 1$ só haveria 2 H nos reagentes, mas os produtos têm 6.",
+     "B": "Com $y = 2$ seriam 4 H, faltam 2.",
+     "D": "Com $x = 2$ sobraria carbono, e o H não fecha.",
+     "E": "Com $x = 2$ o carbono não fecha (só 1 C no produto)."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q17",
+   "edicao": "2024-2",
+   "numero": 17,
+   "disciplina": "Química",
+   "topico": "Química ambiental e energia",
+   "assunto": "Ciclo do carbono e combustíveis",
+   "apoioId": "2024-2-apoio-15-18",
+   "enunciado": "Um processo neutro em carbono ou de carbono neutro é aquele que não contribui para o aumento da quantidade de carbono emitido na atmosfera na forma de gases, como CO e CO$_2$.\n\nPodemos concluir corretamente que a produção da gasolina sintética pode ser considerada neutra em carbono, já que, de acordo com o esquema, o hidrogênio e o dióxido de carbono são transformados em gasolina sintética, cuja",
+   "figura": null,
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-2/q17.webp"
+   ],
+   "alternativas": {
+    "A": "combustão libera água para a atmosfera.",
+    "B": "combustão produz carbono e gás hidrogênio.",
+    "C": "combustão não libera energia.",
+    "D": "produção reaproveita o carbono gerado no processo.",
+    "E": "produção gera metanol, composto não tóxico."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "“Carbono neutro” significa que o carbono emitido volta para o processo, sem aumentar o total na atmosfera.",
+    "dica2": "Observe no esquema a seta que sai da combustão completa e volta para a produção de metanol.",
+    "resolucao": "O CO₂ gerado na combustão completa é reaproveitado na produção de metanol, fechando o ciclo do carbono. É isso que permite chamar o processo de neutro em carbono. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "Liberar água não tem relação com o balanço de carbono.",
+     "B": "A combustão gera CO e CO₂, não carbono e hidrogênio.",
+     "C": "Toda combustão libera energia.",
+     "E": "O metanol é tóxico, e isso não tem a ver com neutralidade de carbono."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q18",
+   "edicao": "2024-2",
+   "numero": 18,
+   "disciplina": "Química",
+   "topico": "Estequiometria e mol",
+   "assunto": "Estequiometria",
+   "apoioId": "2024-2-apoio-15-18",
+   "enunciado": "O combustível sintético emite, em sua queima, apenas 10 % da quantidade de CO$_2$ emitida na combustão de combustíveis fósseis.\n\nEsta equação química balanceada representa a queima da gasolina (C$_8$H$_{18}$) de origem fóssil.\n\n$$\\mathrm{C_8H_{18}(g)} + \\tfrac{25}{2}\\,\\mathrm{O_2(g)} \\rightarrow 8\\,\\mathrm{CO_2(g)} + 9\\,\\mathrm{H_2O(g)}$$\n\nConsidere que um motor realizou a queima de 114 g de C$_8$H$_{18}$ (M = 114 g/mol) de origem fóssil.\n\nCaso esse mesmo motor utilizasse gasolina sintética, a massa de CO$_2$ (M = 44 g/mol) emitida, em gramas, seria de, aproximadamente,",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q18.webp"
+   ],
+   "alternativas": {
+    "A": "523.",
+    "B": "352.",
+    "C": "207.",
+    "D": "35.",
+    "E": "22."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "É estequiometria: transforme a massa de gasolina em mol e use a proporção da equação.",
+    "dica2": "114 g de C₈H₁₈ = 1 mol, que produz 8 mol de CO₂ (massa molar 44 g/mol).",
+    "resolucao": "Fóssil: $8 \\times 44 = 352$ g de CO₂. A gasolina sintética emite só 10% disso: $0{,}1 \\times 352 = 35{,}2 \\approx 35$ g — **D**.",
+    "porQueErrada": {
+     "A": "523 g não sai da proporção; seria multiplicar errado.",
+     "B": "352 g é a emissão da gasolina fóssil; faltou aplicar os 10%.",
+     "C": "207 g não corresponde a nenhuma etapa correta do cálculo.",
+     "E": "22 g é metade de 1 mol de CO₂; não usou a proporção 1 : 8."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q19",
+   "edicao": "2024-2",
+   "numero": 19,
+   "disciplina": "Biologia",
+   "topico": "Ecologia",
+   "assunto": "Ecologia: controle biológico",
+   "apoioId": null,
+   "enunciado": "A América Latina é apontada pela Organização das Nações Unidas para Agricultura e Alimentação (FAO) como celeiro do mundo. Contudo, a produção de alimentos vem sendo ameaçada pelas plantas daninhas de difícil controle (PDDC), que são resistentes à aplicação de herbicidas e de defensivos agrícolas, constituindo um dos principais problemas à agricultura mundial. As PDDC competem com as culturas agrícolas por nutrientes, água, luz e espaço, podendo também ser hospedeiras de pragas e doenças.\n\nUma das espécies infestantes mais nocivas à agricultura é o capim-amargoso (*Digitaria insularis*), que se desenvolve rapidamente por rizomas e sementes, com alta taxa de dispersão.\n\nNesses casos, o controle biológico realizado com o uso de fungos fitopatógenos, microrganismos que causam doenças em plantas, tem se mostrado muito promissor, pois esses fungos promovem a inibição do crescimento das plantas de capim-amargoso e diminuem, de forma significativa, a produção de suas sementes.\n\n<small>&lt;http://tinyurl.com/4rsy2rpd&gt; Acesso em: 30.01.2024. Adaptado.</small>\n\nÉ correto afirmar que o método de controle biológico, citado no texto,",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q19.webp"
+   ],
+   "alternativas": {
+    "A": "colabora para o aumento da quantidade de resíduos tóxicos de defensivos agrícolas nos alimentos cultivados com as espécies infestantes.",
+    "B": "permite o desenvolvimento e o aumento da taxa de dispersão das espécies infestantes nocivas à agricultura de soja, milho e trigo.",
+    "C": "introduz genes de resistência aos herbicidas nas PDDC, responsáveis pelos principais problemas da agricultura mundial.",
+    "D": "impede o controle e o combate das pragas nas plantações, facilitando a dispersão das sementes das espécies invasoras.",
+    "E": "consiste no uso de organismos para reduzir ou erradicar, nas plantações, a infestação de espécies nocivas."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Controle biológico usa seres vivos para combater outros.",
+    "dica2": "No texto, quem combate o capim-amargoso são fungos que causam doenças nas plantas.",
+    "resolucao": "Controle biológico é o uso de organismos (aqui, fungos fitopatógenos) para reduzir a população de espécies nocivas, sem agrotóxicos. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "O método justamente evita resíduos de defensivos químicos.",
+     "B": "O texto diz que os fungos inibem o crescimento e a dispersão da praga.",
+     "C": "Não há introdução de genes; trata-se de uso de outros organismos.",
+     "D": "O objetivo é controlar a praga, não facilitar sua dispersão."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q20",
+   "edicao": "2024-2",
+   "numero": 20,
+   "disciplina": "Biologia",
+   "topico": "Citologia e bioquímica",
+   "assunto": "Bioquímica: proteínas",
+   "apoioId": null,
+   "enunciado": "Segundo a FAO, a produção de proteína animal é também considerada fundamental para a segurança alimentar da população do mundo. E, nesse aspecto, a contribuição da América Latina é importante, pois ocupa o segundo lugar mundial, perdendo apenas para a Ásia, na produção de carnes, pescados, leite e ovos.\n\n<small>&lt;http://tinyurl.com/4n5fyxxp&gt; Acesso em: 11.02.2024. Adaptado.</small>\n\nSegundo especialistas, no organismo humano, esse tipo de nutriente desempenha várias funções biológicas importantes, como as realizadas",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q20.webp"
+   ],
+   "alternativas": {
+    "A": "pela hemoglobina, que provoca a coagulação e que estimula a reparação dos vasos sanguíneos lesados.",
+    "B": "pelas enzimas, que se ligam aos gases respiratórios e que distribuem o gás carbônico dos alvéolos pulmonares a todas as células do corpo.",
+    "C": "pelo colágeno, que atua como catalisador de reações químicas e que diminui a elasticidade e a hidratação da pele e das cartilagens humanas.",
+    "D": "pelas imunoglobulinas, que agem na defesa e atuam contra os antígenos que entram no organismo por meio de vacinação ou de uma infecção ativa.",
+    "E": "pela insulina, que atua no controle da ovulação, no desenvolvimento de características sexuais secundárias femininas e pelo controle do ciclo menstrual."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "O nutriente do texto é a proteína. Pense em proteínas com função conhecida no corpo.",
+    "dica2": "Confira, em cada alternativa, se a função descrita é mesmo daquela proteína.",
+    "resolucao": "As imunoglobulinas (anticorpos) são proteínas de defesa e agem contra antígenos que entram no organismo por infecção ou vacinação. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "A hemoglobina transporta O₂; a coagulação envolve outras proteínas (fibrinogênio etc.).",
+     "B": "Quem transporta gases é a hemoglobina, não as enzimas; enzimas catalisam reações.",
+     "C": "O colágeno é estrutural e dá elasticidade e resistência; catalisar reações é papel das enzimas.",
+     "E": "A insulina controla a glicemia; os ciclos femininos são regulados por estrogênio e progesterona."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q21",
+   "edicao": "2024-2",
+   "numero": 21,
+   "disciplina": "Multidisciplinar",
+   "topico": "Cinemática",
+   "assunto": "Fusos horários e velocidade média",
+   "apoioId": null,
+   "enunciado": "A cidade mexicana de La Paz e o Parque Nacional da Patagônia (PNP), no Chile, separados por quase 9 000 quilômetros, são dois lugares da América Latina que aparecem na lista dos 100 “melhores lugares do mundo” a se explorar, segundo ranking de uma revista estadunidense.\n\n<small>&lt;http://tinyurl.com/mtesk8wu&gt; Acesso em: 14.01.2024. Adaptado.</small>\n\nO quadro apresenta as coordenadas de tempo em GMT (*Greenwich Mean Time*), que são utilizadas para definir os fusos horários.\n\n| Lugares | La Paz (México) | PNP (Chile) |\n|---|---|---|\n| Fuso horário na região | −7 GMT | −4 GMT |\n\nSuponha que seja possível embarcar em um voo direto entre esses dois lugares e que a aeronave faça esse trajeto com velocidade média de 900 km/h.\n\nSe um passageiro embarcasse em La Paz às 09h45min, ele desembarcaria no PNP, aproximadamente, às",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q21.webp"
+   ],
+   "alternativas": {
+    "A": "6 h 45 min.",
+    "B": "12 h 45 min.",
+    "C": "16 h 45 min.",
+    "D": "19 h 45 min.",
+    "E": "22 h 45 min."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Duas etapas: tempo de voo pela velocidade média, depois diferença de fuso horário.",
+    "dica2": "$t = 9\\,000 \\div 900 = 10$ h. O PNP (−4 GMT) está 3 horas adiantado em relação a La Paz (−7 GMT).",
+    "resolucao": "Saída 09h45 em La Paz + 10 h de voo = 19h45 no horário de La Paz. No PNP são 3 horas a mais: 22h45 — **E**.",
+    "porQueErrada": {
+     "A": "Subtraiu o fuso em vez de somar e ignorou o voo.",
+     "B": "Somou só o fuso, esquecendo as 10 h de voo.",
+     "C": "Considerou um voo de cerca de 4 h ou errou o fuso.",
+     "D": "19h45 é o horário de chegada em La Paz; faltou converter para o fuso do PNP."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q22",
+   "edicao": "2024-2",
+   "numero": 22,
+   "disciplina": "Raciocínio Lógico",
+   "topico": "Razão e proporção",
+   "assunto": "Proporção e razão",
+   "apoioId": null,
+   "enunciado": "O congestionamento de tráfego é um desafio para a saúde econômica da América Latina. Investir em transporte público pode ser uma solução, uma vez que essa modalidade de transporte pode ser vista como uma maneira inteligente de usar o espaço público.\n\nDados apontam que um carro de médio porte ocupa 8 m² e transporta até 5 pessoas, enquanto um ônibus básico ocupa 56 m² e transporta até 70 pessoas.\n\nLogo, para transportar simultaneamente 70 pessoas, a quantidade mínima de carros necessária é de \\_\\_\\_**I**\\_\\_\\_, o que equivale ao espaço público ocupado por \\_\\_\\_**II**\\_\\_\\_ ônibus.\n\nAssinale a alternativa que completa corretamente os espaços numerados.",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q22.webp"
+   ],
+   "alternativas": {
+    "A": "I: 28 — II: 1",
+    "B": "I: 14 — II: 4",
+    "C": "I: 14 — II: 2",
+    "D": "I: 7 — II: 2",
+    "E": "I: 7 — II: 4"
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Compare a capacidade e a área de carros e ônibus.",
+    "dica2": "Para 70 pessoas: quantos carros de 5 lugares? Que área ocupam? Quantos ônibus de 56 m² cabem nessa área?",
+    "resolucao": "$70 \\div 5 = 14$ carros (I). Área: $14 \\times 8 = 112$ m². Como cada ônibus ocupa 56 m², $112 \\div 56 = 2$ ônibus (II). Alternativa **C**.",
+    "porQueErrada": {
+     "A": "28 carros transportariam 140 pessoas; a lotação é 5 por carro.",
+     "B": "Com 14 carros (112 m²), a área equivale a 2 ônibus, não 4.",
+     "D": "7 carros só levam 35 pessoas.",
+     "E": "7 carros levam 35 pessoas, e a área seria 56 m² (1 ônibus)."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q23",
+   "edicao": "2024-2",
+   "numero": 23,
+   "disciplina": "Matemática",
+   "topico": "Funções (afim e quadrática)",
+   "assunto": "Leitura de gráficos e função afim",
+   "apoioId": null,
+   "enunciado": "A taxa bruta de matrícula é o indicador mais usado em todo o mundo para monitorar o acesso à educação.\n\nO gráfico apresentado foi elaborado utilizando uma aproximação linear para os valores dessa taxa de matrícula no ensino superior.\n\n**Taxa bruta de matrícula no ensino superior na América Latina e Caribe de 2000 a 2020** (ver figura: reta de 23,1 % em 2000 a 54,1 % em 2020)\n\n<small>Fonte dos dados: &lt;http://tinyurl.com/4w8m89rz&gt; Acesso em: 12.01.2024.</small>\n\nDe acordo com o gráfico, pode-se concluir, corretamente, que a taxa bruta de matrículas no ensino superior, estimada no ano de",
+   "figura": "questoes/2024-2/fig-q23.webp",
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-2/q23.webp"
+   ],
+   "alternativas": {
+    "A": "2000, corresponde à metade daquela aferida no ano de 2010.",
+    "B": "2005, é um número que pertence ao conjunto dos números não positivos.",
+    "C": "2010, equivale ao mesmo número representado pela fração irredutível $\\frac{193}{500}$.",
+    "D": "2015, quando comparada com aquela medida no ano de 2000, é três vezes maior.",
+    "E": "2020, mostra uma desaceleração no número de matriculados em relação ao ano de 2015."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "A aproximação é linear: dá para achar o valor de qualquer ano a partir dos extremos.",
+    "dica2": "Em 20 anos a taxa sobe $54{,}1 - 23{,}1 = 31$ pontos, ou seja, 1,55 ponto por ano.",
+    "resolucao": "Em 2010: $23{,}1 + 10 \\times 1{,}55 = 38{,}6\\%$. E $\\dfrac{193}{500} = 0{,}386 = 38{,}6\\%$ (fração irredutível, pois 193 é primo). Alternativa **C**.",
+    "porQueErrada": {
+     "A": "Em 2000 (23,1%) é cerca de 60% do valor de 2010 (38,6%), não a metade.",
+     "B": "Em 2005 a taxa é positiva (≈ 30,85%).",
+     "D": "Em 2015 (≈ 46,35%) é cerca do dobro de 2000, não o triplo.",
+     "E": "É uma reta: o crescimento é constante, sem desaceleração."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q24",
+   "edicao": "2024-2",
+   "numero": 24,
+   "disciplina": "Física",
+   "topico": "Energia, trabalho e potência",
+   "assunto": "Energia cinética",
+   "apoioId": null,
+   "enunciado": "A Organização Pan-Americana de Saúde (OPAS) aderiu à “Década de Ação pela Segurança no Trânsito 2021–2030” com a intenção de diminuir o número de mortes e de lesões em acidentes de trânsito.\n\nUm dos principais motivos observados é o excesso de velocidade. Por isso, têm sido instalados detectores de velocidade. Entretanto, esses detectores precisam ser periodicamente calibrados.\n\nUma história clássica, ocorrida em 2021, foi a suspensão da Carteira Nacional de Habilitação (CNH) de um motociclista que teria percorrido uma estrada a cerca de 900 km/h ($\\cong$ 250 m/s).\n\nSuponha que ele estivesse realmente a essa velocidade e o conjunto moto-piloto tivesse massa igual a 200 kg.\n\nDespreze quaisquer ações dissipativas e assinale a alternativa que apresenta, aproximadamente, o valor da energia cinética, em joules, envolvida no conjunto moto-piloto no momento do registro.\n\nDado: $E_c = \\dfrac{m \\cdot v^2}{2}$",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q24.webp"
+   ],
+   "alternativas": {
+    "A": "$2{,}8 \\times 10^{8}$",
+    "B": "$8{,}6 \\times 10^{7}$",
+    "C": "$1{,}4 \\times 10^{7}$",
+    "D": "$6{,}2 \\times 10^{6}$",
+    "E": "$5{,}0 \\times 10^{5}$"
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Use a fórmula dada da energia cinética, com a velocidade em m/s.",
+    "dica2": "Substitua $m = 200$ kg e $v = 250$ m/s em $E_c = \\dfrac{m v^2}{2}$.",
+    "resolucao": "$E_c = \\dfrac{200 \\times 250^2}{2} = 100 \\times 62\\,500 = 6{,}25 \\times 10^{6}$ J $\\approx 6{,}2 \\times 10^{6}$ J — **D**.",
+    "porQueErrada": {
+     "A": "Ordem de grandeza alta demais: $10^{8}$ J exigiria uma velocidade cerca de 7 vezes maior.",
+     "B": "É o que sai usando 900 (km/h) sem converter para m/s: $\\dfrac{200 \\times 900^2}{2} \\approx 8 \\times 10^{7}$ J.",
+     "C": "Esqueceu de dividir por 2 ou errou a potência de 10.",
+     "E": "Usou $v$ em vez de $v^2$ ou errou a ordem de grandeza."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q25",
+   "edicao": "2024-2",
+   "numero": 25,
+   "disciplina": "Biologia",
+   "topico": "Doenças e saúde",
+   "assunto": "Protozooses (doença de Chagas)",
+   "apoioId": null,
+   "enunciado": "Segundo a OPAS, na América Latina, mais de 10 mil pessoas morrem, a cada ano, em consequência de complicações causadas pelo mal de Chagas, sendo que cerca de 6 a 8 milhões de pessoas convivem com essa doença, apesar de 70 % delas não saberem que estão infectadas devido à ausência de sintomas clínicos.\n\n<small>&lt;http://tinyurl.com/2s4fbhd2&gt; Acesso em: 30.01.2024. Adaptado.</small>\n\nPara prevenir, detectar, tratar essa enfermidade e quebrar a cadeia de transmissão, é importante saber que essa doença se caracteriza por ser",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q25.webp"
+   ],
+   "alternativas": {
+    "A": "uma infecção bacteriana transmitida por contato direto com os indivíduos contaminados, a qual causa coceira e infecções generalizadas.",
+    "B": "uma infecção cutânea micótica debilitante, a qual causa necroses nos tecidos epiteliais, nos ossos, nos tecidos moles e gera problemas cardíacos.",
+    "C": "uma doença viral transmitida aos seres humanos por meio de mordidas de animais infectados, a qual pode ocasionar convulsões e problemas pulmonares.",
+    "D": "uma protozoose transmitida aos seres humanos por meio de insetos hematófagos contaminados, a qual pode ser fatal quando os sintomas se desenvolvem.",
+    "E": "uma verminose transmitida aos seres humanos pela picada de fêmeas infectadas de mosquitos, a qual pode provocar hemorragias, patologias hepáticas e morte."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Doença de Chagas: lembre do agente causador e do vetor.",
+    "dica2": "O agente é o protozoário *Trypanosoma cruzi*, transmitido pelo barbeiro.",
+    "resolucao": "A doença de Chagas é uma protozoose transmitida principalmente pelas fezes do barbeiro (inseto hematófago) contaminado. Muitas vezes é silenciosa, mas pode levar à morte por complicações cardíacas e digestivas. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "Não é bacteriana nem transmitida por contato direto.",
+     "B": "Não é causada por fungo (micose).",
+     "C": "Descreve a raiva (vírus, mordida de animais).",
+     "E": "Descreve doenças transmitidas por mosquito, como a febre amarela; Chagas não é verminose."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q26",
+   "edicao": "2024-2",
+   "numero": 26,
+   "disciplina": "Português",
+   "topico": "Interpretação de texto",
+   "assunto": "Interpretação de texto",
+   "apoioId": "2024-2-apoio-26-27",
+   "enunciado": "Segundo o texto apresentado, é correto afirmar que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q26.webp"
+   ],
+   "alternativas": {
+    "A": "a televisão, como ferramenta democrática de divulgação de informação, representa diferentes expressões culturais.",
+    "B": "a apropriação cultural ocorre nas gerações anteriores ao desenvolvimento da cultura de massa, fazendo-as se engajarem em movimentos sociais.",
+    "C": "países da América Latina têm acesso pleno à liberdade de expressão, valendo-se de recursos sonoros e escritos para se comunicar livremente.",
+    "D": "o incentivo ao desenvolvimento cultural, à liberdade de expressão e à mobilização social ocorre devido ao aparecimento da televisão e do rádio.",
+    "E": "a mídia de massa gera um alheamento social, resultado da falta de acesso à cultura e da difusão de uma cultura hegemônica."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Identifique o tom crítico do autor em relação à TV e à cultura importada.",
+    "dica2": "Releia “Nós comemos emoções importadas…” e a ideia de jovens “treinados para contemplar a vida em vez de fazê-la”.",
+    "resolucao": "Galeano critica a mídia de massa por espalhar uma cultura hegemônica (o “subúrbio de Dallas”), gerando alienação, e aponta o difícil acesso à cultura (“os preços já os proíbem”). Alternativa **E**.",
+    "porQueErrada": {
+     "A": "O texto vê a TV como reprodutora do sistema, não como ferramenta democrática.",
+     "B": "Não há referência a gerações anteriores à cultura de massa.",
+     "C": "O texto diz que a liberdade de expressão se resume ao “direito ao resmungo”.",
+     "D": "Para o autor, TV e rádio não incentivam a mobilização; produzem passividade."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q27",
+   "edicao": "2024-2",
+   "numero": 27,
+   "disciplina": "Português",
+   "topico": "Figuras de linguagem",
+   "assunto": "Figuras de linguagem",
+   "apoioId": "2024-2-apoio-26-27",
+   "enunciado": "O uso de conotação é recorrente, no texto apresentado, devido a seu caráter literário.\n\nIsso fica evidente na oração “o planeta inteiro é um vasto subúrbio de Dallas”, que é uma",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q27.webp"
+   ],
+   "alternativas": {
+    "A": "metáfora.",
+    "B": "zeugma.",
+    "C": "personificação.",
+    "D": "paradoxo.",
+    "E": "catacrese."
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Pense na figura que estabelece uma comparação implícita, sem “como”.",
+    "dica2": "O planeta “é” um subúrbio de Dallas: há identificação direta entre dois termos.",
+    "resolucao": "Afirmar que o planeta inteiro é um vasto subúrbio de Dallas é uma comparação implícita (sem conectivo comparativo) para dizer que o mundo foi uniformizado pela cultura estadunidense: metáfora — **A**.",
+    "porQueErrada": {
+     "B": "Zeugma é a omissão de um termo já expresso.",
+     "C": "Personificação atribui ações humanas a seres inanimados.",
+     "D": "Paradoxo junta ideias contraditórias.",
+     "E": "Catacrese é uma metáfora já cristalizada pelo uso (“pé da mesa”)."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q28",
+   "edicao": "2024-2",
+   "numero": 28,
+   "disciplina": "Matemática",
+   "topico": "Geometria espacial",
+   "assunto": "Geometria espacial (volume do cilindro)",
+   "apoioId": "2024-2-apoio-28-30",
+   "enunciado": "Assinale a alternativa que indica, em metros cúbicos, o volume total de grânulos do radioisótopo mencionado no texto. (Adote $\\pi = 3$)",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q28.webp"
+   ],
+   "alternativas": {
+    "A": "$1{,}0 \\times 10^{-6}$",
+    "B": "$1{,}5 \\times 10^{-6}$",
+    "C": "$3{,}0 \\times 10^{-6}$",
+    "D": "$4{,}5 \\times 10^{-6}$",
+    "E": "$6{,}0 \\times 10^{-6}$"
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Volume do cilindro: $V = \\pi r^2 h$. Cuidado com as unidades (mm → m).",
+    "dica2": "Diâmetro = altura = 1 mm → $r = 0{,}5$ mm. Calcule um grânulo e multiplique por 6 000.",
+    "resolucao": "Um grânulo: $V = 3 \\times 0{,}5^2 \\times 1 = 0{,}75$ mm³. Total: $6\\,000 \\times 0{,}75 = 4\\,500$ mm³. Como $1$ mm³ $= 10^{-9}$ m³: $4\\,500 \\times 10^{-9} = 4{,}5 \\times 10^{-6}$ m³ — **D**.",
+    "porQueErrada": {
+     "A": "Esqueceu algum fator (o raio ao quadrado ou o número de grânulos).",
+     "B": "Usou o diâmetro como se fosse o dobro do raio ao quadrado de forma errada.",
+     "C": "Usou $r = 1$ mm em vez de 0,5 mm e outro erro de fator.",
+     "E": "Usou $r^2 = 1$ ou outro fator errado; o valor exato é 4,5."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q29",
+   "edicao": "2024-2",
+   "numero": 29,
+   "disciplina": "Multidisciplinar",
+   "topico": "Radioatividade",
+   "assunto": "Radioatividade (emissões)",
+   "apoioId": "2024-2-apoio-28-30",
+   "enunciado": "O radioisótopo cobalto-60 $\\left({}^{60}_{27}\\mathrm{Co}\\right)$ emite uma partícula beta negativa, transformando-se no isótopo estável níquel-60 $\\left({}^{60}_{28}\\mathrm{Ni}\\right)$.\n\nA alternativa que contém a equação nuclear correta para representar a emissão descrita é",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q29.webp"
+   ],
+   "alternativas": {
+    "A": "${}^{60}_{27}\\mathrm{Co} + {}^{\\;\\;0}_{-1}\\beta \\rightarrow {}^{60}_{28}\\mathrm{Ni}$",
+    "B": "${}^{27}_{60}\\mathrm{Co} + {}^{4}_{2}\\beta \\rightarrow {}^{28}_{60}\\mathrm{Ni}$",
+    "C": "${}^{27}_{60}\\mathrm{Co} \\rightarrow {}^{0}_{0}\\beta + {}^{28}_{60}\\mathrm{Ni}$",
+    "D": "${}^{27}_{60}\\mathrm{Co} \\rightarrow {}^{+1}_{\\;\\;0}\\beta + {}^{28}_{60}\\mathrm{Ni}$",
+    "E": "${}^{60}_{27}\\mathrm{Co} \\rightarrow {}^{\\;\\;0}_{-1}\\beta + {}^{60}_{28}\\mathrm{Ni}$"
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [
+    "Notação nuclear (índices superior/inferior) transcrita a partir da imagem; conferir com “ver original”."
+   ],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Na emissão beta negativa, o núcleo emite um elétron $\\left({}^{\\;\\;0}_{-1}\\beta\\right)$.",
+    "dica2": "Conserve número de massa (em cima) e número atômico (embaixo) dos dois lados.",
+    "resolucao": "${}^{60}_{27}\\mathrm{Co} \\rightarrow {}^{\\;\\;0}_{-1}\\beta + {}^{60}_{28}\\mathrm{Ni}$: massa $60 = 0 + 60$; carga $27 = -1 + 28$. A partícula é emitida (fica do lado dos produtos). Alternativa **E**.",
+    "porQueErrada": {
+     "A": "Coloca a partícula beta como reagente; na emissão ela é produto.",
+     "B": "Inverte massa e número atômico e usa uma partícula de massa 4 (alfa).",
+     "C": "Inverte massa e número atômico e usa uma partícula sem carga.",
+     "D": "Inverte massa e número atômico e usa carga +1 (pósitron)."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q30",
+   "edicao": "2024-2",
+   "numero": 30,
+   "disciplina": "Raciocínio Lógico",
+   "topico": "Raciocínio dedutivo",
+   "assunto": "Meia-vida e potências",
+   "apoioId": "2024-2-apoio-28-30",
+   "enunciado": "Meia-vida é o tempo necessário para que a atividade radioativa de um elemento seja reduzida pela metade.\n\nLevando em consideração que um ano possui 365 dias, verifica-se que a atividade radioativa do radioisótopo diminuiu, num período de 7300 dias, um percentual equivalente a",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q30.webp"
+   ],
+   "alternativas": {
+    "A": "93,75.",
+    "B": "87,50.",
+    "C": "25,00.",
+    "D": "12,50.",
+    "E": "6,25."
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Meia-vida de 5 anos: a cada 5 anos, a atividade cai pela metade.",
+    "dica2": "Converta 7 300 dias em anos e conte quantas meias-vidas passaram.",
+    "resolucao": "$7\\,300 \\div 365 = 20$ anos = 4 meias-vidas. Resta $\\left(\\tfrac{1}{2}\\right)^4 = \\tfrac{1}{16} = 6{,}25\\%$. A diminuição foi $100 - 6{,}25 = 93{,}75\\%$ — **A**.",
+    "porQueErrada": {
+     "B": "87,5% é a redução após 3 meias-vidas (15 anos).",
+     "C": "25% é o que restaria após 2 meias-vidas.",
+     "D": "12,5% é o que restaria após 3 meias-vidas.",
+     "E": "6,25% é o que RESTA, não o quanto diminuiu."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q31",
+   "edicao": "2024-2",
+   "numero": 31,
+   "disciplina": "Geografia",
+   "topico": "Economia e industrialização",
+   "assunto": "Industrialização na América Latina",
+   "apoioId": null,
+   "enunciado": "A partir da década de 1960, diversas empresas denominadas “maquiladoras” começaram a se instalar nas cidades do norte do México e passaram a empregar milhares de trabalhadores, que, majoritariamente, recebem baixos salários e desconhecem seus direitos mais básicos.\n\n<small>&lt;http://tinyurl.com/mrx8kpr3&gt; Acesso em: 30.01.2024. Adaptado.</small>\n\nEssas empresas, em sua maioria, são",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q31.webp"
+   ],
+   "alternativas": {
+    "A": "estadunidenses, que, com a específica intencionalidade de impedir a imigração latino-americana para os Estados Unidos, instalam-se na fronteira sul do México e oferecem altos salários para fixar esses trabalhadores em solo mexicano.",
+    "B": "mexicanas, que preferiram sair da economia de aglomeração, na cidade do México, para obter vantagens comparativas no sul dos Estados Unidos, aproveitando-se dos acordos de isenção de impostos entre este país e o Mercosul.",
+    "C": "europeias, que produzem cosméticos e produtos de beleza, as quais se instalaram na cidade do México em troca de isenção de impostos de importação e exportação previstos nos acordos firmados entre o México e a União Europeia.",
+    "D": "estadunidenses, que se instalaram no México e importam insumos dos Estados Unidos, produzem bens que são exportados de volta para este país, aproveitando os baixos custos da mão de obra local.",
+    "E": "mexicanas, que se estabeleceram no sul do México em razão da existência de grandes jazidas de minérios utilizados na fabricação de diferentes produtos exportados para diversos países."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Maquiladoras são um modelo de indústria ligado à fronteira EUA–México.",
+    "dica2": "Pense em empresas estrangeiras que montam produtos com insumos importados e mão de obra barata, para reexportar.",
+    "resolucao": "As maquiladoras, em geral estadunidenses, instalam-se no norte do México, importam componentes dos EUA, montam os produtos com mão de obra barata e os reexportam para os EUA. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "Elas ficam no norte do México e pagam baixos salários.",
+     "B": "São majoritariamente estrangeiras; o México não faz parte do Mercosul.",
+     "C": "Não são predominantemente europeias nem ligadas a cosméticos.",
+     "E": "Ficam no norte, na fronteira, e não estão ligadas a jazidas minerais."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q32",
+   "edicao": "2024-2",
+   "numero": 32,
+   "disciplina": "Biologia",
+   "topico": "Evolução e classificação",
+   "assunto": "Evolução",
+   "apoioId": null,
+   "enunciado": "No século XIX, o cientista inglês Charles Darwin explorou a costa da América do Sul, da Bahia ao arquipélago de Galápagos, situado a aproximadamente 1000 km da costa do Equador. Darwin foi um dos primeiros naturalistas a explorar esse arquipélago, onde observou uma fauna e uma flora que variavam de ilha para ilha e que diferiam de outras encontradas no continente.\n\nAs inúmeras observações e pesquisas realizadas por esse naturalista desencadearam reflexões que o levaram a desenvolver suas ideias sobre a evolução da vida, as quais se basearam",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q32.webp"
+   ],
+   "alternativas": {
+    "A": "na transmissão genética, de um organismo parental aos descendentes, das características adquiridas por geração espontânea.",
+    "B": "nos avanços dos estudos da biotecnologia, da clonagem dos seres vivos e das mutações gênicas.",
+    "C": "nas contribuições dos estudos químicos detalhados de cromossomos do genoma humano.",
+    "D": "nos estudos dos processos de sobrevivência dos seres vivos mais bem adaptados.",
+    "E": "na lei de uso e desuso das estruturas anatômicas do corpo dos animais."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Darwin propôs a teoria da seleção natural.",
+    "dica2": "Lembre que o conhecimento de genes e DNA só veio depois de Darwin.",
+    "resolucao": "As observações de Darwin levaram à seleção natural: sobrevivem e se reproduzem mais os indivíduos mais bem adaptados ao ambiente. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "Herança de características adquiridas é ideia de Lamarck, e a genética ainda não existia.",
+     "B": "Biotecnologia, clonagem e mutações gênicas são do século XX.",
+     "C": "O estudo químico dos cromossomos é muito posterior a Darwin.",
+     "E": "A lei do uso e desuso é de Lamarck."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q33",
+   "edicao": "2024-2",
+   "numero": 33,
+   "disciplina": "Química",
+   "topico": "Equilíbrio químico e pH",
+   "assunto": "Equilíbrio químico (Le Chatelier)",
+   "apoioId": null,
+   "enunciado": "Os excrementos de aves e morcegos depositados nas Ilhas Chincha, localizadas na costa Peruana, formam no solo uma espessa camada de guano. O guano pode ser utilizado como fertilizante devido à presença de compostos nitrogenados, como a amônia (NH$_3$).\n\nEsta equação química representa o equilíbrio que ocorre na decomposição da amônia em nitrogênio e hidrogênio:\n\n$$2\\,\\mathrm{NH_3(g)} \\rightleftharpoons \\mathrm{N_2(g)} + 3\\,\\mathrm{H_2(g)}$$\n\nO químico francês Le Chatelier, estudando o comportamento de sistemas em equilíbrio quando sujeitos à variação de fatores como concentração, pressão e temperatura, chegou às seguintes conclusões:\n\n- o aumento da concentração de reagentes desloca o equilíbrio no sentido dos produtos;\n- a diminuição da concentração de reagentes desloca o equilíbrio no sentido dos reagentes;\n- o aumento da pressão desloca o equilíbrio no sentido do menor volume gasoso; e\n- a diminuição da pressão desloca o equilíbrio no sentido de maior volume gasoso.\n\nDesse modo, considerando apenas essas conclusões, para deslocar o equilíbrio da referida equação no sentido da formação de amônia, deve-se",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q33.webp"
+   ],
+   "alternativas": {
+    "A": "aumentar a concentração de NH$_3$.",
+    "B": "diminuir a concentração de N$_2$.",
+    "C": "diminuir a concentração de H$_2$.",
+    "D": "diminuir a pressão do sistema.",
+    "E": "aumentar a pressão do sistema."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Use as conclusões de Le Chatelier sobre concentração e pressão.",
+    "dica2": "Para formar NH₃ o equilíbrio deve ir para a esquerda. Compare os volumes gasosos: 2 mol (NH₃) contra 4 mol (N₂ + 3 H₂).",
+    "resolucao": "O lado da amônia tem menor volume gasoso (2 mol contra 4). Aumentar a pressão desloca o equilíbrio para o lado de menor volume, isto é, para a formação de NH₃. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "Aumentar NH₃ (reagente da decomposição) desloca o equilíbrio para os produtos, consumindo amônia.",
+     "B": "Diminuir N₂ (produto) desloca o equilíbrio para a direita, consumindo NH₃.",
+     "C": "Diminuir H₂ também desloca o equilíbrio para a direita.",
+     "D": "Diminuir a pressão favorece o lado de maior volume (N₂ + H₂)."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q34",
+   "edicao": "2024-2",
+   "numero": 34,
+   "disciplina": "Português",
+   "topico": "Coesão e conectivos",
+   "assunto": "Coesão referencial (pronomes)",
+   "apoioId": "2024-2-apoio-34-35",
+   "enunciado": "No texto apresentado, o(s) pronome(s)",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q34.webp"
+   ],
+   "alternativas": {
+    "A": "**que**, no primeiro parágrafo, e **o**, no segundo parágrafo, referem-se à expressão “mapa artístico”.",
+    "B": "**o** e **o qual**, no segundo parágrafo, fazem referência ao artista, Torres-García.",
+    "C": "**o**, no segundo parágrafo, e **ele**, no terceiro parágrafo, referem-se ao termo “autor”.",
+    "D": "**ele**, no terceiro parágrafo, retoma o substantivo “comportamento”.",
+    "E": "**que**, no terceiro parágrafo, refere-se à expressão “as principais capitais latinas”."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Para cada pronome destacado, descubra a que termo ele se refere no texto.",
+    "dica2": "No 3º parágrafo: “...incomodados com as principais capitais latinas **que** não se apresentavam...”.",
+    "resolucao": "Nesse trecho, “que” é pronome relativo e retoma “as principais capitais latinas”. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "O “que” do 1º parágrafo retoma “os convencionais” (mapas), e o “o” do 2º retoma o mapa (a obra).",
+     "B": "“o” retoma o mapa/obra e “o qual” retoma o movimento artístico, não o artista.",
+     "C": "“o” retoma a obra (o mapa); só “ele” retoma o autor.",
+     "D": "“ele” retoma o autor (Torres-García), não “comportamento”."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q35",
+   "edicao": "2024-2",
+   "numero": 35,
+   "disciplina": "Português",
+   "topico": "Interpretação de texto",
+   "assunto": "Interpretação de texto",
+   "apoioId": "2024-2-apoio-34-35",
+   "enunciado": "De acordo com os textos, é correto afirmar que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q35.webp"
+   ],
+   "alternativas": {
+    "A": "os movimentos artístico-literários das Américas são dependentes de modelos europeus até hoje, no século XXI.",
+    "B": "a arte latino-americana do século XX realizou-se sob a influência de artistas parisienses que foram exilados da Europa.",
+    "C": "a obra de Joaquín Torres-García, apesar de apresentar uma preocupação estética, tem os elementos exigidos pela Geografia para ser considerada também um mapa.",
+    "D": "o desconforto gerado pela falta de uma identidade artística própria motivou artistas da América do Sul a buscarem, em sua cultura e em seu espaço, inspiração para suas obras.",
+    "E": "o desenvolvimento de uma arte genuína, sem influência estrangeira, foi rapidamente concretizado devido à urgência da população em buscar uma identidade cultural própria."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Combine a imagem (América do Sul “de cabeça para baixo”) com a explicação do texto II.",
+    "dica2": "O texto fala do incômodo de artistas latino-americanos com a cópia de modelos europeus.",
+    "resolucao": "Torres-García e outros modernistas, incomodados com a imitação de cânones europeus, buscaram inspiração na cultura e no espaço sul-americanos — por isso o mapa invertido valoriza o Sul. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "O texto trata do século XX, não afirma dependência até hoje.",
+     "B": "“Exilados da Europa” era como o artista chamava os que copiavam a Europa, não artistas parisienses exilados.",
+     "C": "O texto diz que a obra NÃO tem os elementos de um mapa convencional (escala, legenda...).",
+     "E": "O texto aponta dificuldades, e não uma concretização rápida."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q36",
+   "edicao": "2024-2",
+   "numero": 36,
+   "disciplina": "Inglês",
+   "topico": "Gêneros e linguagem não verbal em inglês",
+   "assunto": "Gêneros textuais",
+   "apoioId": null,
+   "enunciado": "(Texto em imagem — ver figura: convite “You're invited — 5th Annual Gala Fundraiser”.)\n\n<small>&lt;https://tinyurl.com/4xsxj9xb&gt; Acesso em: 17.01.2024.</small>\n\nO texto apresentado pertence ao gênero",
+   "figura": "questoes/2024-2/fig-q36.webp",
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-2/q36.webp"
+   ],
+   "alternativas": {
+    "A": "folheto, divulgando um novo curso acadêmico direcionado ao público latino-americano.",
+    "B": "propaganda, anunciando um concerto de música clássica em um ginásio poliesportivo.",
+    "C": "convite, apresentando um jantar beneficente que ocorrerá em um hotel, em St. Augustine.",
+    "D": "pôster, falando de uma degustação gratuita de vinhos latino-americanos.",
+    "E": "campanha, incentivando a criação de bandas latino-americanas nos EUA."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Leia a imagem: “You’re invited”, data, local, preço do ingresso e jantar.",
+    "dica2": "Note o propósito (*fundraiser*: arrecadar fundos) e o tipo de evento (*gala*, *dinner experience*) no hotel.",
+    "resolucao": "É um convite (*You're invited*) para um jantar de gala beneficente (*Gala Fundraiser*) em um hotel em St. Augustine. Alternativa **C**.",
+    "porQueErrada": {
+     "A": "Não divulga curso acadêmico.",
+     "B": "É uma gala em hotel, não um concerto em ginásio.",
+     "D": "Não é degustação gratuita: há ingresso pago.",
+     "E": "Não incentiva a criação de bandas."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q37",
+   "edicao": "2024-2",
+   "numero": 37,
+   "disciplina": "Geografia",
+   "topico": "Geografia física",
+   "assunto": "Tectônica de placas",
+   "apoioId": null,
+   "enunciado": "A América Latina é uma das regiões do globo terrestre especialmente vulnerável à ocorrência de terremotos, pois se localiza perto das bordas de placas tectônicas. No entanto, os terremotos não se distribuem igualmente pelo território latino-americano.\n\nUma das áreas onde os terremotos se concentram é",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q37.webp"
+   ],
+   "alternativas": {
+    "A": "na porção ocidental da América do Sul, em função do choque das placas de Nazca e Sul-americana.",
+    "B": "na porção oriental da América do Sul, em função do choque das placas de Cocos e Sul-americana.",
+    "C": "na porção norte do Caribe, em função do afastamento das placas Indiana e Euro-asiática.",
+    "D": "no interior da América do Sul, em função do choque das placas Arábica e Australiana.",
+    "E": "na porção sul do Caribe, em função do afastamento das placas do Pacífico e Filipina."
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Terremotos se concentram onde placas tectônicas se chocam.",
+    "dica2": "Qual placa oceânica mergulha sob a placa Sul-Americana na costa do Pacífico?",
+    "resolucao": "Na costa oeste da América do Sul, a placa de Nazca mergulha sob a Sul-Americana (zona de subducção): isso forma os Andes e causa muitos terremotos. Alternativa **A**.",
+    "porQueErrada": {
+     "B": "A placa de Cocos fica na América Central; o leste da América do Sul é estável.",
+     "C": "As placas Indiana e Euro-asiática ficam na Ásia.",
+     "D": "As placas Arábica e Australiana não estão na América do Sul.",
+     "E": "As placas do Pacífico e Filipina ficam no Oceano Pacífico ocidental."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q38",
+   "edicao": "2024-2",
+   "numero": 38,
+   "disciplina": "Raciocínio Lógico",
+   "topico": "Lógica proposicional",
+   "assunto": "Lógica proposicional (condicional)",
+   "apoioId": null,
+   "enunciado": "Três conhecidos, Ceci, Peri e Iracema, estão decidindo se vão visitar Cuba. Contudo, devido a questões pessoais, sabe-se que:\n\nI. Ceci só vai visitar Cuba, se Iracema for;\n\nII. se Peri for visitar Cuba, Ceci também irá.\n\nAssinale a alternativa que apresenta uma conclusão lógica verdadeira.",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q38.webp"
+   ],
+   "alternativas": {
+    "A": "Ceci e Peri não irão visitar Cuba.",
+    "B": "Se Ceci decidir visitar Cuba, Peri não irá.",
+    "C": "Se Peri decidir visitar Cuba, Iracema não irá.",
+    "D": "Se Iracema não for visitar Cuba, Ceci também não irá.",
+    "E": "Peri e Iracema irão juntos visitar Cuba."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Transforme as frases em condicionais: I: Ceci → Iracema; II: Peri → Ceci.",
+    "dica2": "Lembre-se: “p → q” é equivalente a “não q → não p” (contrapositiva).",
+    "resolucao": "Da frase I (Ceci → Iracema), a contrapositiva é: se Iracema não for, Ceci não vai. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "Nada obriga Ceci e Peri a não irem.",
+     "B": "Não decorre das premissas: Ceci indo não impede Peri.",
+     "C": "Pelo contrário: se Peri for, Ceci vai, e então Iracema vai.",
+     "E": "Ninguém é obrigado a ir; as premissas são condicionais."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q39",
+   "edicao": "2024-2",
+   "numero": 39,
+   "disciplina": "Física",
+   "topico": "Física moderna e astronomia",
+   "assunto": "Física moderna",
+   "apoioId": null,
+   "enunciado": "O físico brasileiro César Lattes tornou-se conhecido por descobrir a partícula subatômica méson pi (píon). A descoberta foi descrita por Lattes no artigo *Processes involving charged mesons*, publicado pela revista *Nature* em 1947. O texto é coassinado por seus colegas de laboratório: Powell, Occhialini e Muirhead. Essa descoberta rendeu, em 1950, um Prêmio Nobel de Física e uma posterior controvérsia.\n\nO comitê do Nobel concedeu o prêmio apenas a Powell pelo desenvolvimento do método fotográfico para estudo de processos nucleares e pelos achados relacionados aos mésons. O motivo de o prêmio não ter ido para o brasileiro foi a política interna do Nobel. Até 1960, a regra era premiar apenas o chefe da equipe responsável pela descoberta. Entretanto, a façanha de Lattes marcou o início de um novo campo de estudos da Física.\n\n<small>&lt;https://tinyurl.com/2ey7cd5d&gt; Acesso em: 29.01.2024. Adaptado.</small>\n\nPodemos afirmar, corretamente, que o campo de estudo relacionado à descoberta de Lattes refere-se a",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q39.webp"
+   ],
+   "alternativas": {
+    "A": "Física de Partículas.",
+    "B": "Física Clássica.",
+    "C": "Biofísica.",
+    "D": "Termodinâmica.",
+    "E": "Eletromagnetismo."
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Méson pi (píon) é uma partícula subatômica.",
+    "dica2": "Em qual área da Física se estudam partículas subatômicas e suas interações?",
+    "resolucao": "A descoberta do píon inaugurou a Física de Partículas (física das partículas elementares). Alternativa **A**.",
+    "porQueErrada": {
+     "B": "A Física Clássica (Newton) não trata de partículas subatômicas.",
+     "C": "A Biofísica aplica a Física a sistemas biológicos.",
+     "D": "A Termodinâmica estuda calor e energia.",
+     "E": "O Eletromagnetismo estuda campos elétricos e magnéticos, não novas partículas."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q40",
+   "edicao": "2024-2",
+   "numero": 40,
+   "disciplina": "Biologia",
+   "topico": "Ecologia",
+   "assunto": "Ecologia: biodiversidade e extinção",
+   "apoioId": null,
+   "enunciado": "O Relatório Planeta Vivo, produzido pela ONG Fundo Mundial para a Natureza (WWF), apontou que, entre 1970 e 2018, houve uma queda significativa nas populações de espécies monitoradas de animais em todo o planeta. No Brasil, o relatório identificou ameaças específicas a símbolos nacionais, como o boto-cor-de-rosa da Amazônia, a onça-pintada, o tatu-bola, os corais e os lagartos da Caatinga.\n\n<small>&lt;http://tinyurl.com/tddbfhnr&gt; Acesso em: 11.02.2024. Adaptado.</small>\n\nEntre os fatores que impactam a vida dos animais monitorados, é correto afirmar que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q40.webp"
+   ],
+   "alternativas": {
+    "A": "a contaminação dos rios, em consequência do garimpo ilegal, preserva a fauna dos botos-cor-de-rosa, que ficam protegidos da pesca predatória.",
+    "B": "o avanço das fronteiras agrícolas gera o desmatamento, que favorece a mudança dos hábitats naturais dos animais e que aumenta suas chances de sobrevivência.",
+    "C": "a introdução de espécies, que não vivem normalmente em determinado ambiente, ocasiona a ocorrência de mutações nas espécies nativas, sem afetar o equilíbrio do ecossistema.",
+    "D": "as mudanças climáticas, por provocarem um aumento na temperatura do planeta, favorecem a reprodução dos animais aquáticos e terrestres, possibilitando o aumento da fauna.",
+    "E": "a retirada ilegal de madeira, a exploração de plantas, o tráfico de animais e plantas silvestres dificultam a sobrevivência de vários organismos, que acabam entrando em extinção."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "O enunciado pede fatores que IMPACTAM (prejudicam) os animais.",
+    "dica2": "Desconfie de alternativas que dizem que uma agressão ambiental “favorece” a fauna.",
+    "resolucao": "Desmatamento ilegal, exploração de plantas e tráfico de animais e plantas silvestres destroem hábitats e populações e levam espécies à extinção. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "O garimpo contamina os rios com mercúrio e prejudica os botos.",
+     "B": "O desmatamento reduz as chances de sobrevivência.",
+     "C": "Espécies invasoras desequilibram o ecossistema.",
+     "D": "O aquecimento global prejudica a reprodução de muitas espécies."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q41",
+   "edicao": "2024-2",
+   "numero": 41,
+   "disciplina": "História",
+   "topico": "América Latina",
+   "assunto": "Ditaduras na América Latina",
+   "apoioId": null,
+   "enunciado": "A Usina Hidrelétrica de Itaipu corresponde a uma imensa construção que foi desenvolvida a partir dos interesses do Brasil e do Paraguai, e pertence a ambos. Em 1966, os ministros de Relações Exteriores dos dois países assinaram a “Ata do Iguaçu”, para analisar a viabilidade do projeto. No ano de 1970, foi realizada uma licitação para a escolha das empresas responsáveis pela obra. A execução teve início no ano seguinte, 1971. Em 1973, foi assinado o Tratado de Itaipu, que legalizou e oficializou a utilização do rio Paraná para a construção da usina. No ano de 1974, foi instituída uma entidade para gerenciar a construção. Em 1978, o curso do rio Paraná foi desviado e, quatro anos depois, a construção da barragem foi finalizada. A usina entrou em funcionamento em 1984.\n\n<small>&lt;http://tinyurl.com/35hpw5d7&gt; Acesso em: 10.02.2024. Adaptado.</small>\n\nCom base no texto, é correto concluir que o projeto",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q41.webp"
+   ],
+   "alternativas": {
+    "A": "foi resultado da pressão brasileira sobre o Paraguai, que não desejava participar da execução da obra.",
+    "B": "sofreu sucessivos atrasos em sua execução, uma vez que sua inviabilidade foi atestada pela Ata do Iguaçu.",
+    "C": "foi inteiramente concebido e executado no período em que os dois países viviam sob regimes ditatoriais.",
+    "D": "valorizou a cultura tradicional dos povos indígenas, demarcando e preservando seus territórios originais.",
+    "E": "assegurou a preservação ambiental ao garantir a manutenção do curso original do rio Paraná, por pressão do governo brasileiro."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Olhe as datas do texto (1966 a 1984) e lembre os regimes políticos do Brasil e do Paraguai nessa época.",
+    "dica2": "Brasil: ditadura militar de 1964 a 1985. Paraguai: Stroessner de 1954 a 1989.",
+    "resolucao": "Todo o projeto (da Ata do Iguaçu, em 1966, ao funcionamento, em 1984) ocorreu enquanto os dois países viviam sob ditaduras. Alternativa **C**.",
+    "porQueErrada": {
+     "A": "O texto diz que a obra atendia aos interesses de ambos os países.",
+     "B": "A Ata do Iguaçu foi assinada para analisar a viabilidade, não a negou.",
+     "D": "O texto não fala de valorização indígena (a obra, aliás, afetou populações locais).",
+     "E": "O texto diz que o curso do rio Paraná foi desviado."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q42",
+   "edicao": "2024-2",
+   "numero": 42,
+   "disciplina": "Física",
+   "topico": "Ondulatória",
+   "assunto": "Ondulatória (cordas e ressonância)",
+   "apoioId": null,
+   "enunciado": "Heitor Villa-Lobos (1887–1959) foi maestro, compositor, pianista e violonista brasileiro reconhecido mundialmente. Suas obras para violão são estudadas em praticamente todas as faculdades de música do mundo.\n\nO violão acústico é um instrumento musical de cordas que não precisa de energia elétrica, que é geralmente feito de madeira, com um corpo oco, chamado de caixa de ressonância, e que possui um orifício circular na frente.\n\n(Figura: violão com as partes indicadas — caixa de ressonância, corpo, braço, cordas, ponte, orifício circular.)\n\nSobre os conceitos de Física que envolvem esse instrumento musical, podemos afirmar corretamente que",
+   "figura": "questoes/2024-2/fig-q42.webp",
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q42.webp"
+   ],
+   "alternativas": {
+    "A": "as cordas, quando tocadas corretamente, vibram em frequências que destoam de uma nota musical.",
+    "B": "a tensão e o comprimento da corda, definidos pela posição dos dedos no braço do instrumento, afetam a frequência da nota musical quando a corda vibra.",
+    "C": "o corpo atua como uma caixa de ressonância, pois diminui a intensidade do som das cordas vibrantes captado pelo orifício circular.",
+    "D": "o corpo, mesmo sendo feito com materiais e em formas diferentes, ressoa sempre da mesma maneira.",
+    "E": "o tocar, mesmo sem microfone, envolve a conversão de energia mecânica em energia elétrica."
+   },
+   "resposta": "B",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "A frequência de uma corda depende da tensão, do comprimento e da densidade linear.",
+    "dica2": "Lembre: $f = \\dfrac{n}{2L}\\sqrt{\\dfrac{T}{\\mu}}$ — os dedos mudam o comprimento vibrante.",
+    "resolucao": "Ao pressionar a corda no braço, o violonista muda o comprimento que vibra; a tensão também é ajustada (afinação). Os dois alteram a frequência da nota. Alternativa **B**.",
+    "porQueErrada": {
+     "A": "Tocadas corretamente, as cordas emitem as notas musicais.",
+     "C": "A caixa de ressonância AMPLIFICA o som, não o diminui.",
+     "D": "Material e forma alteram o timbre e a ressonância.",
+     "E": "No violão acústico não há conversão em energia elétrica."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q43",
+   "edicao": "2024-2",
+   "numero": 43,
+   "disciplina": "Geografia",
+   "topico": "Geopolítica",
+   "assunto": "Conflitos territoriais na América do Sul",
+   "apoioId": null,
+   "enunciado": "Leia o texto e complete a frase.\n\nA região de Essequibo, reivindicada \\_\\_\\_**I**\\_\\_\\_, engloba praticamente toda a área a oeste do Rio Essequibo, no território \\_\\_\\_**II**\\_\\_\\_. A região em questão tem cerca de 159 mil quilômetros quadrados (um pouco maior do que o estado do Ceará) tomados pelo bioma amazônico e é rica em recursos minerais e naturais.\n\n<small>&lt;http://tinyurl.com/4d2mp7uy&gt; Acesso em: 24.01.2024. Adaptado.</small>\n\nAssinale a alternativa que completa, correta e respectivamente, o texto.",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q43.webp"
+   ],
+   "alternativas": {
+    "A": "I: pela Guiana — II: brasileiro",
+    "B": "I: pela Guiana — II: surinamês",
+    "C": "I: pela Venezuela — II: surinamês",
+    "D": "I: pela Venezuela — II: guianense",
+    "E": "I: pelo Brasil — II: venezuelano"
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "A região de Essequibo é alvo de uma disputa territorial famosa na América do Sul.",
+    "dica2": "Pense em quem reivindica a região e em qual país ela fica hoje.",
+    "resolucao": "A região de Essequibo pertence à Guiana e é reivindicada pela Venezuela — disputa que ganhou força em 2023. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "A Guiana é a dona atual da região, não quem a reivindica.",
+     "B": "Suriname não tem relação com Essequibo.",
+     "C": "A região fica na Guiana, não no Suriname.",
+     "E": "O Brasil não reivindica a região."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q44",
+   "edicao": "2024-2",
+   "numero": 44,
+   "disciplina": "Matemática",
+   "topico": "Probabilidade",
+   "assunto": "Probabilidade",
+   "apoioId": null,
+   "enunciado": "Na Copa do Mundo de futebol masculino de 2022, participaram 32 países, dos quais 6 eram latino-americanos: Argentina, Brasil, Costa Rica, Equador, México e Uruguai.\n\nConsidere que dois países participantes dessa Copa serão sorteados, aleatoriamente, para disputar uma partida amistosa, então a probabilidade de os dois sorteados serem latino-americanos é",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q44.webp"
+   ],
+   "alternativas": {
+    "A": "menor que 1 %.",
+    "B": "maior que 1,0 % e menor que 2,2 %.",
+    "C": "maior que 2,2 % e menor que 3,3 %.",
+    "D": "maior que 3,3 % e menor que 4,9 %.",
+    "E": "maior que 4,9 %."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": true,
+   "podeEmbaralhar": false,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Probabilidade de sortear dois países ao mesmo tempo, sem reposição.",
+    "dica2": "1º sorteado latino: $\\dfrac{6}{32}$; 2º, dado que o 1º foi latino: $\\dfrac{5}{31}$.",
+    "resolucao": "$P = \\dfrac{6}{32} \\times \\dfrac{5}{31} = \\dfrac{30}{992} \\approx 0{,}0302 = 3{,}02\\%$, que está entre 2,2% e 3,3% — **C**.",
+    "porQueErrada": {
+     "A": "Seria se fossem exigidos mais eventos ou se errasse a conta por um fator 3.",
+     "B": "Pode vir de $\\dfrac{6}{32} \\times \\dfrac{1}{31}$ ou de cálculo parcial; o valor certo é ≈ 3%.",
+     "D": "Considerou reposição: $\\left(\\tfrac{6}{32}\\right)^2 \\approx 3{,}5\\%$.",
+     "E": "Usou combinações de forma errada ou não dividiu pelo total."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q45",
+   "edicao": "2024-2",
+   "numero": 45,
+   "disciplina": "História",
+   "topico": "América Latina",
+   "assunto": "Independências na América espanhola",
+   "apoioId": null,
+   "enunciado": "Em 1958, num congresso da Conmebol realizado no Rio de Janeiro, ficou definido que seria realizada uma competição continental com os clubes campeões nacionais de futebol da América do Sul. Em 1965, o torneio teve seu nome alterado para Copa Libertadores da América. O motivo da mudança tinha a ver com identidade regional, pois o novo nome homenageava um conjunto de líderes que se destacaram na história do continente.\n\n<small>&lt;http://tinyurl.com/37dxb88m&gt; Acesso em: 10.02.2024. Adaptado.</small>\n\nO conjunto de líderes, a que o texto se refere, foi responsável",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q45.webp"
+   ],
+   "alternativas": {
+    "A": "pelo fim das ditaduras cívico-militares implementadas nos países do chamado “Cone Sul”, região que abriga México, Guatemala e Honduras.",
+    "B": "pela eliminação das seleções de Alemanha, Itália, Espanha e França das Copas do Mundo de 1934, 1938, 1950 e 1954.",
+    "C": "pela independência dos países de colonização espanhola e portuguesa na porção Sul do Continente Americano.",
+    "D": "pela resistência dos povos indígenas da América Latina à dominação colonial espanhola e portuguesa no continente.",
+    "E": "pela abolição legal do tráfico e do comércio de escravizados africanos, que levou à libertação de milhares de cativos em todo o continente."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "“Libertadores” é o nome dado a líderes das independências na América.",
+    "dica2": "Pense em Simón Bolívar, José de San Martín e Bernardo O’Higgins.",
+    "resolucao": "A Copa Libertadores homenageia os libertadores, líderes das independências das colônias da América do Sul no início do século XIX. Alternativa **C**.",
+    "porQueErrada": {
+     "A": "Os libertadores são do século XIX, e México, Guatemala e Honduras não ficam no Cone Sul.",
+     "B": "Os libertadores não têm relação com seleções de futebol.",
+     "D": "A resistência indígena não é o sentido de “libertadores” no nome da copa.",
+     "E": "A abolição não foi obra desse grupo de líderes."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q46",
+   "edicao": "2024-2",
+   "numero": 46,
+   "disciplina": "Multidisciplinar",
+   "topico": "Interpretação de texto em inglês",
+   "assunto": "Interpretação de texto em inglês",
+   "apoioId": "2024-2-apoio-46-47",
+   "enunciado": "Baseando-se no texto, assinale a alternativa correta.",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q46.webp"
+   ],
+   "alternativas": {
+    "A": "O Reino Unido adotou o Sistema Métrico em 1824.",
+    "B": "Todas as ex-colônias britânicas adotam o British Imperial System.",
+    "C": "O sistema de medidas usado nos EUA advém do Sistema Métrico criado em 1965.",
+    "D": "O Imperial System não padronizou as medidas de *pés* e *libras* nos países que as adotam.",
+    "E": "O Sistema Métrico também é conhecido atualmente como Sistema Internacional."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Releia a segunda seção: “The Metric System, or SI (Système International)...”.",
+    "dica2": "Confira datas e afirmações de cada alternativa com o texto.",
+    "resolucao": "O texto diz “The Metric System, or SI (Système International)”: o Sistema Métrico é conhecido também como Sistema Internacional. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "O Reino Unido usou o Imperial System de 1824 a 1965; adotou o métrico em 1965.",
+     "B": "O texto não diz que todas as ex-colônias adotam o sistema imperial.",
+     "C": "O sistema dos EUA vem do British Imperial System.",
+     "D": "O texto diz que o Imperial System PADRONIZOU pés e libras."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q47",
+   "edicao": "2024-2",
+   "numero": 47,
+   "disciplina": "Multidisciplinar",
+   "topico": "Grandezas e unidades",
+   "assunto": "Sistema Internacional de Unidades",
+   "apoioId": "2024-2-apoio-46-47",
+   "enunciado": "Das informações contidas no texto, é possível inferir corretamente que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q47.webp"
+   ],
+   "alternativas": {
+    "A": "Libéria, Myanmar e os Estados Unidos adotam o “metro” e o “quilograma”.",
+    "B": "a América Latina usa o Sistema Imperial de medidas.",
+    "C": "algumas unidades do Sistema Internacional são: m, kg, s, A, K e cd.",
+    "D": "a unidade “ampère” corresponde a todas as grandezas de eletricidade.",
+    "E": "“pés” e “metro” são usados para medir distância tanto no Sistema Imperial, quanto no Sistema Internacional."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "O texto lista as unidades fundamentais do SI.",
+    "dica2": "Associe nomes a símbolos: meter (m), kilogram (kg), second (s), ampere (A), kelvin (K), candela (cd).",
+    "resolucao": "O texto cita metro, quilograma, segundo, ampère, kelvin, mol e candela como unidades do SI; os símbolos m, kg, s, A, K e cd estão entre elas. Alternativa **C**.",
+    "porQueErrada": {
+     "A": "Libéria, Myanmar e EUA são justamente os que NÃO adotaram oficialmente o sistema métrico.",
+     "B": "A América Latina usa o Sistema Métrico.",
+     "D": "O ampère é a unidade de corrente elétrica, não de todas as grandezas elétricas.",
+     "E": "Pés são do sistema imperial; o SI usa o metro."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q48",
+   "edicao": "2024-2",
+   "numero": 48,
+   "disciplina": "Português",
+   "topico": "Linguagem verbal e não verbal",
+   "assunto": "Tirinha: linguagem verbal e não verbal",
+   "apoioId": null,
+   "enunciado": "(Tirinha — ver figura. Uma batata, tomando chá, recebe uma carta: “OBA! É o resultado do meu teste de ancestralidade por DNA.” Ao ler, exclama: “OH MY GOD!”. O papel diz: “Cliente: Sra. Batata Inglesa. Resultado: seus antepassados vieram da América do Sul.”, com um mapa mostrando Peru, Bolívia e Chile.)\n\n<small>&lt;http://tinyurl.com/cwchj35a&gt; Acesso em: 16.02.2024. Original colorido.</small>\n\nA tirinha é um gênero que utiliza linguagem verbal e não verbal na construção de sentido.\n\nAo analisá-la, conclui-se corretamente que",
+   "figura": "questoes/2024-2/fig-q48.webp",
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-2/q48.webp"
+   ],
+   "alternativas": {
+    "A": "a personagem mantém hábitos condizentes com sua cultura ancestral.",
+    "B": "o susto expresso pela personagem evidencia sua falta de conhecimento histórico.",
+    "C": "a influência da cultura estrangeira é assimilada conscientemente pela personagem.",
+    "D": "o resultado do teste demonstra a despreocupação da personagem com sua origem.",
+    "E": "a expressão em inglês, dita pela personagem, é incoerente com o espaço em que está."
+   },
+   "resposta": "B",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [
+    "Descrição da tirinha resumida por mim a partir da imagem (o texto dos balões não está na camada de texto); conferir."
+   ],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Repare na reação da personagem ao ler o resultado do teste de ancestralidade.",
+    "dica2": "A batata (“inglesa”) se espanta ao saber que veio da América do Sul — o que é um fato histórico conhecido.",
+    "resolucao": "A batata é originária dos Andes (Peru, Bolívia, Chile) e foi levada à Europa. O susto da “Sra. Batata Inglesa” mostra que ela desconhecia essa história. Alternativa **B**.",
+    "porQueErrada": {
+     "A": "Ela toma chá à inglesa; não mantém hábitos andinos.",
+     "C": "A influência não é assimilada de forma consciente: ela se surpreende.",
+     "D": "Ela fica abalada com o resultado; não é despreocupação.",
+     "E": "A expressão em inglês combina com a personagem “inglesa”."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q49",
+   "edicao": "2024-2",
+   "numero": 49,
+   "disciplina": "Inglês",
+   "topico": "Interpretação de texto em inglês",
+   "assunto": "Interpretação de texto",
+   "apoioId": "2024-2-apoio-49-51",
+   "enunciado": "De acordo com o texto, o que pode ter levado à destruição da sociedade em questão foi",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q49.webp"
+   ],
+   "alternativas": {
+    "A": "um vulcão.",
+    "B": "um meteoro.",
+    "C": "um terremoto.",
+    "D": "uma epidemia.",
+    "E": "uma guerra."
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Procure no texto a frase que fala da destruição da sociedade.",
+    "dica2": "“The area lies in the shadow of a volcano that ... also may have led to the destruction of the society.”",
+    "resolucao": "O texto diz que o vulcão, além de fertilizar os solos, pode ter levado à destruição da sociedade do vale do Upano. Alternativa **A**.",
+    "porQueErrada": {
+     "B": "Meteoro não é citado.",
+     "C": "Terremoto não é citado.",
+     "D": "Epidemia não é citada.",
+     "E": "Guerra não é citada."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q50",
+   "edicao": "2024-2",
+   "numero": 50,
+   "disciplina": "Inglês",
+   "topico": "Interpretação de texto em inglês",
+   "assunto": "Interpretação de texto",
+   "apoioId": "2024-2-apoio-49-51",
+   "enunciado": "A nova descoberta descrita no texto aponta que, na região Amazônica,",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q50.webp"
+   ],
+   "alternativas": {
+    "A": "havia apenas o povo maia.",
+    "B": "havia muitos vilarejos isolados, que não se conectavam.",
+    "C": "os nativos eram nômades, extrativistas e viviam em pequenos grupos.",
+    "D": "havia inúmeros grupos primitivos que ainda não praticavam a agricultura.",
+    "E": "as sociedades se conectavam por uma grande estrutura de estradas e canais."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Releia o início: “connected by an astounding network of roads and canals”.",
+    "dica2": "Compare a nova descoberta com a crença anterior de que só havia nômades e pequenos assentamentos.",
+    "resolucao": "A descoberta mostra cidades conectadas por uma impressionante rede de estradas e canais, contrariando a ideia de grupos pequenos e isolados. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "O texto cita Machu Picchu (incas); não fala de povo maia na Amazônia.",
+     "B": "O texto diz que estava tudo conectado.",
+     "C": "Essa era a visão antiga que a descoberta derruba.",
+     "D": "O texto diz que provavelmente se dedicavam à agricultura."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q51",
+   "edicao": "2024-2",
+   "numero": 51,
+   "disciplina": "Multidisciplinar",
+   "topico": "América Latina",
+   "assunto": "América pré-colombiana",
+   "apoioId": "2024-2-apoio-49-51",
+   "enunciado": "Com base no texto, é correto afirmar que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q51.webp"
+   ],
+   "alternativas": {
+    "A": "as cidades encontradas no Vale Upano, no estado brasileiro do Amazonas, são mais antigas que a chegada dos primeiros europeus ao território americano.",
+    "B": "as cidades do Vale Upano, quando descobertas por Cristóvão Colombo, foram rapidamente destruídas para dar lugar às atuais metrópoles latino-americanas.",
+    "C": "a ausência de agricultura nas cidades pré-colombianas foi a maior responsável pela extinção dessas cidades, que não suportaram o ônus de comprar alimentos das metrópoles.",
+    "D": "o continente americano já era povoado, quando Cristóvão Colombo ali chegou, e abrigava sociedades que detinham conhecimentos e técnicas complexas em diversas áreas.",
+    "E": "as estradas largas e retas foram projetadas para que pudessem servir de caminho para os primeiros automóveis movidos a combustível fóssil, construídos no continente americano."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Relacione a idade da cidade (cerca de 2 500 anos) com a chegada de Colombo (1492).",
+    "dica2": "Atenção à localização: o Vale do Upano fica no leste do Equador.",
+    "resolucao": "A cidade foi construída há cerca de 2 500 anos e era uma sociedade urbana complexa (estradas retas, plataformas, agricultura). Logo, a América já era povoada por sociedades com conhecimentos complexos antes de Colombo. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "O Vale do Upano fica no Equador, não no estado do Amazonas.",
+     "B": "A cidade é muito anterior a Colombo e não foi destruída por ele.",
+     "C": "O texto diz que provavelmente praticavam agricultura.",
+     "E": "As estradas são de 2 500 anos atrás; não havia automóveis."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q52",
+   "edicao": "2024-2",
+   "numero": 52,
+   "disciplina": "Raciocínio Lógico",
+   "topico": "Sequências e padrões",
+   "assunto": "Sistemas de numeração",
+   "apoioId": null,
+   "enunciado": "Quéchua é uma família de línguas falada por diversos grupos étnicos, ao longo da região da cordilheira dos Andes.\n\nO quadro mostra os dez primeiros numerais nas línguas portuguesa e quéchua.\n\n| Português | um | dois | três | quatro | cinco | seis | sete | oito | nove | dez |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Quéchua | shuc | ishcai | quimsa | chuscu | pichca | sucta | canchis | pusac | iscun | chunca |\n\nNessa família de línguas, no que se refere ao seu sistema de numeração, existem algumas regras que são regulares e não variam. Por exemplo, se o nome de um algarismo está\n\n- antes do numeral 10, isso indica uma multiplicação: *pusac chunca* é oito **vezes** dez, ou seja, 80;\n- depois do numeral 10, isso indica uma adição: *chunca pusac* é dez **mais** oito, ou seja, 18.\n\n<small>D’AMORE, B. **Matemática em Algumas Culturas da América Sdo Sul: uma contribuição à Etnomatemática**. Boletim de Educação Matemática, vol.16, n.19, 2003. Adaptado.</small>\n\nSeguindo a lógica de formação numérica apresentada no texto, o numeral trinta e nove (39), na língua quéchua, é",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q52.webp"
+   ],
+   "alternativas": {
+    "A": "*quimsa chunca iscun.*",
+    "B": "*quimsa iscun chunca.*",
+    "C": "*chunca quimsa iscun.*",
+    "D": "*iscun chunca quimsa.*",
+    "E": "*iscun quinsa chunca.*"
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Use as duas regras: algarismo ANTES de chunca multiplica; DEPOIS, soma.",
+    "dica2": "$39 = 3 \\times 10 + 9$: primeiro “três vezes dez”, depois “mais nove”.",
+    "resolucao": "“Três vezes dez” = *quimsa chunca* (30); somar 9 coloca *iscun* depois: *quimsa chunca iscun* = $3 \\times 10 + 9 = 39$ — **A**.",
+    "porQueErrada": {
+     "B": "Não segue o padrão: *chunca* precisa ficar entre o multiplicador (antes) e a parcela somada (depois).",
+     "C": "*chunca quimsa* = 13, e *iscun* depois daria 22.",
+     "D": "*iscun chunca* = 90, e *quimsa* depois = 93.",
+     "E": "Leitura invertida (e com grafia “quinsa”); não forma 39."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q53",
+   "edicao": "2024-2",
+   "numero": 53,
+   "disciplina": "Multidisciplinar",
+   "topico": "América Latina",
+   "assunto": "Povos andinos",
+   "apoioId": null,
+   "enunciado": "Os queros são descendentes de uma linhagem inca que, até hoje, fala a língua quéchua e mantém a tradição do culto à Pachamama (Mãe Terra) e aos Apus (espíritos das montanhas). São camponeses e pastores que valorizam o amor, o respeito e a comunicação com a terra, trazendo consigo o Sumak Kausay, o “Bem-Viver”; o Ayni, a reciprocidade com a vida; e o Ayllu, a compreensão da vida coletiva e em comunidade.\n\n<small>&lt;http://tinyurl.com/2umjhehd&gt; Acesso em: 08.02.2024. Adaptado.</small>\n\nSegundo o texto, é correto afirmar que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q53.webp"
+   ],
+   "alternativas": {
+    "A": "os queros adotam um estilo de vida displicente e descuidado, privilegiando a religiosidade em detrimento do trabalho.",
+    "B": "o estilo de vida baseado na satisfação dos desejos e interesses individuais, em detrimento das demandas coletivas, é predominante nas comunidades dos queros.",
+    "C": "a organização social e religiosa dos queros baseia-se na valorização da vida em comunidade e no respeito à natureza como elementos centrais para alcançar o “Bem-Viver”.",
+    "D": "os queros modernizaram a língua e a tradição incas, integrando-se à vida urbana das sociedades contemporâneas, modificando tanto hábitos quanto costumes.",
+    "E": "o culto à Pachamama impede que os queros realizem, a contento, as atividades econômicas como o cultivo de terra e o pastoreio de animais."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Identifique os valores dos queros: Pachamama, Sumak Kausay, Ayni, Ayllu.",
+    "dica2": "Bem-Viver, reciprocidade e vida coletiva são as ideias centrais.",
+    "resolucao": "Os queros valorizam a vida coletiva (Ayllu), a reciprocidade (Ayni) e o respeito à natureza (Pachamama), elementos centrais para o “Bem-Viver”. Alternativa **C**.",
+    "porQueErrada": {
+     "A": "O texto não fala de descuido; diz que são camponeses e pastores.",
+     "B": "É o contrário: valorizam o coletivo.",
+     "D": "O texto diz que mantêm a língua e a tradição.",
+     "E": "O texto não diz que o culto impede o trabalho."
+    }
+   }
+  },
+  {
+   "id": "2024-2-q54",
+   "edicao": "2024-2",
+   "numero": 54,
+   "disciplina": "História",
+   "topico": "América Latina",
+   "assunto": "Colonização espanhola da América",
+   "apoioId": null,
+   "enunciado": "Leia o texto que um missionário dominicano escreveu aos reis da Espanha em 1565.\n\n> Todas as guerras que chamamos de conquista foram e são injustíssimas. Nós usurpamos todos os reinos e senhorios das Índias. As *encomiendas* e *repartimentos* de índios são cruéis e tirânicos, todos os que se beneficiam delas estão sempre em pecado mortal e, se não renunciarem a essas práticas, não poderão se salvar. Todo o ouro, a prata, as pérolas e outras riquezas que foram à Espanha são roubados e, se não forem devolvidos, quem os tomou não poderá se salvar. Todas as pessoas de quem roubamos, em qualquer parte, têm direito adquirido de nos fazer guerra justíssima e este direito valerá até o dia do Juízo Final.\n\n<small>LUSTOSA, Oscar de Figueiredo. “Notas para um centenário: Bartolomeu de Las Casas (1474-1575)”. In: **Revista de História**. V. 51, nº 102, p. 717-729, 1975. Traduzido e adaptado.</small>\n\nSegundo o texto,",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-2/q54.webp"
+   ],
+   "alternativas": {
+    "A": "as regras do direito internacional permitiram que os povos colonizados na Ásia renunciassem a práticas tirânicas.",
+    "B": "as guerras contra os nativos foram uma justa resposta aos ataques e aos roubos praticados pelos americanos.",
+    "C": "a colonização do continente americano ocorreu em um contexto de harmonia entre europeus e colonizados.",
+    "D": "a presença europeia na Ásia ocorreu em condições adversas, tornando os espanhóis vítimas da crueldade dos indianos.",
+    "E": "a conquista espanhola da América foi marcada pela opressão e pela violência contra os povos nativos da região."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Leia o tom do missionário: guerras “injustíssimas”, práticas “cruéis e tirânicas”, riquezas “roubadas”.",
+    "dica2": "O texto fala da conquista das “Índias” (América) pelos espanhóis.",
+    "resolucao": "O dominicano (Las Casas) denuncia a violência da conquista espanhola: guerras injustas, *encomiendas* cruéis, saque de riquezas. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "O texto fala da América (as “Índias”), não da Ásia.",
+     "B": "O texto diz que as guerras foram injustas e que os povos roubados é que teriam direito à guerra.",
+     "C": "O texto descreve opressão, não harmonia.",
+     "D": "As “Índias” aqui são a América; quem sofria a crueldade eram os nativos."
+    }
+   }
+  }
+ ],
+ "redacao": {
+  "tema": "Como superar a permanente exploração da América Latina?",
+  "instrucao": "A partir da coletânea apresentada, elabore um texto narrativo ou um texto dissertativo-argumentativo explorando o seguinte tema:",
+  "coletanea": "**Texto I** (figura: mapa-múndi em que a América do Sul e a África aparecem escavadas, enquanto montes de recursos se acumulam sobre a América do Norte e a Europa)\n\n<small>&lt;http://tinyurl.com/495zpe68&gt; Acesso em: 16.02.2024.</small>\n\n**Texto II**\n\nAlguns países se especializam em ganhar e outros em perder. Nossa comarca no mundo, que hoje chamamos América Latina, foi precoce: especializou-se em perder desde os remotos tempos em que os europeus do Renascimento se aventuraram pelos mares e lhe cravaram os dentes na garganta. Passaram-se os séculos e a América Latina aprimorou suas funções. Ela já não é o reino das maravilhas em que a realidade superava a fábula e a imaginação era humilhada pelos troféus da conquista, as jazidas de ouro e as montanhas de prata. Mas a região continua trabalhando como serviçal, continua existindo para satisfazer as necessidades alheias, como fonte e reserva de petróleo e ferro, de cobre e carne, frutas e café, matérias-primas e alimentos destinados aos países ricos que, consumindo-os, ganham muito mais do que ganha a América Latina ao produzi-los.\n\n<small>Eduardo Galeano, *As Veias Abertas da América Latina*.</small>\n\n**Texto III**\n\nO capital humano é essencial em todos os aspectos do progresso humano. Desenvolver o capital humano ajuda as pessoas a melhorarem suas condições socioeconômicas e nos ajuda a alcançar nosso potencial por meio do acúmulo de conhecimento e de habilidades necessárias para tudo, desde conseguir o primeiro emprego até conseguir resolver grandes problemas como a mudança climática. Esse conhecimento também é fundamental para ajudar os países a reduzirem a pobreza e a desigualdade, aumentar a produtividade e acelerar o crescimento econômico. Pesquisas indicam que aumentar as habilidades cognitivas da força de trabalho de um país significa aumentar também o PIB.\n\nEntão, para melhorar a vida dos cidadãos e lidar melhor com nossos desafios compartilhados, devemos investir mais no desenvolvimento humano. Este é o caminho para o Brasil e para a América Latina: aumentar nossos investimentos em capital humano.\n\n<small>&lt;https://tinyurl.com/4jb5pmwd&gt; Acesso em: 01.04.2024. Adaptado.</small>",
+  "orientacoes": "- **Narração** – explore adequadamente os elementos desse gênero: fato(s), personagem(ns), tempo e lugar.\n- **Dissertação** – selecione, organize e relacione os argumentos, fatos e opiniões para sustentar suas ideias e pontos de vista.\n\nAo elaborar seu texto: atribua um título; não o redija em versos; organize-o em parágrafos; empregue apenas a norma culta; não copie os textos da coletânea e da prova; faça um rascunho antes.",
+  "figura": "questoes/2024-2/fig-redacao.webp",
+  "imagemOriginal": [
+   "questoes/2024-2/redacao.webp",
+   "questoes/2024-2/redacao-2.webp",
+   "questoes/2024-2/redacao-3.webp"
+  ]
+ }
+}

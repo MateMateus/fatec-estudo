@@ -1,0 +1,2254 @@
+{
+ "edicao": "2024-1",
+ "rotulo": "1º sem 2024",
+ "exame": "2024-01-07",
+ "simulado": false,
+ "gabaritoRetificado": false,
+ "totalQuestoes": 54,
+ "apoios": {
+  "2024-1-apoio-06-07": {
+   "id": "2024-1-apoio-06-07",
+   "questoes": [
+    6,
+    7
+   ],
+   "texto": "O Museu do Louvre em Paris, na França, é atualmente o museu mais visitado do mundo.\n\n**Número de visitantes ao Museu do Louvre de 2007 a 2022 (em milhões)** (gráfico de barras — ver figura)\n\n| Ano | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Visitantes (milhões) | 8,3 | 8,5 | 8,5 | 8,5 | 8,9 | 9,7 | 9,3 | 9,3 | 8,6 | 7,3 | 8,1 | 10,2 | 9,6 | 2,7 | 2,8 | 7,7 |\n\n<small>Fonte dos dados: &lt;https://tinyurl.com/8973c75k&gt; Acesso em: 19.10.2023.</small>",
+   "figura": "questoes/2024-1/fig-apoio-06-07.webp",
+   "imagemOriginal": [
+    "questoes/2024-1/apoio-06-07.webp"
+   ]
+  },
+  "2024-1-apoio-08-10": {
+   "id": "2024-1-apoio-08-10",
+   "questoes": [
+    8,
+    9,
+    10
+   ],
+   "texto": "The longstanding mystery surrounding Antarctica’s Blood Falls has finally been solved. The deep red falls were first discovered in Antarctica in 1911 where scientists noticed a river had stained the surrounding cliff of ice with a dark red color. Previously, they had believed it was due to algae discoloring the water, however that hypothesis was never verified.\n\nNow, thanks to research by the University of Alaska Fairbanks, we know the true origin of the Blood Falls flowing from the Taylor Glacier. The deep red coloring is **due to** oxidized iron in brine saltwater, the same process that gives iron a dark red color when it rusts. When the iron bearing saltwater comes into contact with oxygen the iron undergoes oxidation and takes on a red coloring, in effect dying the water to a deep red color. The research team calculates that the brine water takes approximately 1.5 million years to finally reach the Blood Falls as it makes its way through fissures and channels in the glacier.\n\n<small>&lt;https://tinyurl.com/22vb439j&gt; Acesso em: 16.08.2023.</small>",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-1/apoio-08-10.webp"
+   ]
+  },
+  "2024-1-apoio-13-14": {
+   "id": "2024-1-apoio-13-14",
+   "questoes": [
+    13,
+    14
+   ],
+   "texto": "Na ilha de Marajó, pertencente ao Pará, a arte marajoara é composta principalmente por artefatos de cerâmica trabalhados de maneira cuidadosa e detalhada. Para isso, povos pré-históricos brasileiros daquela região aplicavam técnicas de combinação de cores que tornavam as peças sofisticadas e requintadas. Essas cores eram extraídas de elementos da natureza local, como urucum, caulim, e jenipapo.\n\n<small>&lt;https://tinyurl.com/2s474vzp&gt; Acesso em: 23.08.23. Adaptado.</small>\n\nNo Pará, podemos visitar diversos museus que expõem a arte Marajoara. Considere que, em uma dessas exposições, haja um vaso de cerâmica em formato de um cilindro circular reto, com 30 cm de altura e raio da base igual a 10 cm.",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-1/apoio-13-14.webp"
+   ]
+  },
+  "2024-1-apoio-15-16": {
+   "id": "2024-1-apoio-15-16",
+   "questoes": [
+    15,
+    16
+   ],
+   "texto": "Questão **14** Leia o texto para responder às questões 15 e 16.\n\nCândido Portinari, um dos principais pintores brasileiros do século 20, residiu em uma casa que hoje é o Museu Casa de Portinari, localizado no interior do estado de São Paulo. Há alguns anos, em um dos cômodos da casa, um pesquisador encontrou um pontinho azul em um reboco e foi descascando a parede até chegar a uma pintura oculta. Seria Portinari o autor da misteriosa obra? A análise química pode ajudar a responder a esse mistério.\n\nUma das técnicas utilizadas para análise é a de fluorescência em raios X, em que os pesquisadores emitem quantidades moderadas de raios X sobre a pintura, excitando os elétrons dos elementos constituintes das tintas. Quando o elétron retorna para o estado fundamental, ocorre emissão de luz cuja cor e intensidade variam de um elemento químico para outro, o que permite identificar o composto presente na tinta. Segundo os pesquisadores, o verde de Portinari era obtido com sais de cromo ou uma mistura de sais de cobalto e cádmio. No branco, há a presença do óxido de zinco; no vermelho, há, em geral, sais e óxidos de ferro, manganês, cádmio e selênio.\n\n<small>&lt;https://tinyurl.com/ykp5t3zp&gt; Acesso em: 20.08.2023.Adaptado.</small>",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-1/apoio-15-16.webp"
+   ]
+  },
+  "2024-1-apoio-18-19": {
+   "id": "2024-1-apoio-18-19",
+   "questoes": [
+    18,
+    19
+   ],
+   "texto": "(Tirinha em inglês — ver figura. Título: “Cientirinhas #48 — Songs to listen to doing scientific facepalm”. Nos três quadrinhos seguintes, a personagem cobre o rosto com a mão ao ouvir trechos de canções: no segundo, a letra fala de uma época em que dinossauros andavam pela Terra enquanto homens vagavam por ela; no terceiro, a letra fala de ouvir uma voz conhecida “a couple of light-years ago”; no quarto, a letra fala de ouvir o trovão e se virar antes de o relâmpago cair.)\n\n<small>&lt;https://tinyurl.com/3yp3w7df&gt; Acesso em: 25.08.2023. Original colorido.</small>",
+   "figura": "questoes/2024-1/fig-apoio-18-19.webp",
+   "imagemOriginal": [
+    "questoes/2024-1/apoio-18-19.webp"
+   ]
+  },
+  "2024-1-apoio-23-24": {
+   "id": "2024-1-apoio-23-24",
+   "questoes": [
+    23,
+    24
+   ],
+   "texto": "Pintado com terra e cinzas das florestas, o professor e ativista indígena Ari Uru-Eu-Wau-Wau, que atuava como guardião da Terra Indígena Uru-Eu-Wau-Wau, agora tem a sua imagem gravada em um paredão, nos arredores da Catedral da Sé, na cidade de São Paulo.\n\nA pintura foi uma iniciativa do ativista e grafiteiro Thiago Mundano para os 469 anos de São Paulo. Ele, junto com outros artistas, fez a releitura da obra Bananal, de Lasar Segall, trazendo o ativista indígena como protagonista da intervenção.\n\n<small>&lt;https://tinyurl.com/2s4f37v6&gt; Acesso em: 25.08.2023. Adaptado.</small>",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-1/apoio-23-24.webp"
+   ]
+  },
+  "2024-1-apoio-39-40": {
+   "id": "2024-1-apoio-39-40",
+   "questoes": [
+    39,
+    40
+   ],
+   "texto": "Os indígenas Yanomami desempenham um papel fundamental na constituição da sociedade brasileira, contribuindo de maneira significativa para a riqueza e a diversidade do panorama cultural do país. No entanto, a presença do garimpo na terra indígena Yanomami contaminou a água dos rios da região com mercúrio, o que representa uma ameaça à existência dessa cultura. Na extração do ouro, os garimpeiros utilizam bateia e água para separar pequenas partículas de ouro da areia e das outras partículas menores. Porém, para separar pequenas partículas de ouro de outros sedimentos, os garimpeiros utilizam outro processo que consiste em adicionar mercúrio à mistura coletada no garimpo. Após esse processo, o mercúrio é descartado nos rios, e a contaminação da água faz o mercúrio atingir quase que diretamente os indígenas, o que provoca impactos na saúde dessa população.\n\nA análise de amostras de 4,2 gramas de cabelo dos indígenas revelou a presença de 25,2 microgramas de mercúrio. Essa quantidade superou o limite de 2 microgramas de mercúrio por grama de cabelo tolerado pela Organização Mundial da Saúde (OMS). O índice é considerado altíssimo por especialistas, que preveem doenças graves a essa população em médio e longo prazo.\n\n<small>&lt;https://tinyurl.com/uyypkzjn&gt; Acesso em: 23.08.2023. Adaptado.</small>",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-1/apoio-39-40.webp"
+   ]
+  },
+  "2024-1-apoio-41-42": {
+   "id": "2024-1-apoio-41-42",
+   "questoes": [
+    41,
+    42
+   ],
+   "texto": "**NFT X Sustentabilidade**\n\nBens não fungíveis são aqueles cujo valor é variável e não é considerado fixo, como, por exemplo, obras de arte.\n\nNFT (*Non-Fungible Token* ou Token Não Fungível) é uma espécie de “certificação digital” que usa a tecnologia de entrelaçamento pela criptografia *blockchain* como elemento validador para bens não fungíveis. Essa tecnologia visa definir a originalidade, a autenticidade e a exclusividade de um bem digital, tais como obras de arte e seus certificados, imagens, pinturas, músicas, vídeos, documentos em geral etc.\n\nApesar do avanço que essa tecnologia representa, em 2021, a Universidade de Cambridge (Inglaterra) publicou um artigo alertando que, em virtude da constante mineração de dados executada por vários computadores potentes conectados simultaneamente à internet, o consumo de energia provocado pelo *blockchain*, em 1 ano, pode ser até maior do que o consumo anual de um país como a Argentina (cerca de $120 \\times 10^{9}$ kWh). Por exemplo, em apenas uma hora, a principal operadora de NFT/*blockchain* atualmente chega a consumir 50 kWh de energia por uma transação realizada. Além do mais, podem ocorrer milhares dessas transações por dia.\n\nPara manter essas operações em funcionamento, geralmente os equipamentos são conectados em rede de energia que gera impacto ambiental. É o caso da produção de energia por hidrelétricas, cujo movimento das turbinas aquece a água, que é dissipada, parcialmente, por evaporação, mas também é devolvida para os rios. O ponto crucial é que a liberação dessas águas mais quentes pode acabar com a vida próxima, podendo provocar problemas na flora e na fauna ao redor desses rios.",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-1/apoio-41-42.webp"
+   ]
+  },
+  "2024-1-apoio-51-53": {
+   "id": "2024-1-apoio-51-53",
+   "questoes": [
+    51,
+    52,
+    53
+   ],
+   "texto": "**Se**<sup>I</sup> fosse possível abstrair o sentido e pensar nas palavras como tijolos de uma construção, eu diria que esses tijolos representam um modo de organizar a matéria, e **que**<sup>II</sup> enquanto organização eles exercem papel ordenador sobre a nossa mente. Quer percebamos claramente ou não, o caráter de coisa organizada da obra literária torna-se um fator **que**<sup>III</sup> nos deixa mais capazes de ordenar a nossa própria mente e sentimentos; e, em consequência, mais capazes de organizar a visão que temos do mundo.\n\n**Por isso**<sup>IV</sup>, um poema hermético, de entendimento difícil, sem nenhuma alusão tangível à realidade do espírito ou do mundo, pode funcionar neste sentido, pelo fato de ser um tipo de ordem, sugerindo um modelo de superação do caos. A produção literária tira as palavras do nada e **as**<sup>V</sup> dispõe como todo articulado. Este é o primeiro nível humanizador, ao contrário do que geralmente **se**<sup>VI</sup> pensa. A organização da palavra comunica-se ao nosso espírito e **o**<sup>VII</sup> leva, primeiro, **a**<sup>VIII</sup> se organizar; em seguida, a organizar o mundo. Isto ocorre desde **as**<sup>IX</sup> formas mais simples, como a quadrinha, o provérbio, a história de bichos, que sintetizam a experiência e a reduzem a sugestão, norma, conselho ou simples espetáculo mental.\n\n<small>Antonio Candido, Direito à Literatura. In: *Vários Escritos*. Rio de Janeiro: Ouro sobre Azul, 2011, 179 p.</small>",
+   "figura": null,
+   "imagemOriginal": [
+    "questoes/2024-1/apoio-51-53.webp"
+   ]
+  }
+ },
+ "questoes": [
+  {
+   "id": "2024-1-q01",
+   "edicao": "2024-1",
+   "numero": 1,
+   "disciplina": "Raciocínio Lógico",
+   "topico": "Lógica proposicional",
+   "assunto": "Lógica proposicional (condicional)",
+   "apoioId": null,
+   "enunciado": "**Se a realidade virtual é entendida como a capacidade de criar ambientes que não existem na natureza, então ela foi uma criação do paleolítico**, um exemplo são as pinturas rupestres. Entretanto, por volta de 3 500 a.C., surgiu a forma mais poderosa de realidade virtual: a escrita, que transformava o registro oral em algo concreto, capaz de durar para sempre.\n\n<small>Revista Super Interessante, edição 453, julho 2023, p.5. Adaptado.</small>\n\nAo considerar a frase destacada em negrito no texto, é correto afirmar que o conectivo lógico utilizado",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q01.webp"
+   ],
+   "alternativas": {
+    "A": "apresenta uma oposição de ideias entre duas proposições, e representa a operação de negação.",
+    "B": "“soma” as ideias apresentadas por duas proposições, e representa a operação de conjunção.",
+    "C": "une proposições cujas ideias nunca poderiam ocorrer simultaneamente, e representa a operação de disjunção.",
+    "D": "subordina a ocorrência da segunda proposição à concretização da primeira proposição, e representa a operação condicional.",
+    "E": "estabelece a equivalência entre as ideias presentes em ambas as proposições, e representa a operação bicondicional."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Identifique o conectivo da frase em negrito: “Se ..., então ...”.",
+    "dica2": "“Se p, então q” é a forma típica de qual operação lógica?",
+    "resolucao": "A frase tem a estrutura “**Se** a realidade virtual é..., **então** ela foi uma criação do paleolítico”: a segunda parte depende da primeira. É a condicional ($p \\rightarrow q$). Alternativa **D**.",
+    "porQueErrada": {
+     "A": "Não há oposição nem negação.",
+     "B": "Conjunção é “e” ($p \\wedge q$).",
+     "C": "Disjunção é “ou” ($p \\vee q$).",
+     "E": "Bicondicional é “se e somente se”."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q02",
+   "edicao": "2024-1",
+   "numero": 2,
+   "disciplina": "História",
+   "topico": "Pré-história",
+   "assunto": "Pré-história e arte rupestre",
+   "apoioId": null,
+   "enunciado": "A diversidade do registro gráfico rupestre no território nacional é impressionante devido à multiplicidade de suas temáticas, ao grau de abstração intelectual das representações e às diversas técnicas de confecção dos registros rupestres realizados pelos grupos humanos do passado. O que torna evidente, de algum modo, que os inscritos nas rochas foram realizados por uma multiplicidade de grupos, em tempos imemoriais, com seus inúmeros interesses e com suas complexidades artísticas, políticas e socioculturais.\n\n<small>JUSTAMAND, M.; MARTINELLI, S. A.; OLIVEIRA, G. F.; SILVA, S. D. B. “A arte rupestre em perspectiva histórica: uma história escrita nas rochas”.</small>\n\n<small>In: Revista Arqueologia Pública. Campinas, SP. V. 11, n. 1, p.130-172, julho/2017.</small>\n\nDe acordo com o texto, é correto afirmar que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q02.webp"
+   ],
+   "alternativas": {
+    "A": "o número reduzido de registros gráficos em território nacional impede a realização de estudos sobre a diversidade dos grupos humanos do passado.",
+    "B": "o estudo sistemático dos registros rupestres revelou a existência de um padrão de temática repetitivo, que se estendeu por todo o território nacional.",
+    "C": "o significado dos registros rupestres em território nacional varia de acordo com o contexto, a tecnologia e a organização de cada um dos diferentes povos do passado.",
+    "D": "os inscritos nas rochas foram realizados por povos que, pela ausência de abstração intelectual, desenvolveram técnicas rudimentares para a confecção de registros.",
+    "E": "os grupos humanos do passado deixaram registros que, pela multiplicidade de interesses, revelam ter sido produzidos por um único povo."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "O texto destaca a diversidade dos registros rupestres e a multiplicidade de grupos que os fizeram.",
+    "dica2": "Procure a alternativa compatível com “multiplicidade de grupos, com seus inúmeros interesses e complexidades”.",
+    "resolucao": "Se os registros foram feitos por muitos grupos diferentes, com técnicas e interesses próprios, seu significado varia de acordo com o contexto e a organização de cada povo. Alternativa **C**.",
+    "porQueErrada": {
+     "A": "O texto fala de uma diversidade “impressionante”, não de um número reduzido.",
+     "B": "O texto destaca a multiplicidade de temáticas, não um padrão repetitivo.",
+     "D": "O texto menciona alto grau de abstração intelectual.",
+     "E": "O texto diz que foram vários grupos, não um único povo."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q03",
+   "edicao": "2024-1",
+   "numero": 3,
+   "disciplina": "Biologia",
+   "topico": "Pré-história",
+   "assunto": "Pré-história e arte rupestre",
+   "apoioId": null,
+   "enunciado": "No Brasil, o Parque Nacional da Serra da Capivara, no Piauí, abriga o maior e mais antigo acervo rupestre da América do Sul. Essa arte se caracteriza por pinturas e gravuras encontradas nos sítios arqueológicos, feitas pelos grupos pré-históricos que habitavam a região. Esses grupos utilizavam, em suas pinturas, carvão, argila de várias cores e minerais triturados. Acredita-se ainda que usassem substâncias como sangue, clara de ovo, resinas vegetais, excrementos e saliva humana para ajudar na fixação dos pigmentos. Essas pinturas retratavam o cotidiano da época, os rituais religiosos, as práticas humanas em adoração ao redor de árvores e em representações de danças coletivas, de caças ou de lutas. Além disso, representavam também figuras de animais, como capivaras, tatus, onças, cervos, entre outros.\n\n<small>&lt;https://tinyurl.com/yx3cab3y&gt; Acesso em: 21.08.2023. Adaptado.</small>\n\nDe acordo com o texto, esse importante patrimônio cultural brasileiro auxilia os pesquisadores nos estudos sobre",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q03.webp",
+    "questoes/2024-1/q03-2.webp"
+   ],
+   "alternativas": {
+    "A": "os vários tipos de ferramentas, de resinas, de óleos e de tintas, fabricados e comercializados pelos povos pré-cambrianos , para realizar pinturas e gravuras encontradas nos sítios arqueológicos.",
+    "B": "as etapas detalhadas dos processos de criação e de domesticação dos animais selvagens, como capivaras e onças, os quais eram utilizados nos serviços de tração animal nas plantações.",
+    "C": "o desenvolvimento das atuações sociais e culturais do homem pré-histórico, e sobre suas práticas e costumes representados na caça, na dança e na luta.",
+    "D": "os conflitos entre os povos indígenas e os europeus, durante as etapas da colonização no Brasil, que tinham por objetivo a exploração dos recursos naturais do país.",
+    "E": "os rituais religiosos envolvendo sacrifícios dos grandes animais, como os dinossauros, que eram oferecidos aos deuses junto aos pedidos de chuvas e de boas colheitas."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Releia o que as pinturas retratavam: cotidiano, rituais, danças, caças, lutas.",
+    "dica2": "Que tipo de informação esse acervo dá aos pesquisadores sobre os grupos pré-históricos?",
+    "resolucao": "As pinturas mostram o cotidiano, os rituais, as danças, as caças e as lutas, ajudando a estudar a vida social e cultural do homem pré-histórico. Alternativa **C**.",
+    "porQueErrada": {
+     "A": "Os povos eram pré-históricos (o termo “pré-cambrianos” é geológico) e não fabricavam produtos para comercializar.",
+     "B": "O texto não fala de domesticação nem de tração animal.",
+     "D": "As pinturas são muito anteriores à colonização.",
+     "E": "Dinossauros e humanos não conviveram."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q04",
+   "edicao": "2024-1",
+   "numero": 4,
+   "disciplina": "Multidisciplinar",
+   "topico": "Razão e proporção",
+   "assunto": "Povos pré-colombianos e razão/porcentagem",
+   "apoioId": null,
+   "enunciado": "O *atlatl* é um artefato manual asteca que encaixa na parte traseira de uma lança e pode impulsioná-la a uma velocidade de 150 km/h, além de fazê-la gerar uma pressão que chega a 75 kgf/cm² em seu alvo. Trata-se de uma estrutura capaz de intensificar o arremesso da lança por seu usuário, tornando-a mais letal que um leão e mais veloz que um guepardo, uma vez que a pressão da mordida de um leão gera 50 kgf/cm² e que um guepardo, perseguindo uma presa, chega a 130 km/h.\n\n<small>Fonte dos dados: *Revista Super Interessante*, edição 453, julho 2023, p.5.</small>\n\nAo ler o texto, é correto afirmar que o *atlatl* provavelmente poderia ser encontrado em sítios arqueológicos localizados na região do atual \\_\\_\\_**I**\\_\\_\\_, que se situa no hemisfério \\_\\_\\_**II**\\_\\_\\_, dado ser esta a região habitada pela civilização referida no texto, antes da chegada de Cristóvão Colombo ao continente americano em 1492. Além disso, esse artefato intensifica o arremesso da lança por seu usuário em cerca de \\_\\_\\_**III**\\_\\_\\_% no que se refere à \\_\\_\\_**IV**\\_\\_\\_ do felino.\n\nAssinale a alternativa que completa corretamente os espaços numerados.",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q04.webp"
+   ],
+   "alternativas": {
+    "A": "I: México — II: Norte — III: 15 — IV: velocidade",
+    "B": "I: Peru — II: Norte — III: 15 — IV: velocidade",
+    "C": "I: México — II: Sul — III: 25 — IV: velocidade",
+    "D": "I: Peru — II: Sul — III: 25 — IV: pressão",
+    "E": "I: México — II: Norte — III: 15 — IV: pressão"
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Três passos: onde viviam os astecas, em que hemisfério fica essa região e a comparação percentual com o felino.",
+    "dica2": "Compare o *atlatl* com o guepardo (velocidade: 150 × 130 km/h) e com o leão (pressão: 75 × 50 kgf/cm²).",
+    "resolucao": "Os astecas viviam no atual **México**, no hemisfério **Norte**. Velocidade: $\\dfrac{150 - 130}{130} \\approx 15\\%$ acima do guepardo; na pressão, seria 50% acima do leão. Como o percentual é cerca de **15%**, a grandeza é a **velocidade**. Alternativa **A**.",
+    "porQueErrada": {
+     "B": "Peru era território inca, não asteca.",
+     "C": "O México fica no hemisfério Norte, e 25% não corresponde a nenhuma comparação.",
+     "D": "O Peru (incas) fica no hemisfério Sul, e na pressão a diferença é de 50%.",
+     "E": "Em relação à pressão o aumento é de 50%, não de 15%."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q05",
+   "edicao": "2024-1",
+   "numero": 5,
+   "disciplina": "Geografia",
+   "topico": "Cartografia",
+   "assunto": "Cartografia",
+   "apoioId": null,
+   "enunciado": "A prática de traçar mapas é antiga. O mais antigo mapa que representa um Estado, foi produzido na Suméria, em uma pequena tábua de argila. Já os gregos, por volta do século VI a.C. elaboraram mapas decorrentes de navegações e de expedições militares.\n\nCom o início das Grandes Navegações, a Cartografia ressurge como meio de representação das novas descobertas.\n\nO processo de representação de uma superfície esférica em uma superfície plana recebe a denominação de projeção cartográfica.\n\nCartografia, portanto, é a arte e a ciência de, graficamente, representar uma área geográfica em uma superfície plana.\n\n<small>&lt;https://tinyurl.com/45pke5xp&gt; Acesso em: 22.08.2023. Adaptado.</small>\n\nCom base no texto, é correto afirmar que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q05.webp",
+    "questoes/2024-1/q05-2.webp"
+   ],
+   "alternativas": {
+    "A": "a Cartografia nasceu como ciência, mas, com o decorrer dos séculos, transformou-se em arte.",
+    "B": "os mapas da Antiguidade já eram elaborados com a utilização de técnicas de sensoriamento remoto.",
+    "C": "o mapa mais antigo encontrado representava um Estado, data do século IV a.C. e foi produzido na Grécia.",
+    "D": "a projeção cartográfica foi desenvolvida para permitir a representação da esfericidade terrestre em um plano.",
+    "E": "a arte de traçar mapas começa com os gregos, no século V a.C., e se expande com os sumérios, que descobriram a argila."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Releia a definição de projeção cartográfica dada no texto.",
+    "dica2": "“Representação de uma superfície esférica em uma superfície plana”.",
+    "resolucao": "O texto define projeção cartográfica como o processo de representar a superfície esférica da Terra em um plano. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "O texto define a Cartografia como arte e ciência, sem essa sequência temporal.",
+     "B": "Sensoriamento remoto é uma tecnologia moderna.",
+     "C": "O mapa mais antigo é sumério, numa tábua de argila.",
+     "E": "O texto diz que os sumérios são anteriores aos gregos e não fala de “descobrir a argila”."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q06",
+   "edicao": "2024-1",
+   "numero": 6,
+   "disciplina": "Matemática",
+   "topico": "Estatística",
+   "assunto": "Estatística (moda e mediana)",
+   "apoioId": "2024-1-apoio-06-07",
+   "enunciado": "Analisando os dados do número de visitantes ao Museu do Louvre, em milhões, assinale a alternativa que apresenta, correta e respectivamente, a moda e a mediana desse conjunto.",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q06.webp"
+   ],
+   "alternativas": {
+    "A": "8,5 e 9,3",
+    "B": "8,5 e 8,6",
+    "C": "8,5 e 8,5",
+    "D": "10,2 e 8,6",
+    "E": "10,2 e 8,5"
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Moda = valor que mais se repete; mediana = valor central dos dados ordenados.",
+    "dica2": "Ordene os 16 valores do gráfico; com quantidade par, a mediana é a média dos dois centrais (8º e 9º).",
+    "resolucao": "Valores: 8,3; 8,5; 8,5; 8,5; 8,9; 9,7; 9,3; 9,3; 8,6; 7,3; 8,1; 10,2; 9,6; 2,7; 2,8; 7,7. **Moda** = 8,5 (aparece 3 vezes).\n\nOrdenados: 2,7; 2,8; 7,3; 7,7; 8,1; 8,3; 8,5; **8,5; 8,5**; 8,6; 8,9; 9,3; 9,3; 9,6; 9,7; 10,2. O 8º e o 9º são 8,5 → **mediana** = 8,5. Alternativa **C**.",
+    "porQueErrada": {
+     "A": "9,3 aparece duas vezes, mas não é o valor central.",
+     "B": "8,6 é o 10º valor; a mediana fica entre o 8º e o 9º.",
+     "D": "10,2 é o valor máximo, não a moda.",
+     "E": "10,2 é o valor máximo, não a moda."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q07",
+   "edicao": "2024-1",
+   "numero": 7,
+   "disciplina": "Multidisciplinar",
+   "topico": "Leitura de gráficos e tabelas",
+   "assunto": "Leitura de gráficos e atualidades",
+   "apoioId": "2024-1-apoio-06-07",
+   "enunciado": "A análise do gráfico permite notar variações quanto ao número de visitantes ano a ano. Em relação ao ano anterior, é correto afirmar que, no ano de",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q07.webp"
+   ],
+   "alternativas": {
+    "A": "2009, devido à pandemia provocada pelo vírus H1N1, que ficou conhecida como gripe suína, registrou-se uma redução no número de visitantes.",
+    "B": "2015, em razão do roubo da Monalisa, famosa obra de Leonardo da Vinci e principal atração de turistas ao museu, houve um aumento no número de visitantes.",
+    "C": "2019, em decorrência de um incêndio que manteve o museu fechado por mais de um ano para obras de reparo, ocorreu uma redução no número de visitantes.",
+    "D": "2020, por causa da pandemia de covid-19, doença causada pelo coronavírus SARS-CoV-2, verificou-se uma redução no número de visitantes.",
+    "E": "2022, em virtude do fechamento das fronteiras da França por conta de sua saída da União Europeia, aconteceu um aumento no número de visitantes."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Procure no gráfico as grandes quedas e relacione-as a fatos históricos reais.",
+    "dica2": "A maior queda acontece em 2020 (de 9,6 para 2,7 milhões).",
+    "resolucao": "Em 2020, com a pandemia de covid-19, o Louvre ficou fechado por meses e o turismo despencou; os visitantes caíram de 9,6 para 2,7 milhões. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "Em 2009 o número ficou estável (8,5 milhões, como em 2008); não houve redução.",
+     "B": "A Monalisa foi roubada em 1911, e em 2015 o número caiu.",
+     "C": "Em 2019 houve redução, mas não por incêndio que fechou o museu (o incêndio foi na Notre-Dame).",
+     "E": "Quem saiu da União Europeia foi o Reino Unido (Brexit), não a França."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q08",
+   "edicao": "2024-1",
+   "numero": 8,
+   "disciplina": "Inglês",
+   "topico": "Interpretação de texto em inglês",
+   "assunto": "Interpretação de texto",
+   "apoioId": "2024-1-apoio-08-10",
+   "enunciado": "As palavras longstanding e finally, sublinhadas no primeiro período do texto, evidenciam a",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q08.webp"
+   ],
+   "alternativas": {
+    "A": "incompetência dos pesquisadores na solução de um caso corriqueiro.",
+    "B": "contínua influência do aquecimento global na desfiguração das geleiras do Polo Norte.",
+    "C": "impaciência demonstrada pelo autor ao não conseguir respostas para suas perguntas.",
+    "D": "longa busca por respostas para as manchas vermelhas em encostas geladas do Polo Sul.",
+    "E": "prostração da comunidade científica diante de um mistério que já dura mais de um século."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Entenda o sentido de *longstanding* (antigo, de longa data) e *finally* (finalmente).",
+    "dica2": "Junte isso ao lugar: a Antártida fica no Polo Sul.",
+    "resolucao": "*Longstanding* (de longa data) e *finally* (finalmente) indicam uma busca longa por respostas para as cachoeiras vermelhas da Antártida (Polo Sul). Alternativa **D**.",
+    "porQueErrada": {
+     "A": "O texto não fala de incompetência; o caso era um mistério antigo.",
+     "B": "A Antártida fica no Polo Sul, e o texto não fala de aquecimento global.",
+     "C": "O texto não fala da impaciência do autor.",
+     "E": "“Prostração” (desânimo) não é sugerido; o mistério foi resolvido."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q09",
+   "edicao": "2024-1",
+   "numero": 9,
+   "disciplina": "Inglês",
+   "topico": "Coesão e conectivos",
+   "assunto": "Conectivos e coesão",
+   "apoioId": "2024-1-apoio-08-10",
+   "enunciado": "A expressão due to, em negrito, introduz",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q09.webp"
+   ],
+   "alternativas": {
+    "A": "causa.",
+    "B": "obrigação.",
+    "C": "contestação.",
+    "D": "determinação.",
+    "E": "finalidade."
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "*Due to* liga um fato à sua explicação.",
+    "dica2": "“they had believed it was **due to** algae...” = “acreditavam que era **por causa** das algas”.",
+    "resolucao": "*Due to* significa “devido a”, “por causa de” e introduz uma causa. Alternativa **A**.",
+    "porQueErrada": {
+     "B": "Obrigação seria *must* ou *have to*.",
+     "C": "Contestação seria *however* ou *but*.",
+     "D": "Determinação não é o sentido do conector.",
+     "E": "Finalidade seria *in order to* ou *so that*."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q10",
+   "edicao": "2024-1",
+   "numero": 10,
+   "disciplina": "Multidisciplinar",
+   "topico": "Interpretação de texto em inglês",
+   "assunto": "Oxidação e interpretação em inglês",
+   "apoioId": "2024-1-apoio-08-10",
+   "enunciado": "Segundo o texto, o que explica corretamente o aparecimento da coloração vermelho-escura na água é",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q10.webp"
+   ],
+   "alternativas": {
+    "A": "o descoramento das algas vermelhas.",
+    "B": "o congelamento das algas em contato com o sal.",
+    "C": "a oxidação do ferro em contato com o oxigênio.",
+    "D": "a baixa densidade da água salgada em relação à água pura.",
+    "E": "o contato da água salgada com o sangue de animais mortos."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Procure no texto a explicação científica da cor vermelha.",
+    "dica2": "“The deep red coloring is due to oxidized iron in brine saltwater...”",
+    "resolucao": "A cor vem da oxidação do ferro presente na água salgada ao entrar em contato com o oxigênio, como na ferrugem. Alternativa **C**.",
+    "porQueErrada": {
+     "A": "As algas eram a hipótese antiga, nunca confirmada.",
+     "B": "O texto não fala de algas congelando.",
+     "D": "Densidade não é citada como causa.",
+     "E": "Sangue de animais não é citado."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q11",
+   "edicao": "2024-1",
+   "numero": 11,
+   "disciplina": "Raciocínio Lógico",
+   "topico": "Calendário e ciclos",
+   "assunto": "Calendário e sequências",
+   "apoioId": null,
+   "enunciado": "Em 2019, a Unesco definiu 15 de abril como o dia Mundial da Arte: uma data para difundir como a arte alimenta a criatividade, a inovação e a diversidade cultural, além de desempenhar um papel importante no compartilhamento de conhecimento e no incentivo à curiosidade, ao diálogo e à paz. Se, em um determinado ano bissexto, o dia 3 de janeiro ocorre em uma quarta-feira, então o dia Mundial da Arte nesse ano será comemorado em uma",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q11.webp"
+   ],
+   "alternativas": {
+    "A": "segunda-feira.",
+    "B": "terça-feira.",
+    "C": "quarta-feira.",
+    "D": "quinta-feira.",
+    "E": "sexta-feira."
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Conte os dias de 3 de janeiro até 15 de abril e use o resto da divisão por 7.",
+    "dica2": "Em ano bissexto, fevereiro tem 29 dias. Do dia 3 ao dia 31 de janeiro são 28 dias.",
+    "resolucao": "Dias decorridos: 28 (jan) + 29 (fev) + 31 (mar) + 15 (abr) = 103. Como $103 = 7 \\times 14 + 5$, o dia 15/04 cai 5 dias da semana depois de quarta-feira: quinta, sexta, sábado, domingo, **segunda**. Alternativa **A**.",
+    "porQueErrada": {
+     "B": "Corresponde a 6 dias à frente, como se o ano não fosse bissexto e houvesse outro erro de contagem.",
+     "C": "Quarta-feira exigiria um múltiplo de 7.",
+     "D": "Quinta-feira corresponde a avançar só 1 dia.",
+     "E": "Sexta-feira corresponde a avançar 2 dias."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q12",
+   "edicao": "2024-1",
+   "numero": 12,
+   "disciplina": "Multidisciplinar",
+   "topico": "Botânica",
+   "assunto": "Botânica e história da ciência",
+   "apoioId": null,
+   "enunciado": "Ao longo da história da humanidade, a atividade artística recebeu, e continua recebendo, influências tecnológicas.\n\nNas Ciências Biológicas, a relação entre botânica e arte tem sido fascinante, sendo as plantas retratadas em pinturas, em esculturas e em outras formas de manifestação artística. Na Grécia Antiga, a arte botânica era utilizada para representar a natureza divina das plantas. Na Idade Média, as ilustrações botânicas eram usadas para identificar plantas medicinais e venenosas. Já na Renascença, as flores eram frequentemente utilizadas para simbolizar a beleza e a fragilidade da vida humana. Na Idade Contemporânea, são conhecidas mais de 300 mil espécies de plantas que variam quanto ao tamanho, à forma e à organização corporal. Há desde espécies com organização pouco complexa, como os musgos, até organismos mais evoluídos, como as plantas frutíferas.\n\n<small>&lt;https://tinyurl.com/yc42tmdr&gt; Acesso em: 25.08.2023. Adaptado.</small>\n\nAssinale a alternativa que associa, corretamente, as informações contidas no texto aos avanços tecnológicos e aos conhecimentos científicos relativos a cada período histórico mencionado.",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q12.webp"
+   ],
+   "alternativas": {
+    "A": "Na Grécia Antiga, o uso de microscópios primitivos permitiu que a arte botânica representasse as células vegetais com núcleos detalhados.",
+    "B": "Na Idade Média, as ilustrações botânicas, usadas para identificar plantas medicinais e venenosas, baseavam-se nos conhecimentos existentes dos genes e dos ácidos nucleicos.",
+    "C": "Durante a Renascença, as flores eram utilizadas para simbolizar a beleza e a fragilidade da vida humana, devido aos estudos dos ciclos de vida das plantas realizados com microscopia eletrônica.",
+    "D": "Na Idade Contemporânea, apesar de existirem milhares de espécies conhecidas de plantas diferentes, com diversidade de características, pode-se afirmar que todas elas possuem flores e frutos.",
+    "E": "Na Idade Contemporânea, os conhecimentos sobre a diversidade das plantas permitem agrupá-las considerando, por exemplo, as características morfológicas e as relações evolutivas de seus grupos."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Para cada período, pergunte: aquela tecnologia ou conhecimento já existia?",
+    "dica2": "Microscópios, genes e microscopia eletrônica são muito posteriores à Antiguidade e à Idade Média.",
+    "resolucao": "Hoje se classificam as plantas por características morfológicas e relações evolutivas, o que é coerente com a diversidade descrita no texto. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "Não havia microscópios na Grécia Antiga.",
+     "B": "Genes e ácidos nucleicos foram descobertos nos séculos XIX e XX.",
+     "C": "O microscópio eletrônico é do século XX.",
+     "D": "Musgos e samambaias, por exemplo, não têm flores nem frutos."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q13",
+   "edicao": "2024-1",
+   "numero": 13,
+   "disciplina": "Matemática",
+   "topico": "Geometria espacial",
+   "assunto": "Geometria espacial (área do cilindro) e proporção",
+   "apoioId": "2024-1-apoio-13-14",
+   "enunciado": "Um artista cria uma cópia exata do vaso de cerâmica mencionado no texto. Para começar, ele decide pintar toda a área lateral externa desse vaso com tinta de urucum.\n\nPara fazer essa tinta, ele usa uma receita própria que consiste em misturar, em um recipiente, 30 mL de azeite de oliva a 12 g de urucum em pó. A tintura obtida rende a pintura de uma área de 450 cm².\n\nConsidere que 1000 mL de azeite custe R\\$ 60,00 e que 100 g de urucum em pó custe R\\$ 2,00.\n\nAssinale a alternativa que apresenta, corretamente, o custo com matéria-prima para a elaboração da receita de tinta de urucum na quantidade necessária para que o artista realize a pintura proposta. (Utilize $\\pi = 3$)",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q13.webp"
+   ],
+   "alternativas": {
+    "A": "R\\$ 8,16",
+    "B": "R\\$ 7,20",
+    "C": "R\\$ 4,50",
+    "D": "R\\$ 1,68",
+    "E": "R\\$ 0,96"
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Calcule a área a pintar (lateral do cilindro) e quantas receitas de tinta serão necessárias.",
+    "dica2": "Área lateral: $2\\pi r h$ com $r = 10$ cm e $h = 30$ cm. Cada receita pinta 450 cm².",
+    "resolucao": "Área: $2 \\times 3 \\times 10 \\times 30 = 1\\,800$ cm² → $1\\,800 \\div 450 = 4$ receitas.\n\nCusto de uma receita: azeite $30 \\times \\dfrac{60}{1000} = 1{,}80$; urucum $12 \\times \\dfrac{2}{100} = 0{,}24$; total R\\$ 2,04.\n\nQuatro receitas: $4 \\times 2{,}04 = $ R\\$ 8,16 — **A**.",
+    "porQueErrada": {
+     "B": "R\\$ 7,20 é só o custo do azeite das 4 receitas; faltou o urucum.",
+     "C": "Corresponde a outro número de receitas ou a erro na área.",
+     "D": "Corresponde a menos receitas do que o necessário.",
+     "E": "R\\$ 0,96 é só o custo do urucum das 4 receitas."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q14",
+   "edicao": "2024-1",
+   "numero": 14,
+   "disciplina": "Matemática",
+   "topico": "Geometria espacial",
+   "assunto": "Geometria espacial (semelhança e volume)",
+   "apoioId": "2024-1-apoio-13-14",
+   "enunciado": "Um artesão quer criar miniaturas proporcionais ao vaso de cerâmica mencionado no texto para vender aos turistas.\n\nSabendo que o raio da base da miniatura é de 2 cm, o volume desta, em cm³, será de",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q14.webp"
+   ],
+   "alternativas": {
+    "A": "$30\\pi$.",
+    "B": "$24\\pi$.",
+    "C": "$18\\pi$.",
+    "D": "$12\\pi$.",
+    "E": "$6\\pi$."
+   },
+   "resposta": "B",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "A miniatura é proporcional: todas as medidas lineares mudam na mesma razão.",
+    "dica2": "O raio passa de 10 cm para 2 cm (razão 1/5); a altura passa de 30 cm para...",
+    "resolucao": "Razão $\\dfrac{2}{10} = \\dfrac{1}{5}$ → altura $= 30 \\div 5 = 6$ cm. Volume: $V = \\pi r^2 h = \\pi \\times 4 \\times 6 = 24\\pi$ cm³ — **B**.",
+    "porQueErrada": {
+     "A": "$30\\pi$ manteria $h \\cdot r^2 = 30$; a altura não foi reduzida corretamente.",
+     "C": "$18\\pi$ não corresponde à altura proporcional.",
+     "D": "$12\\pi$ usaria $h = 3$ cm.",
+     "E": "$6\\pi$ esquece o $r^2$ (usa $r$ em vez de $r^2$)."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q15",
+   "edicao": "2024-1",
+   "numero": 15,
+   "disciplina": "Química",
+   "topico": "Estrutura atômica e tabela periódica",
+   "assunto": "Modelos atômicos",
+   "apoioId": "2024-1-apoio-15-16",
+   "enunciado": "A emissão de luz, que ocorre na técnica de análise mencionada no texto, é explicada corretamente pelo modelo atômico de",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q15.webp"
+   ],
+   "alternativas": {
+    "A": "Demócrito.",
+    "B": "Leucipo.",
+    "C": "Dalton.",
+    "D": "Thomson.",
+    "E": "Bohr."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "A técnica fala de elétrons excitados que voltam ao estado fundamental emitindo luz.",
+    "dica2": "Qual modelo atômico tem níveis de energia e explica a emissão de luz por saltos de elétrons?",
+    "resolucao": "No modelo de Bohr, o elétron que recebe energia salta para um nível mais externo e, ao voltar, emite luz de energia definida. Isso explica a fluorescência usada na análise. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "Demócrito só propôs que a matéria é formada por átomos indivisíveis.",
+     "B": "Leucipo foi mestre de Demócrito, com a mesma ideia filosófica.",
+     "C": "Dalton via o átomo como esfera maciça, sem elétrons.",
+     "D": "Thomson tinha elétrons, mas não níveis de energia."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q16",
+   "edicao": "2024-1",
+   "numero": 16,
+   "disciplina": "Química",
+   "topico": "Funções inorgânicas e nox",
+   "assunto": "Funções inorgânicas (óxidos)",
+   "apoioId": "2024-1-apoio-15-16",
+   "enunciado": "Assinale a alternativa que contém a fórmula química correta do composto que confere cor branca à tinta utilizada por Portinari.",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q16.webp"
+   ],
+   "alternativas": {
+    "A": "$\\mathrm{ZnO}$",
+    "B": "$\\mathrm{OZn}$",
+    "C": "$\\mathrm{MnO_2}$",
+    "D": "$\\mathrm{OFe}$",
+    "E": "$\\mathrm{ZrO}$"
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "O texto diz qual composto dá a cor branca: o óxido de zinco.",
+    "dica2": "Óxido de zinco: Zn²⁺ e O²⁻, na proporção 1 : 1, escrevendo o metal primeiro.",
+    "resolucao": "Óxido de zinco: Zn (2+) e O (2−) → ZnO. Alternativa **A**.",
+    "porQueErrada": {
+     "B": "Na fórmula de um óxido, escreve-se primeiro o elemento menos eletronegativo (Zn).",
+     "C": "MnO₂ é óxido de manganês (ligado a outra cor).",
+     "D": "Ferro dá tons avermelhados, e a fórmula está escrita na ordem errada.",
+     "E": "Zr é zircônio, não zinco."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q17",
+   "edicao": "2024-1",
+   "numero": 17,
+   "disciplina": "Biologia",
+   "topico": "Evolução e classificação",
+   "assunto": "Artrópodes",
+   "apoioId": null,
+   "enunciado": "As teias de seda das aranhas são obras de arte da natureza. Por sua arquitetura, por sua composição química e por sua característica elástica, pegajosa e resistente, as teias serviram de inspiração para a produção de tipos diferentes de materiais, como, por exemplo, curativos cirúrgicos e próteses. A seda dessas teias é composta por proteínas produzidas nas fiandeiras, estruturas localizadas na parte posterior do corpo das aranhas. No entanto, apesar de todas as espécies de aranhas produzirem seda, apenas a minoria tece teias.\n\nAlém disso, as aranhas são muito importantes para o equilíbrio dos ecossistemas, pois se alimentam de insetos e de outros pequenos animais, ajudando a controlar a população desses seres. Outra característica das aranhas é sua carapaça externa, leve e resistente, denominada de exoesqueleto, que dá forma e suporte estrutural ao corpo dos animais.\n\nDe acordo com o texto, é correto afirmar que as aranhas",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q17.webp"
+   ],
+   "alternativas": {
+    "A": "apresentam um esqueleto interno flexível, responsável pela sustentação do corpo.",
+    "B": "inoculam veneno, por meio das fiandeiras abdominais, nas presas capturadas nas teias.",
+    "C": "fabricam teias de seda com carboidratos e lipídios, a partir de folhas e frutas que consomem na natureza.",
+    "D": "exercem importante função ecológica ao manter o controle natural da densidade populacional de insetos.",
+    "E": "produzem, na maioria das vezes, teias cujos fios de seda são muito frágeis, pouco elásticos e arrebentam facilmente na captura das presas."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Foque nas características descritas no texto e no papel ecológico das aranhas.",
+    "dica2": "O texto diz que as aranhas se alimentam de insetos, “ajudando a controlar a população desses seres”.",
+    "resolucao": "Predadoras de insetos, as aranhas controlam naturalmente essas populações, com importante função ecológica. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "O texto fala de exoesqueleto, não de esqueleto interno.",
+     "B": "O veneno é inoculado pelas quelíceras; as fiandeiras produzem seda.",
+     "C": "A seda é feita de proteínas produzidas nas fiandeiras.",
+     "E": "O texto descreve a seda como resistente e elástica, e diz que a minoria tece teias."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q18",
+   "edicao": "2024-1",
+   "numero": 18,
+   "disciplina": "Multidisciplinar",
+   "topico": "Linguagem verbal e não verbal",
+   "assunto": "Unidades de medida (ano-luz) e linguagem",
+   "apoioId": "2024-1-apoio-18-19",
+   "enunciado": "Analisando a linguagem verbal e não verbal da tirinha, é correto afirmar que a frustração da personagem,",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q18.webp"
+   ],
+   "alternativas": {
+    "A": "no segundo quadrinho, é gerada pela referência a um conceito geográfico incorreto, pois dinossauros e homens ocuparam regiões diferentes no período Cambriano.",
+    "B": "no segundo quadrinho, é resultado de uma análise incorreta da História, pois os humanos domesticaram pequenas espécies de dinossauros durante o período Cretáceo.",
+    "C": "no terceiro quadrinho, resulta de um erro gramatical, já que a expressão “light-years”, como metáfora, deveria apresentar-se grafada entre aspas.",
+    "D": "no terceiro quadrinho, refere-se ao uso da unidade de medida “ano-luz”, que designa distância e não tempo, como no contexto apresentado.",
+    "E": "no quarto quadrinho, procede do equívoco presente na letra da canção a qual ignora ser a velocidade da luz menor que a do som."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Cada quadrinho traz um trecho de canção com um erro científico.",
+    "dica2": "Ano-luz é distância (percorrida pela luz em um ano), não tempo.",
+    "resolucao": "No terceiro quadrinho, a letra usa “light-years ago” como se ano-luz fosse tempo. Mas ano-luz é unidade de distância, e por isso a personagem se frustra. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "Dinossauros e humanos viveram em épocas diferentes, e o período Cambriano é anterior até aos dinossauros.",
+     "B": "Humanos nunca domesticaram dinossauros.",
+     "C": "O problema é conceitual (unidade de medida), não gramatical.",
+     "E": "A luz é muito MAIS rápida que o som — por isso vemos o relâmpago antes de ouvir o trovão."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q19",
+   "edicao": "2024-1",
+   "numero": 19,
+   "disciplina": "Física",
+   "topico": "Cinemática",
+   "assunto": "Notação científica e cinemática",
+   "apoioId": "2024-1-apoio-18-19",
+   "enunciado": "A expressão “anos-luz” é utilizada em muitas representações artísticas, de tirinhas a quadros, de músicas a poemas entre outras. Entretanto, qual é, realmente, o valor <u>aproximado</u> de 1 ano-luz?\n\nAdote: velocidade da luz **$c = 3{,}0 \\times 10^{8}$ m/s** e **1 ano $= 3{,}2 \\times 10^{7}$ s**.\n\nPodemos afirmar que a resposta correta a essa pergunta é, aproximadamente,",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q19.webp"
+   ],
+   "alternativas": {
+    "A": "$1{,}0 \\times 10^{9}$ m/s.",
+    "B": "$1{,}1 \\times 10^{11}$ s.",
+    "C": "$2{,}6 \\times 10^{12}$ s.",
+    "D": "$6{,}1 \\times 10^{13}$ m.",
+    "E": "$9{,}6 \\times 10^{15}$ m."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Ano-luz = distância percorrida pela luz em 1 ano: $d = c \\times t$.",
+    "dica2": "Multiplique $3{,}0 \\times 10^{8}$ m/s por $3{,}2 \\times 10^{7}$ s.",
+    "resolucao": "$d = 3{,}0 \\times 10^{8} \\times 3{,}2 \\times 10^{7} = 9{,}6 \\times 10^{15}$ m — **E**.",
+    "porQueErrada": {
+     "A": "Tem unidade de velocidade (m/s); ano-luz é distância.",
+     "B": "Tem unidade de tempo; ano-luz é distância.",
+     "C": "Tem unidade de tempo; ano-luz é distância.",
+     "D": "Unidade correta, mas a conta está errada (talvez somou os expoentes de forma incorreta)."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q20",
+   "edicao": "2024-1",
+   "numero": 20,
+   "disciplina": "Inglês",
+   "topico": "Interpretação de texto em inglês",
+   "assunto": "Interpretação de texto",
+   "apoioId": null,
+   "enunciado": "Graffiti provides a platform for individuals to express themselves and share their ideas with a wider audience. It allows people to communicate their thoughts, emotions, and messages in a way that may not be possible through traditional forms of communication. For many, graffiti is a way to assert their identity and create a sense of belonging within their community.\n\nIn marginalized communities, graffiti can serve as a powerful tool for self-expression and resistance. It can be used to reclaim public spaces and give a voice to those who may not have one otherwise.\n\n<small>&lt;https://tinyurl.com/5ff8bpsu&gt; Acesso em: 24.08.2023.</small>\n\nDe acordo com o texto, a manifestação artística em questão alia",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q20.webp"
+   ],
+   "alternativas": {
+    "A": "autoexpressão ao sentimento de pertencimento.",
+    "B": "identidade à cultura tradicionalista.",
+    "C": "comunicação à vontade de vandalizar.",
+    "D": "conformismo à expressão de emoções.",
+    "E": "resistência ao Impressionismo histórico."
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Identifique o que o texto diz sobre a função do grafite para as pessoas.",
+    "dica2": "“assert their identity and create a sense of belonging within their community”.",
+    "resolucao": "O texto associa o grafite à autoexpressão (*self-expression*) e ao sentimento de pertencimento (*sense of belonging*). Alternativa **A**.",
+    "porQueErrada": {
+     "B": "O texto não fala de cultura tradicionalista.",
+     "C": "O texto não fala de vandalismo.",
+     "D": "O texto fala de resistência, o oposto de conformismo.",
+     "E": "O texto não menciona o Impressionismo."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q21",
+   "edicao": "2024-1",
+   "numero": 21,
+   "disciplina": "Inglês",
+   "topico": "Gêneros e linguagem não verbal em inglês",
+   "assunto": "Linguagem verbal e não verbal",
+   "apoioId": null,
+   "enunciado": "Analise a intervenção artística de Banksy.\n\n(Figura: grafite em um muro com a frase “Follow your dreams”, sobre a qual aparece carimbada a palavra “Cancelled”; ao lado, um homem com balde e pincel.)\n\n<small>&lt;https://tinyurl.com/4z2wpr4u&gt; Acesso em: 24.08.2023. Original colorido.</small>\n\nA linguagem verbal e a não-verbal denotam que",
+   "figura": "questoes/2024-1/fig-q21.webp",
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-1/q21.webp"
+   ],
+   "alternativas": {
+    "A": "políticas inconstitucionais tramam contra a liberdade de imprensa.",
+    "B": "a expressão artística foi depredada pela polícia militar.",
+    "C": "a busca pelos sonhos deixou de ser uma opção.",
+    "D": "pessoas sonhadoras não têm iniciativa para efetivar conquistas.",
+    "E": "o cancelamento nas redes sociais impede a realização de sonhos."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Leia a frase do muro e o que foi carimbado sobre ela.",
+    "dica2": "“Follow your dreams” + “Cancelled”: qual é a crítica?",
+    "resolucao": "A frase “Siga seus sonhos” aparece “cancelada”, sugerindo, com ironia, que buscar os sonhos deixou de ser possível. Alternativa **C**.",
+    "porQueErrada": {
+     "A": "Não há referência à imprensa ou a leis.",
+     "B": "A polícia não aparece; o carimbo faz parte da obra.",
+     "D": "A obra não culpa os sonhadores.",
+     "E": "“Cancelled” não remete ao cancelamento nas redes sociais."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q22",
+   "edicao": "2024-1",
+   "numero": 22,
+   "disciplina": "Inglês",
+   "topico": "Interpretação de texto em inglês",
+   "assunto": "Interpretação de texto",
+   "apoioId": null,
+   "enunciado": "“The aim of art is to represent not the outward appearance of things, but their inward significance.” ― Aristotle\n\n<small>&lt;https://tinyurl.com/mrh8t4wh&gt; Acesso em: 22.08.2023.</small>\n\nDe acordo com a citação do filósofo grego Aristóteles, o objetivo da arte é",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q22.webp"
+   ],
+   "alternativas": {
+    "A": "fazer o corpo humano sucumbir diante da beleza aparente das coisas.",
+    "B": "reverenciar a beleza definida pela aparência física das coisas.",
+    "C": "enaltecer o significado de beleza observado nas coisas físicas.",
+    "D": "aprimorar a representação das pequenas coisas da natureza.",
+    "E": "exprimir a essência das coisas."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Traduza a citação: “not the outward appearance of things, but their inward significance”.",
+    "dica2": "*Inward significance* = o significado interior, a essência.",
+    "resolucao": "Para Aristóteles, segundo a citação, a arte representa o significado interior das coisas, não sua aparência externa: exprimir a essência. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "A citação não fala de sucumbir à beleza aparente.",
+     "B": "É o oposto: a aparência não é o objetivo.",
+     "C": "Não é a beleza física que importa.",
+     "D": "Não se trata de detalhar coisas pequenas da natureza."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q23",
+   "edicao": "2024-1",
+   "numero": 23,
+   "disciplina": "Português",
+   "topico": "Interpretação de texto",
+   "assunto": "Interpretação de texto",
+   "apoioId": "2024-1-apoio-23-24",
+   "enunciado": "Com base no texto, pode-se concluir corretamente que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q23.webp"
+   ],
+   "alternativas": {
+    "A": "o grafite é uma arte sacra de origem Barroca a qual reverencia artistas consagrados na História.",
+    "B": "o Muralismo, movimento que remonta ao Classicismo, ressurge para preservar a arte moderna.",
+    "C": "a arte urbana, quando desenvolvida coletivamente, é capaz de ressignificar matérias-primas descartáveis.",
+    "D": "a mistura entre tradição e modernidade reforça as diferenças entre natureza e cidade, distanciando-as.",
+    "E": "a arte é espaço de representatividade, sendo capaz de engajar a população em causas socioambientais."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Releia o texto: quem foi homenageado, onde, e qual era a causa dele.",
+    "dica2": "Ari Uru-Eu-Wau-Wau era guardião de uma terra indígena; o mural foi feito com terra e cinzas das florestas.",
+    "resolucao": "O mural homenageia um ativista indígena e ambiental: a arte dá visibilidade (representatividade) e engaja a população em causas socioambientais. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "O grafite não é arte sacra barroca.",
+     "B": "O Muralismo não remonta ao Classicismo.",
+     "C": "O texto não fala de matérias-primas descartáveis.",
+     "D": "A obra aproxima natureza e cidade, não as distancia."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q24",
+   "edicao": "2024-1",
+   "numero": 24,
+   "disciplina": "Português",
+   "topico": "Coesão e conectivos",
+   "assunto": "Preposições (sentido)",
+   "apoioId": "2024-1-apoio-23-24",
+   "enunciado": "As preposições assumem diferentes sentidos, dependendo do contexto em que são empregadas. Isso pode ser observado nas expressões “**com** terra e cinzas”, “**com** outros artistas” e “**em** um paredão”, cujas preposições denotam, respectivamente,",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q24.webp"
+   ],
+   "alternativas": {
+    "A": "matéria, conformidade e valor.",
+    "B": "instrumento, comparação e modo.",
+    "C": "instrumento, companhia e matéria.",
+    "D": "matéria, companhia e lugar.",
+    "E": "modo, companhia e origem."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Teste o sentido de cada preposição: do que é feito, com quem, onde.",
+    "dica2": "“com terra e cinzas” (material), “com outros artistas” (companhia), “em um paredão” (lugar).",
+    "resolucao": "A pintura foi feita com terra e cinzas (matéria), ele trabalhou com outros artistas (companhia), e a imagem foi gravada em um paredão (lugar). Alternativa **D**.",
+    "porQueErrada": {
+     "A": "“com outros artistas” não indica conformidade, e “em um paredão” não indica valor.",
+     "B": "“com outros artistas” não indica comparação, e “em” não indica modo.",
+     "C": "“em um paredão” indica lugar, não matéria.",
+     "E": "“com terra e cinzas” indica matéria (do que é feito), e “em” não indica origem."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q25",
+   "edicao": "2024-1",
+   "numero": 25,
+   "disciplina": "Multidisciplinar",
+   "topico": "Idade Média",
+   "assunto": "Islã medieval e história da medicina",
+   "apoioId": null,
+   "enunciado": "A medicina ocidental herdou do islã medieval uma visão integrada da arte e da ciência. Uma lição de humanismo, a medicina islâmica medieval desenvolveu-se no seio de uma civilização cosmopolita, altamente sofisticada, com base no estudo e no aprofundamento da tradição greco-latina. À semelhança dos antigos, os médicos no islã medieval defendiam um modelo salutogênico de cidade, isto é, orientado para a promoção de estilos de vida saudáveis por meio da arte, da arquitetura, do ambiente e do planejamento urbano. Desse modo, o islã medieval tornou-se pioneiro de um movimento, atualmente designado como “cidades saudáveis”, que só adquiriu expressão global a partir da década de 1980.\n\n<small>&lt;https://tinyurl.com/2tj5ys2w&gt; Acesso em: 14.09.2023. Adaptado.</small>\n\nSegundo o texto,",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q25.webp"
+   ],
+   "alternativas": {
+    "A": "recusando os saberes de outros povos, a medicina islâmica medieval desenvolveu uma visão de saúde considerada equivocada pelos estudiosos contemporâneos.",
+    "B": "aprofundando o estudo da tradição greco-latina, a medicina islâmica medieval desenvolveu o modelo de prescrição de remédios baseado na intuição e nas experiências prévias do médico.",
+    "C": "buscando evitar o desenvolvimento de doenças, a medicina islâmica medieval defendia a realização de exames periódicos e a prática regular de exercícios físicos.",
+    "D": "utilizando substâncias dos reinos vegetal, animal e mineral, a medicina islâmica medieval criou tratamentos baseados na dinamização dos agentes causadores de doenças.",
+    "E": "retomando conceitos desenvolvidos pelos povos da Antiguidade, a medicina islâmica medieval lançou as bases de uma concepção contemporânea de saúde."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Releia o texto: a medicina islâmica partiu da tradição greco-latina.",
+    "dica2": "“Com base no estudo e no aprofundamento da tradição greco-latina” e pioneira das “cidades saudáveis”.",
+    "resolucao": "Retomando a tradição dos antigos (greco-latinos), o islã medieval antecipou o conceito atual de cidades saudáveis, base de uma concepção contemporânea de saúde. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "O texto destaca o caráter cosmopolita, e não a recusa dos saberes de outros povos.",
+     "B": "O texto não fala de prescrição intuitiva.",
+     "C": "O texto fala de arte, arquitetura e urbanismo, não de exames periódicos.",
+     "D": "O texto não fala de dinamização dos agentes causadores."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q26",
+   "edicao": "2024-1",
+   "numero": 26,
+   "disciplina": "Matemática",
+   "topico": "Análise combinatória",
+   "assunto": "Análise combinatória",
+   "apoioId": null,
+   "enunciado": "A mandala é uma representação circular com diferentes padrões geométricos. Comum em diversas tradições espirituais e religiosas, a mandala expressa a conexão entre o homem e o universo. Entre outras formas de utilização, a pintura de mandalas é comumente usada como passatempo.\n\n(Figura: mandala circular dividida em espaços delimitados por linhas — ver imagem original.)\n\nConsidere que, para pintar a mandala apresentada, uma pessoa tem, à sua disposição, somente as cores vermelho, azul, verde e amarelo. Cada espaço delimitado entre linhas, nessa mandala, será pintado com uma única cor, entre as disponíveis, e nenhum de seus espaços ficará sem ser colorido.\n\nAo fixar a mandala na posição indicada pela figura, assinale a alternativa que apresenta, corretamente, o número total de formas diferentes de pintá-la.",
+   "figura": null,
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-1/q26.webp"
+   ],
+   "alternativas": {
+    "A": "$4^{1}$",
+    "B": "$4^{12}$",
+    "C": "$4^{24}$",
+    "D": "$4^{36}$",
+    "E": "$4^{48}$"
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [
+    "A contagem de espaços depende da figura (ver original).",
+    "Resolução não chegou à alternativa do gabarito oficial: fora do treino até conferência. A contagem dos 36 espaços da mandala não foi verificada com segurança a partir da imagem."
+   ],
+   "noTreino": false,
+   "explicacao": {
+    "dica1": "Princípio multiplicativo: cada espaço é pintado independentemente com 1 de 4 cores.",
+    "dica2": "Se houver $N$ espaços, o total é $4 \\times 4 \\times \\dots \\times 4 = 4^N$. Conte os espaços da mandala.",
+    "resolucao": "Cada espaço tem 4 escolhas de cor e os espaços são independentes (a mandala está fixa, sem considerar rotações). Logo, o total é $4^N$, em que $N$ é o número de espaços. Pelo gabarito, $N = 36$, o que dá $4^{36}$ — **D**.",
+    "porQueErrada": {
+     "A": "$4^1$ seria pintar a mandala inteira de uma só cor.",
+     "B": "$4^{12}$ conta só parte dos espaços.",
+     "C": "$4^{24}$ conta só parte dos espaços.",
+     "E": "$4^{48}$ conta espaços a mais."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q27",
+   "edicao": "2024-1",
+   "numero": 27,
+   "disciplina": "História",
+   "topico": "Brasil Colônia",
+   "assunto": "Barroco mineiro",
+   "apoioId": null,
+   "enunciado": "Leia o excerto de um texto escrito por Mário de Andrade em 1928.\n\nEsse tipo de igreja, fixado imortalmente nas duas São Francisco de Ouro Preto e São João d’El-Rei, não corresponde apenas ao gosto do tempo, refletindo as bases portuguesas da colônia, como já se distingue das soluções barrocas lusocoloniais, por uma tal ou qual denguice, por uma graça mais sensual e encantadora, por uma “delicadeza” tão suave, eminentemente brasileiras. As igrejas do Aleijadinho não se acomodam com o apelativo “belo”, próprio à São Pedro de Roma, à catedral de Reims, à Batalha ou à horrível São Marcos de Veneza. Mas são muito lindas, são bonitas como o quê. São dum sublime pequenino, dum equilíbrio, duma pureza tão bem arranjadinha e sossegada, que são feitas pra querer bem ou pra acarinhar, que nem na cantiga nordestina.\n\n<small>ANDRADE, M. “O Aleijadinho”. In: MOURA, R. (ed.). Imagens do Aleijadinho. São Paulo: Museu de Arte de São Paulo Assis Chateaubriand (MASP), 2018. p.181-197. Adaptado.</small>\n\nSegundo o texto,",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q27.webp"
+   ],
+   "alternativas": {
+    "A": "o trabalho de Aleijadinho evidencia a busca pelo belo, com inspiração em igrejas europeias de estilo gótico, como a basílica de São Pedro e a catedral de Reims.",
+    "B": "a obra de Aleijadinho se caracteriza por uma adaptação brasileira e original dos estilos artístico e arquitetônico trazidos da Europa pelos colonizadores portugueses.",
+    "C": "a construção das igrejas de Aleijadinho evitava a beleza, buscando aproximar-se da aridez estética representada na cantiga nordestina, crítica à política colonial portuguesa.",
+    "D": "o projeto de Aleijadinho para as igrejas de São Francisco, tanto de Ouro Preto quanto de São João d’El Rei, corresponde à estética de seu tempo, marcada pelo estilo neoclássico.",
+    "E": "as igrejas de Aleijadinho apresentam características incompatíveis com a religiosidade cristã, embora valorizem a sensualidade em detrimento da castidade esperada dos fiéis."
+   },
+   "resposta": "B",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Releia o trecho: Aleijadinho tem algo das soluções portuguesas, mas “já se distingue” delas.",
+    "dica2": "Procure a alternativa que fale de adaptação original e brasileira de um estilo europeu.",
+    "resolucao": "Mário de Andrade diz que essas igrejas refletem as bases portuguesas, mas se distinguem do barroco luso por uma graça e uma “delicadeza” eminentemente brasileiras: uma adaptação original. Alternativa **B**.",
+    "porQueErrada": {
+     "A": "O texto diz que as igrejas de Aleijadinho NÃO se acomodam ao “belo” de São Pedro e Reims.",
+     "C": "O texto as chama de “muito lindas”; não evitam a beleza.",
+     "D": "É o barroco mineiro, não o neoclássico.",
+     "E": "O texto não fala de incompatibilidade religiosa."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q28",
+   "edicao": "2024-1",
+   "numero": 28,
+   "disciplina": "Raciocínio Lógico",
+   "topico": "Leitura de gráficos e tabelas",
+   "assunto": "Raciocínio quantitativo (tabelas)",
+   "apoioId": null,
+   "enunciado": "Não faltam opções de “rolês” na cidade de São Paulo, que está repleta de eventos culturais e artísticos durante o ano inteiro. São tantas opções que sites e jornais oferecem, semanalmente, dicas de passeios.\n\nSuponha que um site tenha realizado uma pesquisa da qual foram compilados os quadros que mostram as classificações obtidas por 40 “rolês” paulistanos. Cada um desses “rolês” foi classificado apenas uma vez em cada quadro.\n\n| Grau de Satisfação | N.º de “rolês” avaliados |\n|---|---|\n| ★★★★★ | 9 |\n| ★★★★ | 14 |\n| ★★★ | 10 |\n| ★★ | 5 |\n| ★ | 2 |\n\n| Custo por pessoa | N.º de “rolês” avaliados |\n|---|---|\n| \\$\\$\\$ (alto) | 3 |\n| \\$\\$ (mediano) | 16 |\n| \\$ (baixo) | 9 |\n| Gratuito | 12 |\n\nCom base nessas informações, é correto afirmar que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q28.webp"
+   ],
+   "alternativas": {
+    "A": "pelo menos um “rolê” foi classificado como gratuito, quando se tomam apenas aqueles com 3 ou mais estrelas.",
+    "B": "foram classificados como custo mediano todos os “rolês” com exatamente 4 estrelas.",
+    "C": "nenhum “rolê” é classificado como custo alto, ao considerar unicamente aqueles com 3 ou menos estrelas.",
+    "D": "foram classificados como custo baixo pelo menos dois “rolês” com exatamente 4 estrelas.",
+    "E": "existem “rolês” com exatamente 5 estrelas em todas as quatro categorias de custo por pessoa."
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Cruze os dois quadros: os 40 “rolês” aparecem em ambos.",
+    "dica2": "“3 ou mais estrelas” = 9 + 14 + 10 = 33 rolês. Quantos rolês NÃO são gratuitos?",
+    "resolucao": "Não gratuitos: $3 + 16 + 9 = 28$. Como há 33 rolês com 3 ou mais estrelas e só 28 não gratuitos, pelo menos $33 - 28 = 5$ deles são gratuitos. Logo, pelo menos um é gratuito. Alternativa **A**.",
+    "porQueErrada": {
+     "B": "Há 14 rolês com 4 estrelas e só 16 de custo mediano; nada garante que coincidam.",
+     "C": "Os dados não permitem afirmar isso; é possível haver custo alto com 3 estrelas ou menos.",
+     "D": "Não há como garantir isso com os dados.",
+     "E": "Não há como garantir isso com os dados."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q29",
+   "edicao": "2024-1",
+   "numero": 29,
+   "disciplina": "História",
+   "topico": "Idade Moderna",
+   "assunto": "Renascimento",
+   "apoioId": null,
+   "enunciado": "O Homem Vitruviano foi desenhado por Leonardo da Vinci em um de seus diários, conforme a imagem. A imagem é parte de um conjunto de estudos, chamado de Cânone das Proporções por alguns especialistas, e sobre ela é correto afirmar que",
+   "figura": "questoes/2024-1/fig-q29.webp",
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-1/q29.webp"
+   ],
+   "alternativas": {
+    "A": "explora a dor, a angústia, a aflição e a tristeza, investigando a universalidade dos sentimentos humanos e antecipando ideias que, posteriormente, seriam exploradas pelas ciências da mente, como a psicologia e a psicanálise.",
+    "B": "apresenta estilo ousado, vanguardista e libertador que combina imagens bizarras, representações ilógicas e conjuntos irreais de composição da imagem com a destreza técnica acadêmica e tradicional.",
+    "C": "representa a emancipação do homem simples, empregando um estilo realista de fácil compreensão, evitando a abstração e o elitismo em favor da acessibilidade, em linguagem simples, para defender os valores do socialismo.",
+    "D": "faz referência ao fazer científico racional e, simultaneamente, indica como, na modernidade, o homem passa a se colocar no centro das medições e do próprio universo, apresentando a ideia do antropocentrismo.",
+    "E": "demonstra aversão aos conceitos de autoridade e de poder, fazendo críticas comportamentais e políticas, expressas em questões que atravessam a realidade social pelo uso de formas, cores e traços em suportes inusitados, como muros e paredes."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "O Homem Vitruviano é uma obra renascentista de Leonardo da Vinci.",
+    "dica2": "Associe o desenho às ideias do Renascimento: razão, proporção, ser humano no centro.",
+    "resolucao": "O estudo das proporções humanas une ciência racional e arte e coloca o homem no centro (antropocentrismo), marca do Renascimento. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "Isso descreve o Expressionismo.",
+     "B": "Isso descreve o Surrealismo.",
+     "C": "Isso descreve o realismo socialista.",
+     "E": "Isso descreve a arte urbana (grafite)."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q30",
+   "edicao": "2024-1",
+   "numero": 30,
+   "disciplina": "Geografia",
+   "topico": "Globalização e meio técnico-científico",
+   "assunto": "Categorias da Geografia (lugar)",
+   "apoioId": null,
+   "enunciado": "A música, como expressão, forma e sentido da Arte, abre caminhos de estudo ao campo da Geografia, principalmente devido ao fato de estar ligada aos categoriais geográficos, como, por exemplo, ao conceito de Lugar, sobretudo quando compreendemos que os indivíduos, ao habitar os distintos ambientes, percebem os sons e as músicas dos lugares nos quais estão inseridos a partir das sensações que ali são vivenciadas e das percepções que são adquiridas em sua experiência.\n\n<small>MARTINS, DANILO H. O diálogo entre a geografia e a arte: aproximações possíveis a partir de um categorial geográfico. Revista Espaço Acadêmico, n.o 192, (maio/2017). p. 98.</small>\n\nSegundo o texto, podemos afirmar corretamente que Segundo o texto, podemos afirmar corretamente que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q30.webp"
+   ],
+   "alternativas": {
+    "A": "a música é uma expressão das relações de poder, portanto dissociada do conceito de Território.",
+    "B": "as músicas são expressões regionais, devendo ser analisadas pela categoria Região.",
+    "C": "a experiência humana aniquila a relação da música com o Espaço Geográfico.",
+    "D": "a experiência humana desvincula a música da categoria Paisagem.",
+    "E": "a música está conexa à conceituação de Lugar."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "O texto relaciona música e o conceito geográfico de Lugar.",
+    "dica2": "“Ligada aos categoriais geográficos, como, por exemplo, ao conceito de Lugar”.",
+    "resolucao": "O texto afirma que a música está ligada ao conceito de Lugar, percebido pelas sensações e experiências dos indivíduos nos ambientes. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "O texto não fala de Território nem de relações de poder.",
+     "B": "O texto não fala de Região.",
+     "C": "A experiência humana aproxima a música do espaço, não a afasta.",
+     "D": "O texto não trata de Paisagem."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q31",
+   "edicao": "2024-1",
+   "numero": 31,
+   "disciplina": "Geografia",
+   "topico": "População e trabalho",
+   "assunto": "Migrações internas",
+   "apoioId": null,
+   "enunciado": "Leia o trecho da canção *Fotografia 3x4*, composta por Belchior.\n\n(Trecho da letra — ver imagem original da questão.)\n\n<small>&lt;https://tinyurl.com/54b3bvc8&gt; Acesso em: 13.08.2023. Adaptado.</small>\n\nO trecho da canção retrata a",
+   "figura": null,
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-1/q31.webp"
+   ],
+   "alternativas": {
+    "A": "questão da migração e as agruras vivenciadas pelos migrantes.",
+    "B": "fuga de cérebros brasileiros para algum país do exterior.",
+    "C": "migração pendular vivenciada por trabalhadores nas áreas rurais.",
+    "D": "migração de retorno de um brasileiro em Portugal.",
+    "E": "transumância realizada por refugiados brasileiros desempregados no Japão."
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [
+    "Letra de canção não transcrita: aparece na imagem original."
+   ],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Observe a situação do eu lírico na canção (ver imagem da questão).",
+    "dica2": "O jovem “desce do norte” para a cidade grande e é constantemente parado por um guarda.",
+    "resolucao": "A canção retrata a migração de um jovem nordestino para a cidade grande e as dificuldades que ele enfrenta, como o estranhamento e a discriminação. Alternativa **A**.",
+    "porQueErrada": {
+     "B": "Não há migração para o exterior.",
+     "C": "Migração pendular é o vaivém diário entre cidades.",
+     "D": "Não há retorno de Portugal (Pessoa é citado como leitura).",
+     "E": "Não há referência a refugiados no Japão."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q32",
+   "edicao": "2024-1",
+   "numero": 32,
+   "disciplina": "Física",
+   "topico": "Ondulatória",
+   "assunto": "Ondulatória (frequência e período)",
+   "apoioId": null,
+   "enunciado": "As notas musicais são uma convenção, tal como as conhecemos, atribuídas ao monge italiano Guido D’Arezzo (992 – 1050).\n\nAntes de iniciar uma apresentação, uma orquestra precisa ter todos os instrumentos afinados em uma mesma nota. Quem comanda essa afinação é o *spalla* (ajudante do Maestro), geralmente o 1º violinista. Para isso, ele toca o seu instrumento na nota musical que “guia” a peça a ser apresentada.\n\nEm uma certa apresentação, o *spalla* tocou, como nota de referência de afinação, a mais aguda dentre as que estão representadas no gráfico.\n\n**Gráfico de Frequência x Período** (ver figura: frequência em Hz no eixo vertical, de 200 a 500; período em ms no eixo horizontal; pontos rotulados Lá, Sol, Fá, Mi e Ré)\n\nAssinale a alternativa que apresenta, corretamente, a nota tocada.",
+   "figura": null,
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-1/q32.webp"
+   ],
+   "alternativas": {
+    "A": "Ré",
+    "B": "Mi",
+    "C": "Fá",
+    "D": "Sol",
+    "E": "Lá"
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Nota mais aguda = maior frequência.",
+    "dica2": "No gráfico, qual nota está mais alta no eixo da frequência?",
+    "resolucao": "O som mais agudo é o de maior frequência. No gráfico, Lá tem a maior frequência (por volta de 440 Hz) e o menor período. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "Ré tem a menor frequência entre as notas do gráfico (mais grave).",
+     "B": "Mi é mais grave que Lá.",
+     "C": "Fá é mais grave que Lá.",
+     "D": "Sol é mais grave que Lá."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q33",
+   "edicao": "2024-1",
+   "numero": 33,
+   "disciplina": "Biologia",
+   "topico": "Doenças e saúde",
+   "assunto": "Doenças humanas",
+   "apoioId": null,
+   "enunciado": "Leia o trecho da canção *O Pulso*, composta por Arnaldo Antunes, Marcelo Fromer e Tony Bellotto.\n\n(Trecho da letra, com os versos numerados de 1 a 13 — ver imagem original da questão.)\n\n<small>&lt;https://tinyurl.com/28dn845&gt; Acesso em: 21.08.2023. Adaptado.</small>\n\nSobre as doenças citadas no texto, é correto afirmar que",
+   "figura": null,
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-1/q33.webp"
+   ],
+   "alternativas": {
+    "A": "todas, no verso 3, podem se originar a partir do crescimento desordenado de células.",
+    "B": "todas, no verso 4, podem ser transmitidas pelas picadas de insetos parasitas contaminados.",
+    "C": "nenhuma, no verso 6, pode ser transmitida por meio de contato direto com pessoas infectadas.",
+    "D": "apenas uma, no verso 10, pode ser causada por um tipo de micro-organismo parasita presente na água e em alimentos contaminados.",
+    "E": "nenhuma, no verso 11, pode ser transmitida por pessoas doentes através de gotículas de saliva contaminada, expelidas ao tossir, espirrar ou falar."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [
+    "Letra de canção não transcrita: aparece na imagem original."
+   ],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Veja os versos numerados na imagem e classifique cada doença pelo agente e pela forma de transmissão.",
+    "dica2": "No verso 10 há toxoplasmose, sarampo e esquizofrenia.",
+    "resolucao": "No verso 10, a toxoplasmose é causada por um protozoário (*Toxoplasma gondii*) e transmitida por água e alimentos contaminados; o sarampo é viral (via aérea) e a esquizofrenia não é infecciosa. Só uma se encaixa. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "No verso 3, só o câncer é crescimento desordenado de células.",
+     "B": "Raiva, rubéola e tuberculose não são transmitidas por insetos.",
+     "C": "Faringite e gripe são transmitidas por contato direto.",
+     "E": "A coqueluche é transmitida por gotículas."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q34",
+   "edicao": "2024-1",
+   "numero": 34,
+   "disciplina": "Raciocínio Lógico",
+   "topico": "Raciocínio dedutivo",
+   "assunto": "Raciocínio lógico (posições)",
+   "apoioId": null,
+   "enunciado": "As brincadeiras passam de uma geração a outra, resgatando traços da cultura e da história de um povo. No Brasil, um exemplo seriam as brincadeiras de roda.\n\nSe, em uma brincadeira de roda, Letícia é a sexta à esquerda de Gustavo e a sétima à direita de Gustavo, assinale a alternativa que apresenta exatamente o número total de crianças nessa brincadeira de roda.",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q34.webp"
+   ],
+   "alternativas": {
+    "A": "11",
+    "B": "12",
+    "C": "13",
+    "D": "14",
+    "E": "15"
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Em uma roda, contar pelos dois lados entre duas pessoas cobre o círculo inteiro.",
+    "dica2": "Ela está 6 posições à esquerda e 7 à direita de Gustavo.",
+    "resolucao": "Indo pela esquerda são 6 passos até Letícia, e pela direita, 7. Juntos, esses dois caminhos completam a volta: $6 + 7 = 13$ crianças. Alternativa **C**.",
+    "porQueErrada": {
+     "A": "11 subtrai Gustavo e Letícia, que já estão incluídos.",
+     "B": "12 conta uma criança a menos.",
+     "D": "14 conta Gustavo duas vezes.",
+     "E": "15 conta Gustavo e Letícia a mais."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q35",
+   "edicao": "2024-1",
+   "numero": 35,
+   "disciplina": "Geografia",
+   "topico": "População e trabalho",
+   "assunto": "Regiões do Brasil",
+   "apoioId": null,
+   "enunciado": "O filme brasileiro Bye Bye Brasil, de 1980, conta a história de uma trupe de artistas ambulantes que viaja pelo interior do Brasil. Um caminhão colorido carrega a Caravana Rolidei e suas atrações, fazendo espetáculos e fugindo da concorrência da televisão. Eles atravessam o Nordeste e o Norte do país, do vale do São Francisco até a rodovia Transamazônica.\n\n<small>&lt;https://tinyurl.com/2fyfh49k&gt; Acesso em: 13.08.2023. Adaptado.</small>\n\nCom base no texto, é correto afirmar que o filme",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q35.webp",
+    "questoes/2024-1/q35-2.webp"
+   ],
+   "alternativas": {
+    "A": "revela a intencionalidade da ditadura Varguista no Brasil de levar espetáculos de qualidade para as famílias assentadas ao longo da rodovia Transamazônica, construída na década de 1980.",
+    "B": "conta a história de um grupo de artistas mambembes que transita pela porção setentrional do território brasileiro numa época em que a televisão se massificava no Brasil.",
+    "C": "retrata um período da história brasileira em que os artistas, remunerados pelo Estado, deslocavam-se pela porção meridional do Brasil para proporcionar espetáculos gratuitos à população.",
+    "D": "narra a saga de uma trupe de artistas que resolve encenar espetáculos em todo o trajeto da Bacia do Rio São Francisco, cujo rio principal nasce na Bahia e deságua no rio Amazonas.",
+    "E": "descreve, com bom humor, a viagem de um grupo de comediantes que rouba um caminhão para poder se deslocar pelo interior do Brasil encenando espetáculos circenses."
+   },
+   "resposta": "B",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Veja a rota do filme: Nordeste e Norte; e a época: televisão se espalhando.",
+    "dica2": "“Setentrional” = norte. O filme é de 1980.",
+    "resolucao": "A trupe percorre o Nordeste e o Norte (porção setentrional) fugindo da concorrência da TV, que se massificava no Brasil. Alternativa **B**.",
+    "porQueErrada": {
+     "A": "A Transamazônica é da ditadura militar (anos 1970), não de Vargas.",
+     "C": "Não há remuneração estatal, e meridional é a porção sul.",
+     "D": "O Rio São Francisco nasce em Minas Gerais e deságua no Atlântico.",
+     "E": "O texto não fala de roubo de caminhão."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q36",
+   "edicao": "2024-1",
+   "numero": 36,
+   "disciplina": "História",
+   "topico": "Brasil Império e República",
+   "assunto": "Cinema Novo e cultura no Brasil",
+   "apoioId": null,
+   "enunciado": "Na década de 1950, um grupo de jovens cineastas deu início a um movimento que pretendia combater a influência estadunidense na produção cultural brasileira. Esses jovens defendiam a produção, a baixo custo, de filmes que, simultaneamente, renovassem a estética do cinema nacional e abordassem os problemas do Brasil de forma crítica.\n\nEsse movimento ficou conhecido como",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q36.webp"
+   ],
+   "alternativas": {
+    "A": "Bossa Nova.",
+    "B": "Chanchada.",
+    "C": "Cinema Cantado.",
+    "D": "Cinema Novo.",
+    "E": "Cinema Mudo."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Anos 1950–60, cinema crítico e de baixo custo: lembre da frase “uma câmera na mão e uma ideia na cabeça”.",
+    "dica2": "Movimento de Glauber Rocha e Nelson Pereira dos Santos.",
+    "resolucao": "O Cinema Novo (anos 1950–60) defendia filmes baratos, com estética própria e crítica social, contra a influência de Hollywood. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "A Bossa Nova é um movimento musical.",
+     "B": "A chanchada era o cinema popular de comédia que o Cinema Novo criticava.",
+     "C": "“Cinema Cantado” não é um movimento conhecido.",
+     "E": "O cinema mudo é anterior (até o fim dos anos 1920)."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q37",
+   "edicao": "2024-1",
+   "numero": 37,
+   "disciplina": "Biologia",
+   "topico": "Genética e biotecnologia",
+   "assunto": "Genética (DNA)",
+   "apoioId": null,
+   "enunciado": "Em uma cena do filme Jurassic Park – Parque dos Dinossauros, de Steven Spielberg, o personagem John Hammond explica a um grupo de cientistas que, dentro de um mosquito fossilizado em âmbar, foi encontrado sangue de dinossauros. Essa descoberta, no filme, permitiu a extração do DNA que originou clones de dinossauros.\n\nEm um comentário sobre o filme, a bióloga Maria Alejandra Perotti, da Universidade de Reading, na Inglaterra, afirmou que: “Não é possível extrair DNA preservado em âmbar, mas isso não significa que a técnica de extração do DNA não seja viável ”.\n\nEm suas pesquisas, a bióloga coordenou, na América do Sul, um grupo de cientistas que, ao estudar múmias humanas de 2 000 anos, encontrou lêndeas (ovos) de piolhos (insetos parasitas), as quais permaneceram intactas e permitiram fornecer informações genéticas de boa qualidade sobre o DNA dos hospedeiros. Essas amostras conservaram-se por conta de uma espécie de “cimento”, usado pelas fêmeas dos piolhos para colar seus ovos (lêndeas) nos cabelos dos hospedeiros humanos.\n\nA partir das análises de amostras de DNA encontradas nesse “cimento”, os cientistas puderam descobrir mais informações sobre as populações antigas da América do Sul, como as rotas de migração no continente, o sexo das múmias e até as possíveis causas de morte dos seres humanos.\n\n<small>&lt;https://tinyurl.com/2dhr57s7&gt; Acesso em: 21.08.2023. Adaptado.</small>\n\nCom base no texto, é correto afirmar que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q37.webp"
+   ],
+   "alternativas": {
+    "A": "as amostras de DNA, encontradas nos insetos fossilizados em âmbar, forneceram informações valiosas sobre as populações antigas da América do Sul.",
+    "B": "as análises das lêndeas, encontradas nos cabelos dos seres humanos mumificados, evidenciaram a morte dos hospedeiros por malária transmitida pela picada da fêmea dos piolhos.",
+    "C": "as amostras do material genético, encontrado no “cimento” das lêndeas, forneceram informações sobre os minerais usados nos processos de mumificação.",
+    "D": "as análises realizadas no material genético do “cimento” produzido pelos próprios parasitas permitiram caracterizar os hospedeiros.",
+    "E": "as pesquisas realizadas nos cabelos das múmias evidenciaram a presença de substâncias tóxicas produzidas pelas lêndeas."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Compare com o filme: o DNA não veio do âmbar, mas de outra fonte.",
+    "dica2": "De onde veio o DNA estudado pela bióloga, e de quem ele era?",
+    "resolucao": "O DNA dos hospedeiros humanos ficou preservado no “cimento” produzido pelas fêmeas de piolho para colar as lêndeas. Analisando esse material, foi possível caracterizar os hospedeiros (sexo, rotas de migração). Alternativa **D**.",
+    "porQueErrada": {
+     "A": "A bióloga diz que NÃO é possível extrair DNA preservado em âmbar.",
+     "B": "Piolhos não transmitem malária.",
+     "C": "O DNA informou sobre os hospedeiros, não sobre minerais.",
+     "E": "O texto não fala de substâncias tóxicas."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q38",
+   "edicao": "2024-1",
+   "numero": 38,
+   "disciplina": "História",
+   "topico": "Antiguidade",
+   "assunto": "Egito Antigo",
+   "apoioId": null,
+   "enunciado": "No Egito Antigo, a mumificação consistia em um conjunto de procedimentos químicos e físicos, incluindo a retirada de vísceras e órgãos, com a finalidade de preservar os corpos dos mortos. Esse processo",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q38.webp"
+   ],
+   "alternativas": {
+    "A": "era realizado entre os escravizados e as pessoas de classes sociais baixas, já que o faraó e sua família eram cremados em rituais de purificação da alma.",
+    "B": "teve início após a grande epidemia de varíola como uma tentativa de frear a disseminação do vírus e de impedi-lo de continuar se multiplicando.",
+    "C": "estava relacionado à crença religiosa da vida após a morte, permitiu o acúmulo de conhecimentos sobre anatomia humana e o desenvolvimento de tratamentos de saúde.",
+    "D": "foi duramente criticado por sacerdotes e por pessoas comuns, pois eles acreditavam que a alma sairia do corpo aberto e se perderia para sempre.",
+    "E": "deveria obrigatoriamente ser feito pelos membros da família do morto, sob comando de uma liderança religiosa local."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Associe a mumificação às crenças egípcias e ao conhecimento do corpo.",
+    "dica2": "A preservação do corpo estava ligada à vida após a morte.",
+    "resolucao": "Os egípcios mumificavam os mortos por crença na vida após a morte, e a prática gerou conhecimento de anatomia e de técnicas médicas. Alternativa **C**.",
+    "porQueErrada": {
+     "A": "A mumificação era sobretudo de faraós e da elite.",
+     "B": "Não surgiu como resposta a epidemias.",
+     "D": "Era valorizada religiosamente, não criticada.",
+     "E": "Era feita por especialistas (embalsamadores e sacerdotes)."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q39",
+   "edicao": "2024-1",
+   "numero": 39,
+   "disciplina": "Química",
+   "topico": "Soluções e concentração",
+   "assunto": "Razão e concentração",
+   "apoioId": "2024-1-apoio-39-40",
+   "enunciado": "De acordo com o texto, a quantidade de mercúrio por grama de cabelo encontrada nos indígenas é N vezes a quantidade tolerada pela OMS.\n\nAssinale a alternativa que contém o correto valor de N.",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q39.webp"
+   ],
+   "alternativas": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4",
+    "E": "5"
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Calcule a concentração no cabelo: mercúrio por grama de cabelo.",
+    "dica2": "$25{,}2$ µg em $4{,}2$ g de cabelo; o limite é 2 µg/g.",
+    "resolucao": "$\\dfrac{25{,}2}{4{,}2} = 6$ µg/g. Comparando com o limite: $N = 6 \\div 2 = 3$ — **C**.",
+    "porQueErrada": {
+     "A": "N = 1 significaria estar no limite.",
+     "B": "N = 2 corresponderia a 4 µg/g.",
+     "D": "N = 4 corresponderia a 8 µg/g.",
+     "E": "N = 5 corresponderia a 10 µg/g."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q40",
+   "edicao": "2024-1",
+   "numero": 40,
+   "disciplina": "Química",
+   "topico": "Misturas e estados físicos",
+   "assunto": "Separação de misturas",
+   "apoioId": "2024-1-apoio-39-40",
+   "enunciado": "Assinale a alternativa que apresenta o nome correto do processo de separação de misturas empregado para separar pequenas partículas de ouro da areia.",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q40.webp"
+   ],
+   "alternativas": {
+    "A": "Levigação",
+    "B": "Dissolução fracionada",
+    "C": "Sublimação",
+    "D": "Decantação",
+    "E": "Filtração"
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Bateia + água separando partículas de densidades diferentes: qual é o nome do método?",
+    "dica2": "A água arrasta as partículas mais leves (areia) e o ouro, mais denso, fica.",
+    "resolucao": "Na levigação, uma corrente de água arrasta os sólidos menos densos (areia) e deixa os mais densos (ouro), como no garimpo com bateia. Alternativa **A**.",
+    "porQueErrada": {
+     "B": "Dissolução fracionada usa um solvente que dissolve só um componente.",
+     "C": "Sublimação é mudança de estado físico.",
+     "D": "Decantação é deixar a mistura em repouso para o sólido depositar.",
+     "E": "Filtração separa sólido de líquido com filtro."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q41",
+   "edicao": "2024-1",
+   "numero": 41,
+   "disciplina": "Física",
+   "topico": "Energia, trabalho e potência",
+   "assunto": "Energia e potência",
+   "apoioId": "2024-1-apoio-41-42",
+   "enunciado": "De acordo com as informações apresentadas no texto, podemos afirmar corretamente que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q41.webp"
+   ],
+   "alternativas": {
+    "A": "a mineração de dados consome muita energia devido às jazidas de minério.",
+    "B": "a NFT é uma tecnologia que envolve apenas conceitos de eletrônica quântica.",
+    "C": "a Argentina consome, em kWh/ano, o equivalente a 120 milhões de kWh de energia.",
+    "D": "a principal operadora de blockchain citada consome muito menos energia do que a Argentina.",
+    "E": "a principal operadora de NFT pode usar, por cada transação, em 1 h, até 50 000 W de potência."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Converta energia e tempo em potência: $P = \\dfrac{E}{\\Delta t}$.",
+    "dica2": "50 kWh consumidos em 1 hora correspondem a que potência?",
+    "resolucao": "$P = \\dfrac{50 \\text{ kWh}}{1 \\text{ h}} = 50$ kW $= 50\\,000$ W por transação. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "A mineração de dados é processamento computacional, não ligada a jazidas.",
+     "B": "O texto fala de criptografia, não de eletrônica quântica.",
+     "C": "$120 \\times 10^{9}$ kWh são 120 bilhões, não 120 milhões.",
+     "D": "O texto diz que o consumo pode ser até MAIOR que o da Argentina."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q42",
+   "edicao": "2024-1",
+   "numero": 42,
+   "disciplina": "Química",
+   "topico": "Soluções e concentração",
+   "assunto": "Solubilidade de gases",
+   "apoioId": "2024-1-apoio-41-42",
+   "enunciado": "O problema gerado pela liberação da água quente nos rios e nos oceanos é a alteração na quantidade de oxigênio dissolvido na água, uma vez que a solubilidade do oxigênio na água é inversamente proporcional à temperatura.\n\nDiante disso, assinale a alternativa que apresenta corretamente o esboço do gráfico que mostra a solubilidade do oxigênio na água (mg/L) em função da temperatura (°C).\n\n(As alternativas são gráficos com a solubilidade de O$_2$ (mg/L) no eixo vertical e T (°C) no eixo horizontal — ver imagem original.)",
+   "figura": null,
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-1/q42.webp"
+   ],
+   "alternativas": {
+    "A": "Gráfico de uma reta crescente.",
+    "B": "Gráfico que cresce em linha reta e depois decresce em linha reta (forma de “Λ”).",
+    "C": "Gráfico que decresce em linha reta e depois cresce em linha reta (forma de “V”).",
+    "D": "Gráfico de uma curva decrescente, que diminui cada vez mais devagar.",
+    "E": "Gráfico de uma reta horizontal (constante)."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [
+    "Alternativas são gráficos: descrição feita a partir da imagem."
+   ],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "“Inversamente proporcional”: quando a temperatura aumenta, a solubilidade diminui.",
+    "dica2": "Procure o gráfico sempre decrescente, que se aproxima do eixo sem tocar.",
+    "resolucao": "Se a solubilidade é inversamente proporcional à temperatura, ela diminui à medida que a temperatura aumenta, com curva decrescente (do tipo hipérbole). Alternativa **D**.",
+    "porQueErrada": {
+     "A": "Uma reta crescente indica proporcionalidade direta.",
+     "B": "Subir e depois descer não é uma relação inversa.",
+     "C": "Descer e depois subir não é uma relação inversa.",
+     "E": "Constante significa que não depende da temperatura."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q43",
+   "edicao": "2024-1",
+   "numero": 43,
+   "disciplina": "Biologia",
+   "topico": "Fisiologia humana e nutrição",
+   "assunto": "Digestão (enzimas)",
+   "apoioId": null,
+   "enunciado": "As Ciências e a Tecnologia têm um papel fundamental na evolução da sociedade. Elas estão presentes em todos os aspectos da vida, no compartilhamento de conhecimentos e na realização de experiências.\n\nCom o objetivo de estudar a digestão de proteínas no corpo humano, foi realizado um experimento, utilizando quatro tubos de ensaio numerados, os quais continham soluções diferentes. Em cada um desses tubos, foi adicionado um pedaço de carne, que contém moléculas inteiras de proteínas.\n\nOs tubos foram tampados e mantidos em banho-maria a 37 °C, em agitação constante.\n\nTubo 1: carne + solução aquosa de HCl 3,5 % + pepsina.\nTubo 2: carne + suco gástrico.\nTubo 3: carne + suco pancreático.\nTubo 4: carne + suco gástrico fervido.\n\nApós o tempo necessário para a digestão enzimática da carne, fragmentos menores de proteínas dessa carne podem ser encontrados",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q43.webp"
+   ],
+   "alternativas": {
+    "A": "apenas no tubo 4.",
+    "B": "apenas nos tubos 3 e 4.",
+    "C": "apenas nos tubos 1 e 2.",
+    "D": "apenas nos tubos 1, 2 e 3.",
+    "E": "apenas nos tubos 2, 3 e 4."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "A pepsina age em meio ácido (estômago); a tripsina (suco pancreático), no intestino; ferver desnatura enzimas.",
+    "dica2": "Analise os 4 tubos: em quais há enzima ativa capaz de quebrar proteínas?",
+    "resolucao": "Tubo 1: pepsina + HCl → digere. Tubo 2: suco gástrico (pepsina + HCl) → digere. Tubo 3: suco pancreático (tripsina) → digere. Tubo 4: suco gástrico fervido → enzimas desnaturadas, não digere. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "No tubo 4 as enzimas foram desnaturadas pela fervura.",
+     "B": "O tubo 4 não digere, e os tubos 1 e 2 digerem.",
+     "C": "O suco pancreático (tubo 3) também tem protease (tripsina).",
+     "E": "O tubo 4 não digere, e o 1 digere."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q44",
+   "edicao": "2024-1",
+   "numero": 44,
+   "disciplina": "Raciocínio Lógico",
+   "topico": "Raciocínio dedutivo",
+   "assunto": "Raciocínio lógico (dedução)",
+   "apoioId": null,
+   "enunciado": "O futebol pode ser visto como uma arte que une a racionalidade com a emoção: um ponto de encontro para as multidões de praticantes e espectadores.\n\nSuponha que um técnico de time de futebol tenha fixado em um quadro a escalação das jogadoras para três jogos amistosos programados. Desse quadro, reproduz-se um trecho, no qual é possível ver que, em cada um dos amistosos, 4 jogadoras são escaladas, sendo 2 delas zagueiras e 2 atacantes.\n\n| 1º Amistoso | 2º Amistoso | 3º Amistoso |\n|---|---|---|\n| Lúcia | Sônia | Maria |\n| Carol | Carol | Lúcia |\n| Maria | Maria | Alice |\n| Alice | Francisca | Sônia |\n\nSabendo que Francisca é atacante, é necessariamente correto afirmar que",
+   "figura": "questoes/2024-1/fig-q44.webp",
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q44.webp"
+   ],
+   "alternativas": {
+    "A": "Alice é zagueira.",
+    "B": "Carol é zagueira.",
+    "C": "Maria é zagueira.",
+    "D": "Lúcia é atacante.",
+    "E": "Sônia é atacante."
+   },
+   "resposta": "B",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Em cada jogo: 2 zagueiras e 2 atacantes. Cada jogadora tem posição fixa.",
+    "dica2": "Compare o 1º e o 3º jogos: Lúcia, Maria e Alice estão em ambos; a 4ª é Carol no 1º e Sônia no 3º.",
+    "resolucao": "Como os jogos 1 e 3 diferem só por Carol/Sônia, as duas têm a mesma posição. No 2º jogo (Sônia, Carol, Maria, Francisca), Francisca é atacante. Se Carol e Sônia fossem atacantes, haveria 3 atacantes. Logo, as duas são zagueiras (e Maria é atacante). Alternativa **B**.",
+    "porQueErrada": {
+     "A": "Maria é atacante e Carol é zagueira; Alice pode ser de qualquer posição compatível.",
+     "C": "Maria é atacante, pela dedução do 2º jogo.",
+     "D": "Não há como afirmar a posição de Lúcia.",
+     "E": "Sônia é zagueira."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q45",
+   "edicao": "2024-1",
+   "numero": 45,
+   "disciplina": "Física",
+   "topico": "Energia, trabalho e potência",
+   "assunto": "Energia mecânica",
+   "apoioId": null,
+   "enunciado": "Apesar de escasso, o circo com tenda, picadeiro, arquibancada e diversos artistas existe até hoje em várias partes do mundo, inclusive no Brasil.\n\nUm de seus espetáculos mais famosos é realizado por um malabarista andando por uma “corda bamba” (elástica) esticada sobre o picadeiro. Com o intuito de provocar comoção na plateia, ao chegar próximo ao ponto central da corda, o artista finge uma queda e cai sentado na corda, fazendo-a sofrer uma deflexão máxima em relação ao ponto de equilíbrio\n\nNa cena descrita, após o artista simular a queda, no instante em que a corda atinge a deflexão máxima, podemos afirmar corretamente que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q45.webp"
+   ],
+   "alternativas": {
+    "A": "não há energia potencial envolvida no sistema.",
+    "B": "há apenas energia potencial gravitacional envolvida.",
+    "C": "as energias cinética e potencial elástica são máximas.",
+    "D": "a energia potencial elástica é máxima e a cinética é mínima.",
+    "E": "a energia potencial elástica e a energia potencial gravitacional são nulas."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "No ponto mais baixo, a corda está esticada ao máximo e o artista para por um instante.",
+    "dica2": "Velocidade nula → energia cinética mínima; deformação máxima → energia elástica máxima.",
+    "resolucao": "Na deflexão máxima o artista está momentaneamente parado (energia cinética mínima, nula) e a corda tem deformação máxima (energia potencial elástica máxima). Alternativa **D**.",
+    "porQueErrada": {
+     "A": "Há energia potencial (elástica e gravitacional).",
+     "B": "Há também energia potencial elástica, e máxima.",
+     "C": "A cinética é mínima no ponto de maior deformação.",
+     "E": "A energia elástica é máxima."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q46",
+   "edicao": "2024-1",
+   "numero": 46,
+   "disciplina": "Física",
+   "topico": "Dinâmica e gravitação",
+   "assunto": "Movimento circular (rotação)",
+   "apoioId": null,
+   "enunciado": "Apesar de a estreia, em 1877, do balé “O Lago dos Cisnes”, do compositor russo P. I. Tchaikovsky, ter sido um fracasso, hoje ele é um dos mais aclamados no mundo das artes.\n\nNo terceiro ato do balé, o(a) bailarino(a) que interpreta o Cisne Negro realiza uma sequência de 32 fouettés. Um fouetté é um movimento circular em torno do próprio corpo do(a) bailarino(a), que funciona como um eixo central. Nesse movimento giratório, considerado um dos mais difíceis do balé, o(a) bailarino(a) mantém o corpo ereto com apenas a ponta de um dos pés no piso. A cada volta, o calcanhar do pé, que está no chão, sobe e desce à medida que mantém a energia envolvida no sistema. Enquanto isso, o(a) bailarino(a) dobra e estica a outra perna, mantendo-a no ar sem tocar o piso.\n\nAdotando-se um observador externo como referencial e baseando-se na descrição apresentada, é correto afirmar que uma das grandezas físicas observada para a manutenção desse movimento rotacional é",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q46.webp"
+   ],
+   "alternativas": {
+    "A": "a massa vetorial do corpo.",
+    "B": "a força centrífuga da perna.",
+    "C": "a força elástica da perna.",
+    "D": "a velocidade angular do corpo.",
+    "E": "a temperatura do corpo."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "O fouetté é um giro: qual grandeza descreve a rapidez de rotação?",
+    "dica2": "Para um observador externo, o corpo gira em torno de um eixo com certa velocidade angular.",
+    "resolucao": "Para manter o giro, é preciso manter a velocidade angular (rotações por unidade de tempo), conservando o momento angular. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "Massa é escalar, não vetorial.",
+     "B": "Força centrífuga é fictícia para um observador externo.",
+     "C": "Força elástica não é a grandeza essencial do movimento rotacional.",
+     "E": "A temperatura não é uma grandeza do movimento."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q47",
+   "edicao": "2024-1",
+   "numero": 47,
+   "disciplina": "Matemática",
+   "topico": "Funções (afim e quadrática)",
+   "assunto": "Função quadrática",
+   "apoioId": null,
+   "enunciado": "*Emojis* são elementos visuais que representam conceitos, emoções e objetos em forma de ícones e estão intrinsecamente ligados à cultura digital por facilitarem a comunicação on-line.\n\nEquações matemáticas podem ser utilizadas para modelar fenômenos e situações.\n\nNa imagem, o plano cartesiano ilustra o uso de 4 curvas para modelar um *emoji*. Por exemplo, a curva 2 (c2) é descrita pela função $y = x^2 - 8x + 18$, definida no intervalo real $[2\\,;\\,6]$.\n\n(Figura: plano cartesiano com um círculo grande (c1), um círculo pequeno (c3) e duas parábolas (c2 e c4) formando um rosto — ver imagem original.)\n\nAssinale a alternativa que apresenta, corretamente, a função correspondente à curva 4 (c4) e o intervalo real no qual ela deve ser definida.",
+   "figura": null,
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-1/q47.webp"
+   ],
+   "alternativas": {
+    "A": "$y = \\dfrac{x^2}{4} - 8$, no intervalo $[-4\\,;\\,4]$",
+    "B": "$y = \\dfrac{x^2}{2} - 8$, no intervalo $[-4\\,;\\,4]$",
+    "C": "$y = \\dfrac{x^2}{4} - 8$, no intervalo $[-6\\,;\\,-4]$",
+    "D": "$y = \\dfrac{x^2}{2} - 8$, no intervalo $[-6\\,;\\,-4]$",
+    "E": "$y = \\dfrac{x^2}{4} - 8$, no intervalo $[-4\\,;\\,6]$"
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [
+    "Funções e intervalos transcritos da tabela da imagem; conferir com “ver original”."
+   ],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Leia no gráfico os pontos da curva c4: os extremos e o vértice.",
+    "dica2": "A c4 vai de $(-4; -4)$ a $(4; -4)$ e tem vértice em $(0; -8)$. Teste as funções nesses pontos.",
+    "resolucao": "Vértice $(0; -8)$ → $y = a x^2 - 8$. No ponto $x = 4$: $-4 = 16a - 8$ → $a = \\dfrac{1}{4}$. Logo $y = \\dfrac{x^2}{4} - 8$, definida em $[-4; 4]$ — **A**.",
+    "porQueErrada": {
+     "B": "$\\dfrac{x^2}{2} - 8$ em $x = 4$ daria $0$, mas a curva termina em $y = -4$.",
+     "C": "A curva c4 vai de $-4$ a $4$, não de $-6$ a $-4$.",
+     "D": "Função e intervalo errados.",
+     "E": "O intervalo $[-4; 6]$ não é simétrico como a curva."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q48",
+   "edicao": "2024-1",
+   "numero": 48,
+   "disciplina": "Multidisciplinar",
+   "topico": "Brasil Império e República",
+   "assunto": "Brasil República (Canudos)",
+   "apoioId": null,
+   "enunciado": "A Guerra de Canudos aconteceu de novembro de 1896 a outubro de 1897 no sertão da Bahia, em uma fazenda improdutiva ocupada por Antônio Conselheiro e seus mais de 20 mil seguidores. Era um povo sem posses, que recusou a exploração senhorial e buscou uma terra para seu sustento. Teve caráter messiânico por conta das pregações do beato, mas envolvia a luta contra a fome, a miséria e a seca nordestina, região desassistida pelo governo federal. A destruição de Canudos aconteceu depois de quatro tentativas: duas do governo da Bahia junto à Igreja e aos coronéis; e as outras duas pelo exército brasileiro. O exército só conseguiu vencer na quarta tentativa, com o envio de canhões e 5 mil homens que mataram cerca de 25 mil pessoas, entre homens, mulheres e crianças.\n\n<small>&lt;https://tinyurl.com/2p392kzv&gt; Acesso em: 21.08.2023. Adaptado.</small>\n\nO jornalista Euclides da Cunha foi correspondente de um jornal de São Paulo na Guerra de Canudos. Com base na sua vivência, ele escreveu o livro Os Sertões, publicado pela primeira vez em 1902. Em uma passagem do livro, ele escreveu que “Canudos não se rendeu. Exemplo único em toda a História, resistiu até o esgotamento completo. Expugnado palmo a palmo, na precisão integral do termo, caiu no dia 5, ao entardecer, quando caíram os seus últimos defensores, que todos morreram. Eram quatro apenas: um velho, dois homens feitos e uma criança, na frente dos quais rugiam raivosamente cinco mil soldados.”\n\n<small>CUNHA, Euclides da. Os Sertões. Rio de Janeiro: Record, 1998.</small>\n\nCom base nos textos, é correto afirmar que essa guerra ocorreu durante o",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q48.webp"
+   ],
+   "alternativas": {
+    "A": "Brasil Império, e constata o poderio militar do exército brasileiro, que incorporou religiosos e coronéis às suas fileiras para acabar com um movimento revolucionário que atentava contra a segurança nacional.",
+    "B": "Brasil Império, e demonstra a capacidade técnica do exército brasileiro da época de preservar as vidas de mulheres e de crianças, combatendo apenas os jagunços contratados pelo beato Antônio Conselheiro.",
+    "C": "Brasil Império, e atesta a importância da Geopolítica no enfrentamento de conflitos internos que ameaçam a estabilidade do regime, não importando se eram homens, mulheres ou crianças, uma vez que eram inimigos da pátria, portanto, sujeitos a morrer em combate.",
+    "D": "Brasil República, e prova que o exército brasileiro, por ordem de Dom Pedro II, em uma demonstração de solidez tática, destruiu o povoado de Canudos em uma única tentativa, utilizando-se, para isso, de uma moderna arma de guerra para a época, o canhão.",
+    "E": "Brasil República, e mostra que não houve rendição de Canudos, mesmo com o exército assassinando milhares de pessoas pobres que buscavam sobreviver às adversidades que eram oriundas da seca, da fome e da falta de terras, e que assolavam suas existências."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Situe a Guerra de Canudos (1896–1897) no tempo: Império ou República?",
+    "dica2": "A República foi proclamada em 1889. Releia como Euclides descreve o fim de Canudos.",
+    "resolucao": "Canudos ocorreu na Primeira República. O texto de Euclides mostra que não houve rendição e que o exército matou milhares de sertanejos pobres que fugiam da seca e da fome. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "Canudos foi na República, não no Império.",
+     "B": "Foi na República, e o exército matou mulheres e crianças.",
+     "C": "Foi na República.",
+     "D": "Dom Pedro II já não governava, e foram necessárias quatro expedições."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q49",
+   "edicao": "2024-1",
+   "numero": 49,
+   "disciplina": "Multidisciplinar",
+   "topico": "Cinemática",
+   "assunto": "Lançamento oblíquo e proporção",
+   "apoioId": null,
+   "enunciado": "“A Matadeira” era o apelido dado, pelos sertanejos conselheiristas, ao canhão modelo Withworth 32 de fabricação inglesa e pertencente à Marinha do Brasil. Com cerca de 1,8 tonelada, era considerado impróprio para transporte em terrenos acidentados, como o local da batalha de Canudos, mas, mesmo com todas as dificuldades, foi utilizado pelo Exército Brasileiro à época. Seu tiro alcançava cerca de 3 800 m em aproximadamente 10 s, na posição de alcance máximo.\n\nNas mesmas condições de alcance máximo, suponha que a bala do canhão responsável pela queda do Forte de Antônio Conselheiro atingiu seu alvo em 0,5 s após o disparo.\n\nDesprezando quaisquer forças dissipativas, podemos afirmar corretamente que, em relação ao Forte, “a Matadeira” estava posicionada a aproximadamente",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q49.webp"
+   ],
+   "alternativas": {
+    "A": "190 m.",
+    "B": "380 m.",
+    "C": "760 m.",
+    "D": "1,6 km.",
+    "E": "3,8 km."
+   },
+   "resposta": "A",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Nas mesmas condições de lançamento, a velocidade horizontal da bala é constante.",
+    "dica2": "Velocidade horizontal: $\\dfrac{3\\,800 \\text{ m}}{10 \\text{ s}} = 380$ m/s.",
+    "resolucao": "Com o mesmo disparo, a componente horizontal é constante: $v_x = 380$ m/s. Em 0,5 s a bala percorre $380 \\times 0{,}5 = 190$ m na horizontal — **A**.",
+    "porQueErrada": {
+     "B": "380 m corresponde a 1 s de voo.",
+     "C": "760 m corresponde a 2 s.",
+     "D": "1,6 km não segue a proporção.",
+     "E": "3,8 km é o alcance máximo (10 s)."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q50",
+   "edicao": "2024-1",
+   "numero": 50,
+   "disciplina": "Geografia",
+   "topico": "Biomas e meio ambiente",
+   "assunto": "Domínios morfoclimáticos (Sertão)",
+   "apoioId": null,
+   "enunciado": "“Sabe o senhor: sertão é onde o pensamento da gente se forma mais forte do que o poder do lugar”.\n\n<small>ROSA, Guimarães. *Grande Sertão: veredas*. 12ª edição. São Paulo: Livraria J. Olímpio Editora, 1978. 22p.</small>\n\nPara a Geografia, o Sertão também é o nome de uma sub-região do Nordeste brasileiro onde predomina o clima",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q50.webp"
+   ],
+   "alternativas": {
+    "A": "subtropical, com predomínio de plantas halófitas.",
+    "B": "desértico, com predomínio de plantas caducifólias.",
+    "C": "desértico, com predomínio de plantas latifoliadas.",
+    "D": "semiárido, com predomínio de plantas ombrófilas.",
+    "E": "semiárido, com predomínio de plantas xeromórficas."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "O Sertão nordestino tem clima semiárido; pense na vegetação adaptada à seca.",
+    "dica2": "Plantas xeromórficas têm adaptações à falta de água (folhas pequenas, espinhos, raízes profundas).",
+    "resolucao": "No Sertão predomina o clima semiárido, com a Caatinga, vegetação de plantas xeromórficas adaptadas à escassez de água. Alternativa **E**.",
+    "porQueErrada": {
+     "A": "O clima não é subtropical; halófitas são plantas de solos salinos (mangue).",
+     "B": "O Sertão não é deserto.",
+     "C": "Não é desértico, e plantas de folhas largas são típicas de climas úmidos.",
+     "D": "O clima é semiárido, mas ombrófilas são plantas de florestas úmidas."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q51",
+   "edicao": "2024-1",
+   "numero": 51,
+   "disciplina": "Português",
+   "topico": "Coesão e conectivos",
+   "assunto": "Coesão referencial (pronomes)",
+   "apoioId": "2024-1-apoio-51-53",
+   "enunciado": "Entre os elementos destacados em negrito no texto, exercem a função de retomar uma informação anteriormente enunciada",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q51.webp"
+   ],
+   "alternativas": {
+    "A": "I, II e IX.",
+    "B": "I, IV e IX.",
+    "C": "II, III e VI.",
+    "D": "III, IV, V e VII.",
+    "E": "III, V, VII e VIII."
+   },
+   "resposta": "D",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Retomar uma informação = ter um referente anterior no texto (função anafórica).",
+    "dica2": "Teste cada termo destacado: conjunção, pronome relativo, pronome pessoal, artigo, preposição...",
+    "resolucao": "III “que” (relativo, retoma “fator”); IV “Por isso” (retoma tudo o que foi dito antes); V “as” (pronome, retoma “palavras”); VII “o” (pronome, retoma “espírito”). Os outros não retomam: I “Se” é conjunção condicional; II “que” é conjunção; VI “se” é índice de indeterminação; VIII “a” é preposição; IX “as” é artigo. Alternativa **D**.",
+    "porQueErrada": {
+     "A": "I e II são conjunções e IX é artigo; não retomam nada.",
+     "B": "I é conjunção e IX é artigo.",
+     "C": "II é conjunção e VI é partícula; não retomam.",
+     "E": "VIII é preposição e não retoma nada."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q52",
+   "edicao": "2024-1",
+   "numero": 52,
+   "disciplina": "Português",
+   "topico": "Gramática",
+   "assunto": "Sintaxe do período",
+   "apoioId": "2024-1-apoio-51-53",
+   "enunciado": "Analisando a estrutura do texto, pode-se afirmar corretamente que há,",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q52.webp"
+   ],
+   "alternativas": {
+    "A": "no primeiro parágrafo, quatro períodos, sendo o primeiro composto por cinco orações.",
+    "B": "no primeiro parágrafo, três períodos, sendo o segundo composto por quatro orações.",
+    "C": "no primeiro parágrafo, dois períodos, sendo o primeiro composto por uma oração concessiva.",
+    "D": "no segundo parágrafo, quatro períodos, sendo o quarto composto por uma oração consecutiva.",
+    "E": "no segundo parágrafo, cinco períodos, sendo o segundo composto por uma coordenada aditiva."
+   },
+   "resposta": "E",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Período termina em ponto final; conte os períodos de cada parágrafo.",
+    "dica2": "No 2º parágrafo: “Por isso...caos.” / “A produção literária ... articulado.” / “Este é ... pensa.” / “A organização ... mundo.” / “Isto ocorre ... mental.”",
+    "resolucao": "O 2º parágrafo tem 5 períodos. O segundo, “A produção literária tira as palavras do nada **e** as dispõe como todo articulado”, tem uma oração coordenada aditiva (ligada por “e”). Alternativa **E**.",
+    "porQueErrada": {
+     "A": "O 1º parágrafo tem 2 períodos.",
+     "B": "O 1º parágrafo tem 2 períodos, não 3.",
+     "C": "Não há oração concessiva no 1º período.",
+     "D": "O 2º parágrafo tem 5 períodos."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q53",
+   "edicao": "2024-1",
+   "numero": 53,
+   "disciplina": "Português",
+   "topico": "Interpretação de texto",
+   "assunto": "Interpretação de texto",
+   "apoioId": "2024-1-apoio-51-53",
+   "enunciado": "Com base nas informações apresentadas no texto, pode-se inferir corretamente que",
+   "figura": null,
+   "dependeFigura": false,
+   "imagemOriginal": [
+    "questoes/2024-1/q53.webp"
+   ],
+   "alternativas": {
+    "A": "a linguagem é fruto de uma estrutura fixa e, portanto, imutável, que impõe uma visão única da realidade.",
+    "B": "a leitura disponibiliza ferramentas que tornam um indivíduo mais apto a entender sua realidade.",
+    "C": "a poesia acessível, com linguagem coloquial, é incompatível com análises mais complexas da realidade.",
+    "D": "a produção e o consumo de textos literários foram os passos iniciais para a formação da sociedade.",
+    "E": "a linguagem permite ao indivíduo entender inicialmente o outro para, posteriormente, entender a si mesmo."
+   },
+   "resposta": "B",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Qual é a tese do texto sobre o efeito da literatura no leitor?",
+    "dica2": "A organização das palavras “nos deixa mais capazes de ordenar a nossa própria mente” e “de organizar a visão que temos do mundo”.",
+    "resolucao": "Para Candido, a literatura organiza nossa mente e nossa visão de mundo: a leitura torna o indivíduo mais apto a entender sua realidade. Alternativa **B**.",
+    "porQueErrada": {
+     "A": "O texto não diz que a linguagem é imutável nem que impõe uma visão única.",
+     "C": "O texto diz que até as formas simples (quadrinha, provérbio) organizam a experiência.",
+     "D": "O texto não afirma isso sobre a formação da sociedade.",
+     "E": "O texto diz: primeiro organizar a si mesmo, depois o mundo — a ordem é inversa."
+    }
+   }
+  },
+  {
+   "id": "2024-1-q54",
+   "edicao": "2024-1",
+   "numero": 54,
+   "disciplina": "Multidisciplinar",
+   "topico": "Figuras de linguagem",
+   "assunto": "Figuras de linguagem (hipérbole)",
+   "apoioId": null,
+   "enunciado": "Analise a tirinha de *Calvin e Haroldo* (*Calvin and Hobbes*) do cartunista Bill Watterson.\n\n(Tirinha — ver figura. 1º quadrinho: Calvin diz “What a day. I feel like I've been run over by a train.” 2º quadrinho: um trem passa por cima de Calvin (“KAPOW!”). 3º quadrinho: Calvin, caído, diz “I mean, now I feel like that.”, e o tigre Haroldo responde “See? You should always save hyperbole until you really need it.”)\n\n<small>&lt;https://tinyurl.com/3zew9e7x&gt; Acesso em: 22.08.2023.</small>\n\nO tigre aconselha o menino a",
+   "figura": "questoes/2024-1/fig-q54.webp",
+   "dependeFigura": true,
+   "imagemOriginal": [
+    "questoes/2024-1/q54.webp"
+   ],
+   "alternativas": {
+    "A": "exagerar nos adjetivos para que o ouvinte sinta compaixão pelo falante.",
+    "B": "utilizar hipérboles para mascarar o significado de uma expressão.",
+    "C": "poupar a figura de linguagem para o momento adequado.",
+    "D": "guardar certas hipérboles para não as desgastar no discurso denotativo.",
+    "E": "sempre recorrer às figuras de linguagem para um discurso mais linear."
+   },
+   "resposta": "C",
+   "anulada": false,
+   "retificada": false,
+   "podeEmbaralhar": true,
+   "revisao": [],
+   "noTreino": true,
+   "explicacao": {
+    "dica1": "Hipérbole é exagero. Leia o que o tigre diz no último quadrinho.",
+    "dica2": "Calvin diz que se sente atropelado por um trem; depois isso acontece de fato.",
+    "resolucao": "Haroldo aconselha Calvin a guardar a hipérbole (o exagero) para quando realmente precisar dela: poupar a figura de linguagem para o momento adequado. Alternativa **C**.",
+    "porQueErrada": {
+     "A": "O tigre não fala em exagerar adjetivos para gerar compaixão.",
+     "B": "O conselho não é mascarar significado.",
+     "D": "Hipérbole é recurso conotativo, não denotativo.",
+     "E": "O conselho é economizar a figura, não usá-la sempre."
+    }
+   }
+  }
+ ],
+ "redacao": {
+  "tema": "A importância da representatividade na Arte para a sociedade.",
+  "instrucao": "A partir da coletânea apresentada, elabore um texto narrativo ou um texto dissertativo-argumentativo explorando o seguinte tema:",
+  "coletanea": "**Texto I**\n\nA representatividade tem como fator a construção de subjetividade e identidade de grupos e indivíduos que integram a sociedade.\n\nIsso significa que, por exemplo, quando uma mulher alcança o cargo mais alto do governo de um país, permite-se criar a subjetividade na identidade feminina de que outras mulheres também podem chegar lá. Da mesma forma, quando os programas televisivos alocam as atrizes negras como personagens com funções que servem às pessoas brancas, como trabalhadoras domésticas, também se cria – a partir de como são representadas – a subjetividade na população negra de que seu lugar é aquele.\n\n<small>&lt;https://tinyurl.com/5xpn7psr&gt; Acesso em: 25.08.2023. Adaptado.</small>\n\n**Texto II**\n\nNo Brasil, durante um longo tempo, manifestações da cultura afro-brasileira não faziam parte das imagens oficiais. Por isso, tenderam a permanecer invisíveis em suas histórias, tecnologias e personagens. A representação dominante foi sempre a de um país branco, em geral europeu, masculino e exoticamente negro ou mestiço.\n\n<small>&lt;https://tinyurl.com/3e2v6m5e&gt; Acesso em: 25.08.2023. Adaptado.</small>\n\n**Texto III**\n\n“Desde 1500, com a chegada dos portugueses, há um preconceito enorme contra a gente, com os povos indígenas, falam que o indígena, quando usa o rap, ele perdeu a sua cultura. E, quando a gente mostra a nossa cultura, falam que o indígena é selvagem. Mas a gente vai continuar seguindo, mostrando nossa cultura, nossa arte e nossa tecnologia, que também é a nossa cultura!”, diz Owerá MC, rapper. São artistas como esse que lutam por representatividade no país e ainda encontram dificuldades ao adentrar na sociedade contemporânea. Mesmo com uma cultura rica em diversidades que compõem parte do Brasil, sua arte ainda é ignorada e, muitas vezes, silenciada.\n\n<small>&lt;https://tinyurl.com/48dftnrc&gt; Acesso em: 12.09.2023. Adaptado.</small>\n\n**Texto IV**\n\nEm mais de 50 países ao redor do mundo, milhões de pessoas foram às salas de cinema para assistir à estreia de “A Pequena Sereia”. A produção do filme ganhou notoriedade quando foi anunciado que a atriz Halle Bailey viveria a protagonista Ariel: uma atriz negra emprestaria sua pele para viver uma princesa da Disney.\n\nAlém dos *haters*\\* preocupados em ter suas memórias da infância prejudicadas pela cor de um ser que não existe, as reações que realmente importam também viralizaram: crianças negras se reconhecendo na tela. A constatação de que a beleza não mora apenas em corpos brancos – mesmo que sejam corpos de sereia. Os efeitos da falta de representatividade podem ser duradouros para crianças negras: baixa autoestima, limitação de aspirações, desconexão cultural. Essa ausência também traz efeitos negativos nas vidas de crianças brancas. Não serem expostas à diversidade contribui para a perpetuação de estereótipos e preconceitos, além de privar essas crianças de oportunidades de aprendizado sobre a história. Sem exposição à diversidade racial, fica mais difícil compreender estruturas de poder e privilégio.\n\n<small>\\*Hater(s): palavra inglesa usada para designar aqueles que odeiam; o(s) detrator(es).</small>\n\n<small>&lt;https://tinyurl.com/3xvsbpd7&gt; Acesso em: 25.08.2023. Adaptado.</small>",
+  "orientacoes": "- **Narração** – explore adequadamente os elementos desse gênero: fato(s), personagem(ns), tempo e lugar.\n- **Dissertação** – selecione, organize e relacione os argumentos, fatos e opiniões para sustentar suas ideias e pontos de vista.\n\nAo elaborar seu texto: atribua um título; não o redija em versos; organize-o em parágrafos; empregue apenas a norma culta; não copie os textos da coletânea e da prova; faça um rascunho antes.",
+  "figura": null,
+  "imagemOriginal": [
+   "questoes/2024-1/redacao.webp",
+   "questoes/2024-1/redacao-2.webp",
+   "questoes/2024-1/redacao-3.webp"
+  ]
+ }
+}

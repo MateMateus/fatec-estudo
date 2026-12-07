@@ -1,0 +1,68 @@
+{
+ "edicoes": [
+  {
+   "edicao": "2024-2",
+   "rotulo": "2º sem 2024",
+   "exame": "2024-06-30",
+   "simulado": false,
+   "totalQuestoes": 54,
+   "arquivo": "data/2024-2.json"
+  },
+  {
+   "edicao": "2024-1",
+   "rotulo": "1º sem 2024",
+   "exame": "2024-01-07",
+   "simulado": false,
+   "totalQuestoes": 54,
+   "arquivo": "data/2024-1.json"
+  },
+  {
+   "edicao": "2023-2",
+   "rotulo": "2º sem 2023",
+   "exame": "2023-06-25",
+   "simulado": false,
+   "totalQuestoes": 54,
+   "arquivo": "data/2023-2.json"
+  },
+  {
+   "edicao": "2023-1",
+   "rotulo": "1º sem 2023",
+   "exame": "2023-01-08",
+   "simulado": false,
+   "totalQuestoes": 54,
+   "arquivo": "data/2023-1.json"
+  },
+  {
+   "edicao": "2022-2",
+   "rotulo": "2º sem 2022",
+   "exame": "2022-07-17",
+   "simulado": false,
+   "totalQuestoes": 54,
+   "arquivo": "data/2022-2.json"
+  },
+  {
+   "edicao": "2020-1",
+   "rotulo": "1º sem 2020",
+   "exame": "2019-12-08",
+   "simulado": false,
+   "totalQuestoes": 54,
+   "arquivo": "data/2020-1.json"
+  },
+  {
+   "edicao": "2018-2",
+   "rotulo": "2º sem 2018",
+   "exame": "2018-07-01",
+   "simulado": false,
+   "totalQuestoes": 54,
+   "arquivo": "data/2018-2.json"
+  },
+  {
+   "edicao": "2018-1",
+   "rotulo": "1º sem 2018",
+   "exame": "2018-01-14",
+   "simulado": false,
+   "totalQuestoes": 54,
+   "arquivo": "data/2018-1.json"
+  }
+ ]
+}

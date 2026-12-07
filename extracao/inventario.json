@@ -1,0 +1,18 @@
+{
+  "_comentario": "Inventário informado pelo usuário. A contagem de questões é validada contra o gabarito e a extração.",
+  "edicoes": [
+    { "edicao": "2026-2", "rotulo": "2º sem 2026", "exame": "2026-06-28", "questoes": 60, "simulado": true },
+    { "edicao": "2026-1", "rotulo": "1º sem 2026", "exame": "2025-12-14", "questoes": 60, "simulado": true },
+    { "edicao": "2025-2", "rotulo": "2º sem 2025", "exame": "2025-06-29", "questoes": 64 },
+    { "edicao": "2024-2", "rotulo": "2º sem 2024", "exame": "2024-06-30", "questoes": 54, "retificadas": { "44": "C" } },
+    { "edicao": "2024-1", "rotulo": "1º sem 2024", "exame": "2024-01-07", "questoes": 54 },
+    { "edicao": "2023-2", "rotulo": "2º sem 2023", "exame": "2023-06-25", "questoes": 54, "anuladas": [39] },
+    { "edicao": "2023-1", "rotulo": "1º sem 2023", "exame": "2023-01-08", "questoes": 54 },
+    { "edicao": "2022-2", "rotulo": "2º sem 2022", "exame": "2022-07-17", "questoes": 54 },
+    { "edicao": "2020-1", "rotulo": "1º sem 2020", "exame": "2019-12-08", "questoes": 54, "anuladas": [51, 52] },
+    { "edicao": "2019-2", "rotulo": "2º sem 2019", "exame": "2019-06-30", "questoes": 54, "anuladas": [34] },
+    { "edicao": "2019-1", "rotulo": "1º sem 2019", "exame": "2018-12-09", "questoes": 54, "anuladas": [30] },
+    { "edicao": "2018-2", "rotulo": "2º sem 2018", "exame": "2018-07-01", "questoes": 54, "anuladas": [32, 34] },
+    { "edicao": "2018-1", "rotulo": "1º sem 2018", "exame": "2018-01-14", "questoes": 54 }
+  ]
+}

@@ -1,0 +1,31 @@
+@import 'katex/dist/katex.min.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { -webkit-text-size-adjust: 100%; }
+body { @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100; }
+
+@layer components {
+  .cartao { @apply rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800; }
+  .botao { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 py-2 font-medium transition active:scale-[.98] disabled:opacity-40; }
+  .botao-primario { @apply botao bg-blue-700 text-white hover:bg-blue-800; }
+  .botao-secundario { @apply botao bg-slate-200 text-slate-900 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700; }
+  .botao-fantasma { @apply botao text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800; }
+  .entrada { @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-900; }
+  .rotulo { @apply mb-1 block text-sm font-medium text-slate-600 dark:text-slate-300; }
+}
+
+/* Conteúdo vindo do banco (Markdown) */
+.md { @apply leading-relaxed; overflow-wrap: anywhere; }
+.md p { @apply my-2; }
+.md ul { @apply my-2 list-disc pl-6; }
+.md ol { @apply my-2 list-decimal pl-6; }
+.md blockquote { @apply my-2 border-l-4 border-slate-300 pl-3 italic dark:border-slate-600; }
+.md table { @apply my-3 block max-w-full overflow-x-auto border-collapse text-sm; }
+.md th, .md td { @apply border border-slate-300 px-2 py-1 align-top dark:border-slate-700; }
+.md th { @apply bg-slate-100 dark:bg-slate-800; }
+.md img { @apply my-3 max-h-[70vh] w-auto max-w-full rounded-lg bg-white; }
+.md small { @apply text-xs text-slate-500; }
+.md .katex-display { @apply overflow-x-auto overflow-y-hidden py-1; }
+.md .katex { font-size: 1.05em; }

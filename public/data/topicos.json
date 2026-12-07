@@ -1,0 +1,920 @@
+{
+ "geradoPorIA": true,
+ "topicos": {
+  "Botânica": {
+   "disciplina": "Biologia",
+   "questoes": 6,
+   "resumo": [
+    "Câmbio produz xilema e floema (crescimento secundário, em espessura).",
+    "Anéis de crescimento: alternância de xilema primaveril e estival; nítidos em climas temperados.",
+    "Xilema conduz seiva bruta (água e sais); floema conduz seiva elaborada.",
+    "Cactos (palma): folhas transformadas em espinhos reduzem a perda de água.",
+    "Pteridófitas (samambaias): esporófito diploide é a fase duradoura; a meiose forma esporos.",
+    "Micorrizas: fungo + raiz em mutualismo (fungo ajuda a absorver minerais e recebe compostos orgânicos)."
+   ]
+  },
+  "Citologia e bioquímica": {
+   "disciplina": "Biologia",
+   "questoes": 5,
+   "resumo": [
+    "Membrana plasmática: bicamada de fosfolipídios com proteínas (lipoproteica).",
+    "Microscópio eletrônico tem resolução muito maior que o óptico (vírus, organelas).",
+    "Sais minerais: cálcio (ossos, contração, coagulação), ferro (hemoglobina), iodo (tireoide), fósforo (ATP, DNA).",
+    "Mitose: mantém o número de cromossomos; meiose: reduz pela metade (2n → n).",
+    "Ciclos de vida diferem pelo momento da meiose: zigótica, gamética ou espórica."
+   ]
+  },
+  "Doenças e saúde": {
+   "disciplina": "Biologia",
+   "questoes": 9,
+   "resumo": [
+    "Viroses: dengue (mosquito *Aedes*), poliomielite, febre-amarela; antibióticos não funcionam contra vírus.",
+    "Vacina contém antígenos (vírus ou bactérias atenuados/inativados ou partes deles), não anticorpos prontos.",
+    "Queda na cobertura vacinal permite que doenças controladas voltem a circular.",
+    "Prevenção da dengue: eliminar água parada (criadouros).",
+    "Verminoses: ascaridíase (ovos ingeridos), ancilostomose (larva penetra pela pele, causa anemia).",
+    "Saneamento básico e água tratada previnem muitas doenças.",
+    "Doença de Chagas: transmitida pelo barbeiro."
+   ]
+  },
+  "Ecologia": {
+   "disciplina": "Biologia",
+   "questoes": 9,
+   "resumo": [
+    "Relações intraespecíficas (mesma espécie) e interespecíficas (espécies diferentes).",
+    "Harmônicas: ninguém se prejudica (sociedade, colônia, mutualismo, comensalismo).",
+    "Desarmônicas: alguém se prejudica (competição, predação, parasitismo).",
+    "Biomas brasileiros: Amazônia, Cerrado, Caatinga, Mata Atlântica, Pantanal, Pampa.",
+    "Plástico no mar: bloqueia o trato digestório, transfere poluentes à cadeia alimentar, degrada muito devagar.",
+    "Sustentabilidade: atender ao presente sem comprometer as gerações futuras.",
+    "Agroflorestas misturam espécies, dificultam pragas e conservam o solo."
+   ]
+  },
+  "Evolução e classificação": {
+   "disciplina": "Biologia",
+   "questoes": 6,
+   "resumo": [
+    "Nomenclatura binomial: *Gênero espécie* (gênero com maiúscula, epíteto com minúscula, em itálico).",
+    "Sistema de 5 reinos (Whittaker) usa critérios como nutrição e organização celular.",
+    "Sistema de 3 domínios (Woese): Bacteria, Archaea e Eukarya, baseado em parentesco molecular.",
+    "Classificação natural = baseada em parentesco evolutivo.",
+    "Petróleo se forma em bacias sedimentares; microfósseis ajudam a localizar as camadas.",
+    "Seleção natural: sobrevivem e se reproduzem mais os mais adaptados ao ambiente."
+   ]
+  },
+  "Fisiologia humana e nutrição": {
+   "disciplina": "Biologia",
+   "questoes": 4,
+   "resumo": [
+    "Saúde (OMS, 1948): completo bem-estar físico, mental e social, não só ausência de doença.",
+    "Ferro vegetal: folhas verde-escuras, leguminosas, grãos integrais.",
+    "Vitamina C aumenta a absorção de ferro; café, chás escuros e cálcio a inibem.",
+    "Alimentação saudável: variada, com poucos ultraprocessados, sódio e gordura trans.",
+    "Lipídios: reserva de energia e isolante térmico; carboidratos: energia rápida."
+   ]
+  },
+  "Genética e biotecnologia": {
+   "disciplina": "Biologia",
+   "questoes": 6,
+   "resumo": [
+    "Sistema ABO: alelos $I^A$, $I^B$ (codominantes) e $i$ (recessivo).",
+    "Tipo A: $I^AI^A$ ou $I^Ai$ (anti-B no plasma); B: $I^BI^B$ ou $I^Bi$ (anti-A); AB: $I^AI^B$; O: $ii$ (anti-A e anti-B).",
+    "Filho O exige que os dois pais tenham o alelo $i$.",
+    "Transcrição: DNA → RNAm, complementar e antiparalelo, com U no lugar de T.",
+    "Enzimas de restrição cortam o DNA em pontos específicos; eletroforese separa os fragmentos por tamanho.",
+    "DNA recombinante: inserir um gene (ex.: insulina humana) em bactérias."
+   ]
+  },
+  "Microbiologia": {
+   "disciplina": "Biologia",
+   "questoes": 4,
+   "resumo": [
+    "Fermentação alcoólica (leveduras): açúcar → etanol + CO₂ (faz o pão crescer).",
+    "Fermentação lática (bactérias): açúcar → ácido lático (iogurte, queijo).",
+    "Pasteur demonstrou que a fermentação é causada por micro-organismos.",
+    "Leeuwenhoek foi o primeiro a observar micro-organismos ao microscópio.",
+    "Conservação: pasteurização (calor), liofilização (frio + sublimação), salga e açúcar (desidratação por osmose).",
+    "Leveduras são fungos heterotróficos."
+   ]
+  },
+  "Cinemática": {
+   "disciplina": "Física",
+   "questoes": 10,
+   "resumo": [
+    "Velocidade média: $v = \\dfrac{\\Delta S}{\\Delta t}$.",
+    "Conversão: km/h ÷ 3,6 = m/s; m/s × 3,6 = km/h.",
+    "MRU: velocidade constante, $S = S_0 + vt$.",
+    "MRUV: aceleração constante, $v = v_0 + at$.",
+    "Gráfico v × t: trecho inclinado = aceleração; trecho horizontal = velocidade constante.",
+    "Paraquedista: acelera, atinge velocidade-limite, freia ao abrir o paraquedas e chega a outra velocidade constante.",
+    "Prefixos: n (nano) = $10^{-9}$; M (mega) = $10^{6}$; k = $10^3$."
+   ]
+  },
+  "Dinâmica e gravitação": {
+   "disciplina": "Física",
+   "questoes": 4,
+   "resumo": [
+    "1ª Lei (inércia): sem força resultante, o corpo mantém repouso ou MRU.",
+    "2ª Lei: $F = m \\cdot a$.",
+    "3ª Lei (ação e reação): forças iguais e opostas em corpos diferentes (foguete empurra gás, gás empurra foguete).",
+    "Gravitação: $F = G \\dfrac{m M}{d^2}$, com $d$ em metros.",
+    "Movimento circular: $a_c = \\dfrac{v^2}{R}$ e $F_c = m \\dfrac{v^2}{R}$.",
+    "Converta toneladas para kg e km para m antes de calcular."
+   ]
+  },
+  "Eletricidade e eletromagnetismo": {
+   "disciplina": "Física",
+   "questoes": 6,
+   "resumo": [
+    "Corrente: $i = \\dfrac{Q}{\\Delta t}$; logo A·h é unidade de **carga**.",
+    "Choque elétrico exige diferença de potencial no corpo (tocar dois fios de potenciais diferentes).",
+    "Resistência: $R = \\rho \\dfrac{L}{A}$ — proporcional ao comprimento, inversa à área (ao quadrado do diâmetro).",
+    "Eletroímã: bobina com corrente cria campo magnético; sem corrente, o campo some.",
+    "Indução (Faraday): variação de fluxo magnético gera força eletromotriz (detectores de metal, radares).",
+    "Bits viajam como pulsos de corrente ou ondas eletromagnéticas."
+   ]
+  },
+  "Energia, trabalho e potência": {
+   "disciplina": "Física",
+   "questoes": 8,
+   "resumo": [
+    "Potência: $P = \\dfrac{\\Delta E}{\\Delta t}$ (W = J/s).",
+    "Energia: $E = P \\cdot \\Delta t$; 1 kWh = $3{,}6 \\times 10^6$ J.",
+    "kWh é unidade de **energia**, não de carga nem de potência.",
+    "Resiliência de um material: energia que ele acumula na deformação elástica sem se deformar de vez.",
+    "Conversões com tep, cal, Wh: monte a regra de três e cuide das potências de 10.",
+    "1 ano ≈ $3{,}15 \\times 10^7$ s."
+   ]
+  },
+  "Física moderna e astronomia": {
+   "disciplina": "Física",
+   "questoes": 5,
+   "resumo": [
+    "Relatividade restrita: em altas velocidades há **dilatação do tempo** e **contração do comprimento**.",
+    "Eclipse solar: a Lua fica entre o Sol e a Terra; eclipse lunar: a Terra entre o Sol e a Lua.",
+    "Eclipse total ocorre na sombra (umbra); parcial, na penumbra.",
+    "Vento solar: partículas carregadas do Sol; tempestades solares afetam satélites, GPS e comunicações.",
+    "UA (unidade astronômica) = distância média Terra–Sol.",
+    "Telescópios infravermelhos precisam operar em temperaturas muito baixas."
+   ]
+  },
+  "Grandezas e unidades": {
+   "disciplina": "Física",
+   "questoes": 1,
+   "resumo": [
+    "Grandeza física = algo mensurável com unidade (comprimento, tempo, frequência…).",
+    "“Por segundo” indica frequência (Hz) quando se contam eventos.",
+    "Análise dimensional: isole a grandeza na fórmula e substitua as unidades.",
+    "Ângulos e senos não têm unidade nas contas dimensionais.",
+    "Prefixos: G = $10^9$, M = $10^6$, k = $10^3$, m = $10^{-3}$, µ = $10^{-6}$, n = $10^{-9}$."
+   ]
+  },
+  "Hidrostática": {
+   "disciplina": "Física",
+   "questoes": 2,
+   "resumo": [
+    "Pressão: $p = \\dfrac{F}{A}$ (Pa = N/m²).",
+    "1 bar = $10^5$ Pa; 1 atm ≈ $1{,}01 \\times 10^5$ Pa.",
+    "Pressão hidrostática: $p = \\rho \\, g \\, h$.",
+    "Empuxo (Arquimedes): $E = \\rho_{líquido} \\, V_{submerso} \\, g$.",
+    "Princípio de Pascal: pressão aplicada a um líquido se transmite integralmente."
+   ]
+  },
+  "Ondulatória": {
+   "disciplina": "Física",
+   "questoes": 6,
+   "resumo": [
+    "Equação fundamental: $v = \\lambda \\cdot f$.",
+    "Frequência: oscilações por segundo (Hz = 1/s).",
+    "Ondas eletromagnéticas (luz, rádio) se propagam no vácuo a $3 \\times 10^8$ m/s.",
+    "Ondas mecânicas (som) precisam de meio material.",
+    "Espectro visível: do violeta (menor λ, maior f) ao vermelho (maior λ, menor f).",
+    "1 Å = $10^{-10}$ m; THz = $10^{12}$ Hz; MHz = $10^6$ Hz."
+   ]
+  },
+  "Termologia e termodinâmica": {
+   "disciplina": "Física",
+   "questoes": 4,
+   "resumo": [
+    "Kelvin: $T_K = T_C + 273$. **Variação** em K é igual à variação em °C.",
+    "Zero absoluto: 0 K = −273 °C; não existe temperatura abaixo dele.",
+    "Calor sensível: $Q = m \\cdot c \\cdot \\Delta\\theta$.",
+    "Isocórica (volume constante): trabalho nulo.",
+    "Isobárica (pressão constante): $W = p \\cdot \\Delta V$ (positivo na expansão, negativo na compressão).",
+    "Taxa de variação de temperatura: $\\dfrac{\\Delta T}{\\Delta t}$."
+   ]
+  },
+  "Óptica": {
+   "disciplina": "Física",
+   "questoes": 1,
+   "resumo": [
+    "Equação de Gauss: $\\dfrac{1}{f} = \\dfrac{1}{p} + \\dfrac{1}{p'}$.",
+    "Vergência: $V = \\dfrac{1}{f}$, com $f$ em **metros** (dioptria = m⁻¹).",
+    "Lente convergente: $f > 0$; divergente: $f < 0$.",
+    "Aumento linear: $A = -\\dfrac{p'}{p}$.",
+    "Objeto muito distante: a imagem se forma no foco ($p' \\approx f$)."
+   ]
+  },
+  "Agropecuária": {
+   "disciplina": "Geografia",
+   "questoes": 3,
+   "resumo": [
+    "Pecuária extensiva: gado solto em grandes áreas, pasto, pouca tecnologia.",
+    "Pecuária intensiva: confinamento, alta tecnologia e produtividade.",
+    "Agricultura de precisão: sensores, GPS, drones, mapas de produtividade.",
+    "Agroflorestas (SAFs): árvores e cultivos juntos, sem desmatar.",
+    "Mecanização substituiu a tração animal."
+   ]
+  },
+  "Biomas e meio ambiente": {
+   "disciplina": "Geografia",
+   "questoes": 6,
+   "resumo": [
+    "Cerrado: 2º maior bioma da América do Sul, ameaçado pela soja mecanizada.",
+    "Pantanal: maior planície alagável do mundo; Mata Atlântica: a mais devastada.",
+    "Barragem de rejeitos: armazena resíduos do beneficiamento de minérios.",
+    "Febre-amarela silvestre: mosquitos de florestas tropicais e cerrado.",
+    "Produção e consumo mais limpos: reduzir impactos em todo o ciclo de vida do produto."
+   ]
+  },
+  "Cartografia": {
+   "disciplina": "Geografia",
+   "questoes": 5,
+   "resumo": [
+    "Escala = distância no mapa ÷ distância real (mesma unidade). 1:3 000 000 → 1 cm = 30 km.",
+    "Projeção de Mercator: cilíndrica conforme (preserva formas, distorce áreas perto dos polos).",
+    "Projeção de Peters: equivalente (preserva áreas, distorce formas).",
+    "Latitude: distância angular ao Equador; meridianos ligam os polos.",
+    "GPS: localização por satélites, em qualquer lugar do planeta.",
+    "Amplitude térmica = máxima − mínima; densidade demográfica = habitantes ÷ área."
+   ]
+  },
+  "Economia e industrialização": {
+   "disciplina": "Geografia",
+   "questoes": 3,
+   "resumo": [
+    "Setores: primário (agro, mineração), secundário (indústria), terciário (comércio e serviços).",
+    "São Paulo: maior PIB do país, terciário forte (bancos, serviços).",
+    "Capitalismo: livre mercado, oferta e demanda, propriedade privada.",
+    "Socialismo: economia planificada, propriedade coletiva.",
+    "Revoluções industriais mudaram a organização do trabalho."
+   ]
+  },
+  "Geografia física": {
+   "disciplina": "Geografia",
+   "questoes": 7,
+   "resumo": [
+    "Cordilheira dos Andes (Cenozoico) inverteu o sentido dos rios amazônicos.",
+    "Relevo brasileiro: classificações de Aroldo de Azevedo, Ab'Saber e Ross (RADAMBRASIL).",
+    "Calagem: adicionar calcário para corrigir a acidez do solo.",
+    "Região Sul (latitudes > 24° S): clima subtropical, temperaturas mais baixas.",
+    "Nascentes: São Francisco (MG), Tocantins (GO), Paraguai (MT).",
+    "Queimadas: na Amazônia úmida, só com ação humana; mudanças climáticas facilitam o fogo."
+   ]
+  },
+  "Geopolítica": {
+   "disciplina": "Geografia",
+   "questoes": 7,
+   "resumo": [
+    "Guerra Fria: ordem bipolar (EUA capitalista × URSS socialista).",
+    "Revolução Islâmica do Irã (1979): queda do xá pró-EUA.",
+    "Curdos: maior povo sem Estado (Turquia, Síria, Iraque, Irã).",
+    "Acordo de Paris: redução de emissões; saída dos EUA (Trump) foi isolacionista.",
+    "Pós-Guerra Fria: ordem multipolar."
+   ]
+  },
+  "Globalização e meio técnico-científico": {
+   "disciplina": "Geografia",
+   "questoes": 4,
+   "resumo": [
+    "Globalização: integração econômica e cultural mundial, intensificada pela tecnologia.",
+    "Começa com as Grandes Navegações; o termo é do final do século XX.",
+    "Meio técnico-científico-informacional (Milton Santos): união de ciência, técnica e informação, após a 2ª Guerra.",
+    "Ciberespaço é parte da sociedade e objeto de estudo da Geografia.",
+    "Transportes e comunicações encurtam distâncias."
+   ]
+  },
+  "População e trabalho": {
+   "disciplina": "Geografia",
+   "questoes": 6,
+   "resumo": [
+    "Taxa de fecundidade abaixo de 2,1 filhos por mulher → população tende a diminuir.",
+    "Desemprego (IBGE): pessoas sem trabalho que procuram emprego; jovens têm as maiores taxas.",
+    "Precariado: trabalho instável, informal, sem direitos.",
+    "Programas de transferência de renda (Bolsa Família) redistribuem renda.",
+    "Informalidade: trabalhadores sem carteira assinada."
+   ]
+  },
+  "América Latina": {
+   "disciplina": "História",
+   "questoes": 7,
+   "resumo": [
+    "Colonização espanhola: quatro vice-reinados, metais preciosos, trabalho indígena forçado (mita, encomienda).",
+    "Resistência indígena: Tupac Amaru II (1780) no Peru.",
+    "Independências no início do séc. XIX.",
+    "Sociedade colonial hispânica: chapetones (espanhóis), criollos, mestiços, indígenas e escravizados.",
+    "Produtos americanos: cacau, milho, batata, tomate."
+   ]
+  },
+  "Antiguidade": {
+   "disciplina": "História",
+   "questoes": 3,
+   "resumo": [
+    "Grécia: pólis, democracia ateniense, filosofia; deuses antropomórficos (forma e defeitos humanos).",
+    "Roma: República e Império; grandes obras públicas (aquedutos movidos pela gravidade, estradas).",
+    "Antiguidade vai da invenção da escrita (c. 4000 a.C.) à queda de Roma (476).",
+    "Egípcios, gregos e romanos usavam azeite como alimento, combustível e oferenda.",
+    "Mesopotâmia e Egito: civilizações de rios (Tigre, Eufrates, Nilo)."
+   ]
+  },
+  "Brasil Colônia": {
+   "disciplina": "História",
+   "questoes": 7,
+   "resumo": [
+    "Capitanias hereditárias (1534): custos para particulares; fracassaram por falta de recursos, resistência indígena e pouco apoio da Coroa.",
+    "Ciclo do açúcar no Nordeste (Zona da Mata), com trabalho de africanos escravizados.",
+    "Ciclo do ouro e diamantes em Minas (séc. XVIII): quinto, derrama.",
+    "Inconfidência Mineira (1789): impostos, derrama, proibição de manufaturas, ideias iluministas.",
+    "Cultura afro-brasileira: religiões (candomblé), culinária (acarajé), técnicas (bateia, cadinho)."
+   ]
+  },
+  "Brasil Império e República": {
+   "disciplina": "História",
+   "questoes": 7,
+   "resumo": [
+    "Revolta da Vacina (1904): reação à vacinação obrigatória de Oswaldo Cruz no Rio.",
+    "Era Vargas (1930–45 e 1951–54): leis trabalhistas, CLT, jornada de 8 horas.",
+    "JK (1956–61): Plano de Metas, “50 anos em 5”, capital estrangeiro, Brasília, Petrobras estatal.",
+    "Rádio (1930–60) e TV (desde 1950) criaram a cultura de massa no Brasil.",
+    "Reforma Trabalhista (2017): trabalho intermitente, pago por hora ou dia trabalhado."
+   ]
+  },
+  "Idade Moderna": {
+   "disciplina": "História",
+   "questoes": 5,
+   "resumo": [
+    "De 1453 a 1789: Grandes Navegações, Renascimento, Reforma, Absolutismo.",
+    "Gutenberg (séc. XV): imprensa de tipos móveis, difusão de ideias.",
+    "Reforma Protestante: Lutero traduziu a Bíblia para o alemão.",
+    "Trocas colombianas: produtos americanos (cacau, milho, batata) espalhados pelo mundo.",
+    "Mercantilismo e colonização da América."
+   ]
+  },
+  "Idade Média": {
+   "disciplina": "História",
+   "questoes": 4,
+   "resumo": [
+    "Vai de 476 (queda de Roma) a 1453 (queda de Constantinopla).",
+    "Feudalismo: senhores e servos, economia rural, poder da Igreja.",
+    "Baixa Idade Média: Renascimento Comercial e Urbano, corporações de ofício, artesãos.",
+    "Crise do século XIV: fome, guerras e Peste Negra (matou cerca de 1/3 da Europa).",
+    "Presença árabe na Península Ibérica a partir de 711 influenciou a língua portuguesa."
+   ]
+  },
+  "Pré-história": {
+   "disciplina": "História",
+   "questoes": 7,
+   "resumo": [
+    "Paleolítico: pedra lascada, caça e coleta, nomadismo, domínio do fogo.",
+    "Neolítico: pedra polida, agricultura, domesticação de animais, sedentarização (Revolução Neolítica).",
+    "Idade dos Metais: metalurgia e primeiras cidades.",
+    "A invenção da escrita marca o fim da Pré-História.",
+    "Cozinhar alimentos facilitou a digestão e o crescimento do cérebro."
+   ]
+  },
+  "Revoluções e século XIX": {
+   "disciplina": "História",
+   "questoes": 6,
+   "resumo": [
+    "1ª Revolução Industrial (Inglaterra, séc. XVIII): máquina a vapor, carvão, fábricas, proletariado.",
+    "2ª Revolução Industrial (fim do séc. XIX): eletricidade, petróleo, aço, automóvel, telefone.",
+    "Revolução Francesa (1789): fim dos privilégios feudais, Declaração dos Direitos do Homem.",
+    "Era Napoleônica: Código Civil (1804), expansão militar.",
+    "Conferência de Berlim (1884–85): partilha da África entre potências europeias.",
+    "Mulheres na Revolução Francesa: alguns direitos civis (divórcio), mas exclusão política."
+   ]
+  },
+  "Século XX": {
+   "disciplina": "História",
+   "questoes": 4,
+   "resumo": [
+    "Crise de 1929: colapso econômico mundial, que favoreceu o nazismo na Alemanha.",
+    "Guerra Fria (1945–1991): EUA × URSS, ordem bipolar, conflitos indiretos (Coreia, Vietnã, descolonização).",
+    "Apartheid (África do Sul, 1948–1994): segregação racial oficial.",
+    "Sociedade de massas: produção e consumo em larga escala, urbanização.",
+    "Terceira Revolução Industrial: informática, internet, celulares."
+   ]
+  },
+  "Gêneros e linguagem não verbal em inglês": {
+   "disciplina": "Inglês",
+   "questoes": 4,
+   "resumo": [
+    "Cartuns e tirinhas em inglês: junte a fala com a imagem para achar o humor.",
+    "O humor costuma vir de contraste ou ironia (esforço enorme × resultado banal).",
+    "Leia o último quadrinho com atenção: é onde vem a quebra de expectativa.",
+    "Títulos e legendas resumem a ideia principal.",
+    "Identifique quem fala e para quem."
+   ]
+  },
+  "Interpretação de texto em inglês": {
+   "disciplina": "Inglês",
+   "questoes": 30,
+   "resumo": [
+    "Leia primeiro as perguntas e procure no texto as palavras-chave delas.",
+    "Use cognatos (palavras parecidas com o português) e o contexto para entender o vocabulário.",
+    "Cuidado com falsos cognatos: “actually” = na verdade; “pretend” = fingir.",
+    "Observe conectivos: “however/but” (oposição), “because” (causa), “so that” (finalidade).",
+    "Respostas costumam parafrasear o texto; desconfie de quem copia palavras fora do contexto.",
+    "Infográficos: leia títulos e categorias (ex.: “severe food insecurity”)."
+   ]
+  },
+  "Vocabulário e gramática em inglês": {
+   "disciplina": "Inglês",
+   "questoes": 5,
+   "resumo": [
+    "“Plenty of” = muitos (com contáveis, equivale a “many”); “much” é para incontáveis.",
+    "“Lack” = falta; “onerous” = pesado, oneroso; “dip” = queda; “spike” = pico.",
+    "Present perfect (“I've seen”): ação que começou no passado e tem relação com o presente.",
+    "Prefixos de negação: un- (unchecked, uncertain), im- (impolite), ir- (irregular), dis-/de-.",
+    "“Under-” = abaixo/insuficiente (undercook); “over-” = em excesso.",
+    "Antônimos e sinônimos dependem do contexto da frase."
+   ]
+  },
+  "Análise combinatória": {
+   "disciplina": "Matemática",
+   "questoes": 5,
+   "resumo": [
+    "**Princípio multiplicativo**: etapas independentes com $a$ e $b$ opções dão $a \\cdot b$ resultados.",
+    "Sem repetição, cada escolha diminui as opções da seguinte: $10 \\cdot 9 \\cdot 8 \\cdot 7$.",
+    "Permutação de $n$ elementos: $n!$.",
+    "Combinação (ordem não importa): $C(n,p) = \\dfrac{n!}{p!(n-p)!}$.",
+    "Quando há formatos diferentes possíveis (começa ou termina com símbolo), some os casos de cada formato.",
+    "Permutação caótica (ninguém no lugar original): $D_4 = 9$, $D_3 = 2$.",
+    "Com $k$ opções em cada uma de $n$ posições (com repetição): $k^n$. Ex.: $16^6 = 2^{24}$."
+   ]
+  },
+  "Estatística": {
+   "disciplina": "Matemática",
+   "questoes": 5,
+   "resumo": [
+    "**Média** aritmética: soma dos valores ÷ quantidade.",
+    "**Moda**: valor que mais se repete (pode haver mais de uma ou nenhuma).",
+    "**Mediana**: valor central dos dados **ordenados**; com quantidade par, média dos dois centrais.",
+    "**Amplitude**: maior valor − menor valor.",
+    "**Desvio padrão**: mede a dispersão em torno da média; quanto menor, mais homogêneos os dados.",
+    "Para comparar a dispersão de grupos, compare os desvios padrão, não as médias."
+   ]
+  },
+  "Funções (afim e quadrática)": {
+   "disciplina": "Matemática",
+   "questoes": 7,
+   "resumo": [
+    "Função afim: $f(x) = ax + b$; $b$ é o valor fixo (inicial) e $a$ é a taxa por unidade de $x$.",
+    "Gráfico de função afim é reta; quanto maior $|a|$, mais inclinada.",
+    "Crescimento linear: some sempre o mesmo valor a cada passo.",
+    "Igualar duas funções ($q_o = q_d$) dá o ponto de encontro (equilíbrio).",
+    "Função quadrática: $f(x) = ax^2 + bx + c$, gráfico em parábola.",
+    "Vértice: $x_v = -\\dfrac{b}{2a}$; se $a < 0$, é o ponto de máximo.",
+    "Problemas de “máxima arrecadação” costumam virar (quantidade) × (preço) = parábola."
+   ]
+  },
+  "Geometria espacial": {
+   "disciplina": "Matemática",
+   "questoes": 8,
+   "resumo": [
+    "Prisma: $V = A_{base} \\cdot h$.",
+    "Pirâmide: $V = \\dfrac{A_{base} \\cdot h}{3}$; área lateral = soma das faces triangulares.",
+    "Apótema da pirâmide (altura da face): $\\sqrt{h^2 + (\\text{apótema da base})^2}$.",
+    "Tronco de pirâmide: duas bases paralelas diferentes; as faces laterais são trapézios.",
+    "Área de trapézio: $\\dfrac{(B + b) \\cdot h}{2}$.",
+    "Sólidos semelhantes de razão $k$: áreas na razão $k^2$ e volumes na razão $k^3$.",
+    "Área total = área lateral + área das bases."
+   ]
+  },
+  "Geometria plana": {
+   "disciplina": "Matemática",
+   "questoes": 7,
+   "resumo": [
+    "Retângulo: $A = b \\cdot h$; quadrado: $A = \\ell^2$; triângulo: $A = \\dfrac{b \\cdot h}{2}$.",
+    "Triângulo com dois lados e o ângulo entre eles: $A = \\tfrac12 \\, a \\, b \\, \\operatorname{sen}\\theta$.",
+    "Círculo: $A = \\pi r^2$ e comprimento $C = 2\\pi r$. Use o **raio** (metade do diâmetro).",
+    "Pitágoras: $a^2 = b^2 + c^2$ (hipotenusa ao quadrado).",
+    "Perímetro de polígono só com ângulos retos: horizontais somam 2× a largura e verticais 2× a altura.",
+    "Escala: medida no desenho ÷ medida real (nas mesmas unidades).",
+    "Reta e circunferência: distância ao centro menor que o raio → 2 pontos; igual → 1 (tangente); maior → nenhum."
+   ]
+  },
+  "Leitura de gráficos e tabelas": {
+   "disciplina": "Matemática",
+   "questoes": 8,
+   "resumo": [
+    "Leia título, eixos, unidades e legenda **antes** dos números.",
+    "Gráfico de setores (pizza): partes de um todo (somam 100%).",
+    "Gráfico de barras: compara categorias; gráfico de linhas: evolução no tempo.",
+    "Para achar uma porcentagem do total, some todas as partes e divida.",
+    "Diferença em pontos percentuais ≠ variação percentual.",
+    "Cuidado com eixos duplos e escalas que não começam no zero.",
+    "Dados binários: cada intervalo de tempo é um bit (1 = sinal presente, 0 = ausente)."
+   ]
+  },
+  "Matrizes e sistemas": {
+   "disciplina": "Matemática",
+   "questoes": 2,
+   "resumo": [
+    "Elemento $m_{ij}$: linha $i$, coluna $j$.",
+    "Leia sempre o que a linha e a coluna representam antes de comparar valores.",
+    "Totais por coluna (ou linha) se obtêm somando os elementos dela.",
+    "Sistema linear: encontre os valores que satisfazem todas as equações ao mesmo tempo.",
+    "Método da substituição: isole uma variável e substitua na outra equação.",
+    "Método da adição: some ou subtraia equações para eliminar uma variável."
+   ]
+  },
+  "Porcentagem": {
+   "disciplina": "Matemática",
+   "questoes": 10,
+   "resumo": [
+    "Porcentagem é fração de denominador 100: $p\\% = \\dfrac{p}{100}$.",
+    "“p% de x” = $\\dfrac{p}{100} \\cdot x$. Ex.: 30% de 200 = 60.",
+    "Aumento de p%: multiplique por $(1 + \\tfrac{p}{100})$; desconto de p%: por $(1 - \\tfrac{p}{100})$.",
+    "Variações sucessivas se **multiplicam**, não se somam: +10% e −20% → $1{,}1 \\times 0{,}8 = 0{,}88$ (−12%).",
+    "Variação percentual = $\\dfrac{\\text{novo} - \\text{antigo}}{\\text{antigo}} \\times 100$.",
+    "“p% de q%” é produto: 45% dos que preferem 17,7% → $0{,}45 \\times 17{,}7\\%$.",
+    "Se p% de um total vale V, o total é $V \\div \\tfrac{p}{100}$."
+   ]
+  },
+  "Probabilidade": {
+   "disciplina": "Matemática",
+   "questoes": 4,
+   "resumo": [
+    "$P = \\dfrac{\\text{casos favoráveis}}{\\text{casos possíveis}}$, quando todos os casos são igualmente prováveis.",
+    "$0 \\le P \\le 1$; $P(\\text{não A}) = 1 - P(A)$.",
+    "Eventos independentes “A **e** B”: $P(A) \\cdot P(B)$.",
+    "Eventos mutuamente exclusivos “A **ou** B”: $P(A) + P(B)$.",
+    "Use combinações para contar escolhas sem ordem: $C(n,p) = \\dfrac{n!}{p!(n-p)!}$.",
+    "Em tabelas de porcentagem por grupo, “ser do grupo G e estar na faixa F” = $P(G) \\cdot P(F \\mid G)$."
+   ]
+  },
+  "Progressões": {
+   "disciplina": "Matemática",
+   "questoes": 1,
+   "resumo": [
+    "PA: soma uma razão $r$ constante: $a_n = a_1 + (n-1)r$.",
+    "PG: multiplica por uma razão $q$ constante: $a_n = a_1 \\cdot q^{n-1}$.",
+    "Soma da PA: $S_n = \\dfrac{(a_1 + a_n) n}{2}$.",
+    "Soma da PG finita: $S_n = \\dfrac{a_1(q^n - 1)}{q - 1}$.",
+    "Soma da PG infinita (se $-1 < q < 1$): $S = \\dfrac{a_1}{1 - q}$.",
+    "“A cada etapa, metade da anterior” é PG de razão $\\tfrac12$."
+   ]
+  },
+  "Razão e proporção": {
+   "disciplina": "Matemática",
+   "questoes": 8,
+   "resumo": [
+    "Razão compara duas grandezas por divisão: $\\dfrac{a}{b}$.",
+    "Proporção é a igualdade de duas razões: $\\dfrac{a}{b} = \\dfrac{c}{d} \\Rightarrow a \\cdot d = b \\cdot c$.",
+    "Diretamente proporcionais: uma dobra, a outra dobra (regra de três direta).",
+    "Inversamente proporcionais: uma dobra, a outra cai à metade (produto constante).",
+    "Mistura na razão 2:3 em 50 L → divida 50 em 5 partes: 20 e 30.",
+    "Escala, densidade ($d = m/V$) e velocidade são razões; cuide das unidades antes de dividir.",
+    "Grandeza proporcional ao quadrado (como $1/d^2$): fator 0,8 vira $0{,}8^2 = 0{,}64$."
+   ]
+  },
+  "Trigonometria": {
+   "disciplina": "Matemática",
+   "questoes": 1,
+   "resumo": [
+    "No triângulo retângulo: $\\operatorname{sen} = \\dfrac{\\text{oposto}}{\\text{hipotenusa}}$.",
+    "$\\cos = \\dfrac{\\text{adjacente}}{\\text{hipotenusa}}$ e $\\operatorname{tg} = \\dfrac{\\text{oposto}}{\\text{adjacente}}$.",
+    "Valores notáveis: $\\operatorname{sen}30° = \\tfrac12$, $\\operatorname{sen}45° = \\tfrac{\\sqrt2}{2}$, $\\operatorname{sen}60° = \\tfrac{\\sqrt3}{2}$.",
+    "$\\operatorname{sen}\\theta = \\operatorname{sen}(180° - \\theta)$.",
+    "No plano cartesiano, use as coordenadas para achar os catetos e Pitágoras para a hipotenusa.",
+    "Triângulos 3-4-5 e 5-12-13 aparecem muito."
+   ]
+  },
+  "Coesão e conectivos": {
+   "disciplina": "Português",
+   "questoes": 8,
+   "resumo": [
+    "Causa: porque, pois, já que, visto que, como (no início).",
+    "Consequência: tanto que, de modo que, por isso, logo.",
+    "Finalidade: para, a fim de, para que (inglês: “so that”).",
+    "Oposição/concessão: mas, porém (adversativas); embora, ainda que (concessivas).",
+    "Condição: se, caso, desde que.",
+    "Pronomes relativos (que, cujo, onde) retomam termos; “cujo” indica posse.",
+    "Teste a troca do conectivo na frase: se o sentido mudar, a alternativa está errada."
+   ]
+  },
+  "Figuras de linguagem": {
+   "disciplina": "Português",
+   "questoes": 8,
+   "resumo": [
+    "**Metáfora**: comparação implícita (“a fome é a escravatura atual”).",
+    "**Comparação**: comparação explícita, com “como”, “tal qual”.",
+    "**Personificação**: dar ações ou sentimentos humanos a seres inanimados.",
+    "**Sinestesia**: mistura de sentidos (“palavras amargas e frias”).",
+    "**Metonímia**: troca de um termo por outro relacionado (autor pela obra, parte pelo todo).",
+    "**Paronomásia**: palavras de som parecido e sentido diferente (“pousa ou pesa”).",
+    "**Ironia**: dizer o contrário do que se quer dar a entender."
+   ]
+  },
+  "Gramática": {
+   "disciplina": "Português",
+   "questoes": 3,
+   "resumo": [
+    "Derivação prefixal: prefixo + palavra (des-construção, re-memoração).",
+    "Derivação sufixal: palavra + sufixo (continu-idade, vivên-cia).",
+    "Derivação regressiva: substantivo formado a partir de um verbo, encurtando-o (desmanchar → desmanche).",
+    "Parassintética: prefixo e sufixo ao mesmo tempo (en-tard-ecer).",
+    "Composição: junção de palavras (aguardente = água + ardente).",
+    "Correlação de tempos: passado na principal pede subjuntivo no passado (“leu… para que pudesse”)."
+   ]
+  },
+  "Gêneros textuais": {
+   "disciplina": "Português",
+   "questoes": 2,
+   "resumo": [
+    "Gênero é a forma do texto ligada à sua função social (notícia, discurso, podcast, diário, editorial).",
+    "Discurso político/engajado: usa apelos, vocativos e imperativos para mobilizar.",
+    "Podcast e textos falados: linguagem acessível e marcas de oralidade.",
+    "Editorial: opinião do veículo, linguagem formal, períodos longos.",
+    "Crônica: texto curto, cotidiano, tom pessoal ou literário.",
+    "Identifique objetivo, público e canal de circulação."
+   ]
+  },
+  "Interpretação de texto": {
+   "disciplina": "Português",
+   "questoes": 14,
+   "resumo": [
+    "Responda pelo que o texto **diz**, não pelo que você sabe ou acha.",
+    "Desconfie de alternativas com “sempre”, “nunca”, “apenas”, “todos”: muitas vezes extrapolam.",
+    "Localize no texto o trecho que comprova a alternativa.",
+    "Diferencie o que é fato, opinião, causa e consequência.",
+    "Alternativas que invertem a relação do texto (causa vira efeito) são armadilhas comuns.",
+    "Leia o enunciado com atenção: “segundo o texto”, “infere-se”, “o autor pretende”."
+   ]
+  },
+  "Linguagem verbal e não verbal": {
+   "disciplina": "Português",
+   "questoes": 13,
+   "resumo": [
+    "Linguagem verbal: palavras. Não verbal: imagens, cores, gestos, símbolos.",
+    "Em charges e tirinhas, o sentido nasce da relação entre fala e imagem.",
+    "Humor e ironia costumam surgir da contradição entre o que se diz e o que se vê.",
+    "Charge critica um fato atual; caricatura exagera traços de uma pessoa.",
+    "Observe expressões faciais, objetos em destaque e o último quadrinho (desfecho).",
+    "Pergunte: qual problema social a imagem denuncia?"
+   ]
+  },
+  "Literatura brasileira": {
+   "disciplina": "Português",
+   "questoes": 3,
+   "resumo": [
+    "Machado de Assis (Realismo): ironia, análise psicológica, narradores em 1ª pessoa (Brás Cubas, Dom Casmurro, Aires).",
+    "Primeira fase de Machado (romântica): Iaiá Garcia, Helena, A Mão e a Luva.",
+    "Modernismo (1922 em diante): liberdade formal, linguagem coloquial, crítica social.",
+    "Drummond: poesia social e existencial (ex.: “A Flor e a Náusea”, esperança em meio à opressão).",
+    "Manuel Bandeira: simplicidade, temas do cotidiano e da morte.",
+    "Relacione o trecho às características da escola literária citada."
+   ]
+  },
+  "Reescrita e norma culta": {
+   "disciplina": "Português",
+   "questoes": 2,
+   "resumo": [
+    "Paráfrase: mudar as palavras mantendo o sentido original.",
+    "Verifique se a nova versão mantém as mesmas relações (causa, oposição, condição).",
+    "Concordância verbal: o verbo concorda com o sujeito (“eles veem”, “eles bradam”).",
+    "Não acrescente ideias nem mude o tom do original.",
+    "Troque conectivos só por equivalentes de mesmo sentido.",
+    "Cuidado com regência e colocação pronominal na versão culta."
+   ]
+  },
+  "Variação linguística e interlocução": {
+   "disciplina": "Português",
+   "questoes": 2,
+   "resumo": [
+    "A língua varia por região, grupo social, situação e época; não existe variedade “errada”, e sim adequada ou não ao contexto.",
+    "Registro formal × informal depende da situação de comunicação.",
+    "Marcas de oralidade: “tá”, “pra”, repetições, frases curtas.",
+    "Vocativos afetivos (“queridos irmãos”) aproximam o falante do público, mesmo em contexto formal.",
+    "Textos fora da norma culta podem ter profunda reflexão crítica (ex.: Carolina Maria de Jesus)."
+   ]
+  },
+  "Cinética química": {
+   "disciplina": "Química",
+   "questoes": 1,
+   "resumo": [
+    "Fatores que aumentam a velocidade: temperatura, concentração, superfície de contato, catalisador.",
+    "Maior temperatura → mais colisões efetivas.",
+    "Catalisador diminui a energia de ativação e não é consumido.",
+    "Em processos biológicos, temperatura adequada acelera os micro-organismos.",
+    "Superfície preta absorve mais radiação e aquece mais."
+   ]
+  },
+  "Equilíbrio químico e pH": {
+   "disciplina": "Química",
+   "questoes": 3,
+   "resumo": [
+    "Constante de equilíbrio: $K = \\dfrac{[\\text{produtos}]^{coef}}{[\\text{reagentes}]^{coef}}$.",
+    "Os coeficientes viram expoentes; sólidos e líquidos puros não entram.",
+    "$\\mathrm{pH} = -\\log[\\mathrm{H^+}]$; se $[\\mathrm{H^+}] = 10^{-x}$, pH = $x$.",
+    "pH < 7 ácido; = 7 neutro; > 7 básico (a 25 °C).",
+    "Quanto menor o pH, mais ácido.",
+    "Cada unidade de pH = fator 10 na concentração de H⁺."
+   ]
+  },
+  "Estequiometria e mol": {
+   "disciplina": "Química",
+   "questoes": 7,
+   "resumo": [
+    "1 mol = $6 \\times 10^{23}$ partículas.",
+    "$n = \\dfrac{m}{M}$ (massa ÷ massa molar).",
+    "Balanceie a equação antes de qualquer cálculo.",
+    "Combustão completa de hidrocarboneto: C → CO₂ e H → H₂O ($C_xH_y$ → $x$ CO₂ + $y/2$ H₂O).",
+    "Use regra de três com os coeficientes da equação.",
+    "Número de elementos ≠ número de átomos (C₈H₁₀N₄O₂: 4 elementos, 24 átomos)."
+   ]
+  },
+  "Estrutura atômica e tabela periódica": {
+   "disciplina": "Química",
+   "questoes": 5,
+   "resumo": [
+    "Z = número de prótons; A = prótons + nêutrons; nêutrons = A − Z.",
+    "Cátion de carga +n perdeu n elétrons: elétrons = Z − n. Ânion −n: Z + n.",
+    "Íons com o mesmo número de elétrons são isoeletrônicos (Ca²⁺ e K⁺: 18).",
+    "Grupo 1: metais alcalinos (Li, Na, K…); grupo 2: alcalino-terrosos (Be, Mg, Ca, Sr, Ba).",
+    "Grupo 17: halogênios (F, Cl, Br, I); grupo 18: gases nobres.",
+    "O raio atômico aumenta ao descer no grupo e diminui da esquerda para a direita."
+   ]
+  },
+  "Funções inorgânicas e nox": {
+   "disciplina": "Química",
+   "questoes": 3,
+   "resumo": [
+    "Sais: cátion + ânion com cargas que se anulam (Ca²⁺ + SO₄²⁻ → CaSO₄).",
+    "Fórmula: cátion escrito primeiro (CaCl₂, não Cl₂Ca).",
+    "NOX do O = −2 (em geral); H = +1; soma dos NOX = carga da espécie.",
+    "Ex.: S em SO₄²⁻ = +6; Cl em ClO⁻ = +1.",
+    "Substância simples: um só elemento (Cl₂, O₂); composta: dois ou mais.",
+    "Ácidos liberam H⁺ em água; bases liberam OH⁻."
+   ]
+  },
+  "Ligações e interações": {
+   "disciplina": "Química",
+   "questoes": 4,
+   "resumo": [
+    "Iônica: metal + ametal (transferência de elétrons).",
+    "Covalente: ametal + ametal (compartilhamento), como B–O e C–H.",
+    "Metálica: entre metais.",
+    "Geometria (átomo central): 2 ligantes = linear; 3 sem par livre = trigonal plana; 4 = tetraédrica; 3 + par livre = piramidal; 2 + pares livres = angular.",
+    "Tetraedro e octaedro também são sólidos de Platão.",
+    "Interações: íon-dipolo (íon + molécula polar), dipolo-dipolo, ligação de hidrogênio (H com F, O, N), dipolo induzido."
+   ]
+  },
+  "Misturas e estados físicos": {
+   "disciplina": "Química",
+   "questoes": 4,
+   "resumo": [
+    "Fusão (s→l), solidificação (l→s), vaporização (l→g), condensação (g→l), sublimação (s↔g).",
+    "Orvalho e gotas em superfícies frias: condensação.",
+    "Liofilização: congelamento + sublimação do gelo.",
+    "Decantação: sólido se deposita no fundo pela gravidade.",
+    "Filtração: separa sólido de líquido com filtro.",
+    "Destilação: separa por diferença de ponto de ebulição; centrifugação: acelera a decantação.",
+    "Floculação: produtos químicos agregam a sujeira em flocos (tratamento de água)."
+   ]
+  },
+  "Química ambiental e energia": {
+   "disciplina": "Química",
+   "questoes": 2,
+   "resumo": [
+    "Hidrogênio verde: eletrólise da água com energia renovável.",
+    "Hidrogênio cinza: reforma a vapor do gás natural; marrom: gaseificação do carvão; turquesa: pirólise do metano.",
+    "Combustão do hidrogênio produz só água.",
+    "Biodigestores: fermentação anaeróbica de matéria orgânica gera biogás (metano) e libera energia.",
+    "Metais pesados (Pb, Cd, Hg) são tóxicos e se acumulam nos seres vivos.",
+    "Gases de efeito estufa: CO₂, CH₄; o Acordo de Paris busca reduzir emissões."
+   ]
+  },
+  "Química orgânica": {
+   "disciplina": "Química",
+   "questoes": 7,
+   "resumo": [
+    "Composto orgânico: tem cadeia de carbonos.",
+    "Funções: álcool (OH em C saturado), fenol (OH no anel aromático), amina (N ligado a C), amida (N ligado a C=O), ácido carboxílico (COOH), éster (COO–C), cetona (C=O entre carbonos), aldeído (CHO).",
+    "Aminoácido = amina + ácido carboxílico.",
+    "Sufixos: -ano (simples), -eno (dupla), -ino (tripla). C₂H₄ = eteno; C₂H₂ = etino.",
+    "Numeração em ácidos: o carbono do COOH é o C1.",
+    "Hidrólise de éster: éster + água → álcool + ácido carboxílico.",
+    "Polímeros são formados por monômeros repetidos (PVC, PVAc, PET)."
+   ]
+  },
+  "Radioatividade": {
+   "disciplina": "Química",
+   "questoes": 2,
+   "resumo": [
+    "Radioatividade: emissão espontânea de partículas e radiação por **núcleos instáveis**.",
+    "Alfa (α): 2 prótons + 2 nêutrons; beta (β): elétron vindo do núcleo; gama (γ): onda eletromagnética.",
+    "Descoberta associada a Becquerel e ao casal Curie (rádio e polônio).",
+    "Meia-vida: tempo para metade dos núcleos decair.",
+    "Usos: medicina, datação, geração de energia (baterias de plutônio em sondas)."
+   ]
+  },
+  "Soluções e concentração": {
+   "disciplina": "Química",
+   "questoes": 6,
+   "resumo": [
+    "Concentração comum: $C = \\dfrac{m_{soluto}}{V_{solução}}$ (g/L).",
+    "Porcentagem em massa: $\\dfrac{m_{soluto}}{m_{total}} \\times 100$.",
+    "Massa de soluto = concentração × volume.",
+    "Diluição: a massa de soluto não muda; $C_1 V_1 = C_2 V_2$.",
+    "Osmose: a água passa do meio menos concentrado (hipotônico) para o mais concentrado (hipertônico).",
+    "Em meio hipertônico, a célula perde água e se desidrata."
+   ]
+  },
+  "Termoquímica": {
+   "disciplina": "Química",
+   "questoes": 5,
+   "resumo": [
+    "$\\Delta H < 0$: exotérmica (libera calor); $\\Delta H > 0$: endotérmica.",
+    "Entalpias de formação: $\\Delta H = \\sum H_{produtos} - \\sum H_{reagentes}$ (multiplique pelos coeficientes).",
+    "Substância simples no estado padrão (O₂, C grafite) tem $\\Delta H_f = 0$.",
+    "Lei de Hess: some as etapas; ao inverter uma reação, troque o sinal; ao multiplicar, multiplique o ΔH.",
+    "Valor energético dos alimentos: carboidrato e proteína ≈ 4 kcal/g; lipídio ≈ 9 kcal/g.",
+    "Combustão sempre libera energia."
+   ]
+  },
+  "Calendário e ciclos": {
+   "disciplina": "Raciocínio Lógico",
+   "questoes": 4,
+   "resumo": [
+    "A semana tem 7 dias: avançar $n$ dias = avançar o resto de $n \\div 7$.",
+    "O 1º dia conta como dia 1: o 16º dia está 15 dias depois.",
+    "Eventos que se repetem com períodos diferentes voltam a coincidir no **MMC** dos períodos.",
+    "Escala 12×36 tem ciclo de 48 h (trabalho + descanso).",
+    "Converta tudo para a mesma unidade (horas ou dias) antes do MMC.",
+    "Para voltar no calendário, subtraia o resto da divisão por 7."
+   ]
+  },
+  "Conjuntos e diagramas": {
+   "disciplina": "Raciocínio Lógico",
+   "questoes": 3,
+   "resumo": [
+    "União: $|A \\cup B| = |A| + |B| - |A \\cap B|$.",
+    "Interseção: elementos que estão nos dois conjuntos ao mesmo tempo.",
+    "“Todo A é B” → A dentro de B no diagrama.",
+    "“Algum A é B” → A e B se cruzam.",
+    "“Nenhum A é B” → A e B separados.",
+    "Comece a preencher o diagrama pela interseção e depois pelas partes exclusivas."
+   ]
+  },
+  "Contagem e casa dos pombos": {
+   "disciplina": "Raciocínio Lógico",
+   "questoes": 3,
+   "resumo": [
+    "Princípio da casa dos pombos: $n+1$ objetos em $n$ casas → alguma casa tem 2 ou mais.",
+    "Pense no **pior caso**: quantos itens dá para pegar sem cumprir a condição?",
+    "Para garantir 1 item de um tipo, pegue (itens dos outros tipos) + 1.",
+    "Se cada um recebesse no máximo $k$, o total seria no máximo $n \\cdot k$; se o total é maior, alguém recebe mais que $k$.",
+    "Contagem dupla: some os pares (aluno, tarefa) de dois jeitos e iguale."
+   ]
+  },
+  "Lógica proposicional": {
+   "disciplina": "Raciocínio Lógico",
+   "questoes": 6,
+   "resumo": [
+    "Conectivos: “e” ($\\wedge$), “ou” ($\\vee$), “se…então” ($\\rightarrow$), “se e somente se” ($\\leftrightarrow$).",
+    "Negação de “p e q”: “não p **ou** não q” (De Morgan).",
+    "Negação de “p ou q”: “não p **e** não q”.",
+    "“Se p então q” só é falsa quando p é verdadeira e q é falsa.",
+    "Equivalente de “se p então q”: “se não q então não p” (contrapositiva).",
+    "Dilema: se (p ou r), p → q e r → s, então (q ou s).",
+    "Quantificadores: negação de “todo A é B” é “algum A não é B”."
+   ]
+  },
+  "Raciocínio dedutivo": {
+   "disciplina": "Raciocínio Lógico",
+   "questoes": 9,
+   "resumo": [
+    "Liste as regras e elimine as possibilidades que violam alguma delas.",
+    "Use tabelas ou diagramas para organizar as informações.",
+    "Em balanças, escreva equações (ex.: 3c + 9e = 5c + 3e) e simplifique.",
+    "Em enigmas com símbolos, comece pelas palavras de tamanho único.",
+    "Em problemas de produtos, decomponha os números em fatores possíveis.",
+    "Confirme a resposta testando-a em todas as regras."
+   ]
+  },
+  "Sequências e padrões": {
+   "disciplina": "Raciocínio Lógico",
+   "questoes": 6,
+   "resumo": [
+    "Procure o que muda de um termo para o seguinte: soma, multiplicação, letra, posição, naipe.",
+    "Sequência periódica de período $p$: a posição $n$ é igual à posição do resto de $n \\div p$.",
+    "Repare se a contagem começa em 0 ou em 1.",
+    "Em palavras, observe iniciais, terminações e quantidade de letras.",
+    "Em cartas, teste separadamente o padrão do valor e o do naipe.",
+    "Confira o padrão em pelo menos três termos antes de aplicar."
+   ]
+  }
+ }
+}
