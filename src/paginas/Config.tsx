@@ -4,6 +4,7 @@ import { gerarBackup, lerBackup } from '../lib/backup';
 import { diaLocal } from '../lib/datas';
 import { useStore } from '../estado/Store';
 import { supabase } from '../sync/supabase';
+import { Login } from './Login';
 
 export function Config() {
   const s = useStore();
@@ -105,8 +106,10 @@ export function Config() {
             }}>Sair da conta</button>
           </div>
         </div>
+      ) : supabase ? (
+        <Login />
       ) : (
-        <p className="px-1 text-xs text-slate-400">Modo local: seus dados ficam só neste aparelho. Para sincronizar celular e PC, configure o Supabase (veja SUPABASE.md).</p>
+        <p className="px-1 text-xs text-slate-400">Seus dados ficam salvos neste aparelho. Para levar para outro aparelho, use o backup acima.</p>
       )}
     </div>
   );

@@ -2,7 +2,9 @@ import { useMemo } from 'react';
 import { revisoesVencidas } from '../lib/bloco';
 import { diaLocal, diasEntre, formatarDia } from '../lib/datas';
 import { contarStatus, contarTiposErro, desempenhoPor, estimativaNota, mediaQuestoesPorProva } from '../lib/estatisticas';
+import { faltamParaRelatorio, relatorios } from '../lib/relatorio';
 import { useStore } from '../estado/Store';
+import { RelatorioCem } from '../componentes/RelatorioCem';
 import { Numero } from './Estudo';
 
 const ROTULO_ERRO = { conteudo: 'Conteúdo', interpretacao: 'Interpretação', conta: 'Conta', distracao: 'Distração' } as const;
@@ -37,6 +39,7 @@ export function Painel() {
       erros: contarTiposErro(s.respostas),
       estimativa: estimativaNota(porDisc, s.config.pesos, mediaQuestoesPorProva(provasTreino)),
       respondidas: s.respostas.filter((r) => r.tentativa === 1).length,
+      rels: relatorios(s.respostas, s.banco.questoes),
     };
   }, [s, hoje]);
 
@@ -92,6 +95,22 @@ export function Painel() {
             : <p className="text-sm text-slate-500">Sem respostas ainda.</p>}
         </div>
       </details>
+
+      <div className="space-y-2">
+        <h2 className="px-1 font-semibold">📋 Relatórios a cada 100 questões</h2>
+        {v.rels.length === 0 && (
+          <p className="cartao text-sm text-slate-500">O primeiro relatório sai quando você completar 100 questões (faltam {faltamParaRelatorio(s.respostas)}).</p>
+        )}
+        {[...v.rels].reverse().map((r) => (
+          <details key={r.numero} className="cartao">
+            <summary className="cursor-pointer text-sm">
+              <strong>Questões {(r.numero - 1) * 100 + 1}–{r.numero * 100}</strong>: {r.erros} erros
+              {r.ruins.length ? <span className="text-rose-600 dark:text-rose-400"> · pior em {r.ruins.slice(0, 3).map((d) => d.nome).join(', ')}{r.ruins.length > 3 ? ` e mais ${r.ruins.length - 3}` : ''}</span> : ''}
+            </summary>
+            <div className="mt-3"><RelatorioCem rel={r} /></div>
+          </details>
+        ))}
+      </div>
 
       <p className="text-center text-xs text-slate-400">{v.respondidas} respostas registradas · {s.treino.length} questões no treino</p>
     </div>

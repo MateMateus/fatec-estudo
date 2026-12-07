@@ -1,5 +1,9 @@
 # Passo a passo: conta e sincronização (Supabase + Vercel)
 
+**Isto é opcional.** O site abre direto, sem login, e salva tudo no aparelho. Só faça este passo a passo
+se quiser o mesmo progresso no celular e no PC. Depois de configurar, entre uma vez em **Config →
+Sincronizar celular e PC** em cada aparelho. A sessão fica guardada, então não pede login de novo.
+
 Tempo estimado: 20 minutos. Tudo no plano gratuito.
 Enquanto você não fizer isto, o app funciona em **modo local** (só no aparelho). Seu progresso do modo
 local **não se perde**: no primeiro login ele sobe sozinho para a conta.
@@ -69,7 +73,7 @@ Edite `.env.local` e cole a URL e a chave pública. Depois:
 npm run dev
 ```
 
-Abra o endereço que aparecer, faça login e veja o selo no topo virar **sincronizado**.
+Abra o endereço que aparecer, entre em **Config → Sincronizar celular e PC** e veja o selo no topo virar **sincronizado**.
 O `.env.local` está no `.gitignore`: ele **não** vai para o GitHub.
 
 ## 7. Publicar na Vercel com as variáveis
@@ -81,7 +85,7 @@ O `.env.local` está no `.gitignore`: ele **não** vai para o GitHub.
    - `VITE_SUPABASE_ANON_KEY` = chave pública
 3. **Deployments** → nos três pontinhos do último deploy → **Redeploy** (as variáveis só valem em um
    build novo).
-4. Abra o site no PC e no celular e faça login com o usuário do passo 4. No celular, use
+4. Abra o site no PC e no celular e, em **Config → Sincronizar celular e PC**, entre com o usuário do passo 4. No celular, use
    **Adicionar à tela inicial** para instalar.
 
 ## 8. Como a sincronização funciona no dia a dia

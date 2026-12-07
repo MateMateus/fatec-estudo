@@ -3,7 +3,6 @@ import { useEffect, useState } from 'react';
 import { BrowserRouter, NavLink, Navigate, Route, Routes } from 'react-router-dom';
 import { diaLocal, diasEntre } from './lib/datas';
 import { ProvedorStore, useStore, type Conta } from './estado/Store';
-import { Login } from './paginas/Login';
 import { erroConfiguracao, supabase } from './sync/supabase';
 import { Config } from './paginas/Config';
 import { Estudo } from './paginas/Estudo';
@@ -76,7 +75,7 @@ function Rodape() {
   );
 }
 
-/** Com Supabase configurado, exige login (sessão persistente); sem configuração, modo local. */
+/** Sessão do Supabase, se você tiver entrado (opcional). Sem sessão, o app funciona em modo local. */
 function useConta(): { pronto: boolean; conta: Conta | null } {
   const [estado, setEstado] = useState<{ pronto: boolean; conta: Conta | null }>({ pronto: !supabase, conta: null });
   useEffect(() => {
@@ -95,7 +94,7 @@ function useConta(): { pronto: boolean; conta: Conta | null } {
 export default function App() {
   const { pronto, conta } = useConta();
   if (!pronto) return <div className="flex min-h-screen items-center justify-center text-slate-500">Abrindo…</div>;
-  if (supabase && !conta) return <Login />;
+  // Sem tela de login: o site abre direto. A conta (para sincronizar celular e PC) é opcional, em Config.
   return (
     <BrowserRouter>
       {erroConfiguracao && <p className="bg-rose-600 px-4 py-2 text-center text-sm text-white">{erroConfiguracao} O app está em modo local.</p>}

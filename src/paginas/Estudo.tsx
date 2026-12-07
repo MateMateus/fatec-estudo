@@ -4,6 +4,8 @@ import { novoId } from '../lib/aleatorio';
 import { montarBloco, revisoesVencidas, type ItemBloco } from '../lib/bloco';
 import { diaLocal } from '../lib/datas';
 import { desempenhoPor, errosPorTopico } from '../lib/estatisticas';
+import { faltamParaRelatorio, relatorios } from '../lib/relatorio';
+import { RelatorioCem } from '../componentes/RelatorioCem';
 import type { Confianca, Letra } from '../lib/tipos';
 import { useStore } from '../estado/Store';
 import { usePersistente } from '../estado/persistente';
@@ -41,6 +43,12 @@ export function Estudo() {
   );
   const novas = s.treino.filter((q) => !s.estados.has(q.id)).length;
 
+  // Relatório a cada 100 questões: aparece fora do bloco (no fim dele ou na tela inicial), nunca no meio.
+  const rels = useMemo(() => relatorios(s.respostas, s.banco.questoes), [s.respostas, s.banco.questoes]);
+  const [relVistos, setRelVistos, relCarregado] = usePersistente<number>('relatoriosVistos', 0);
+  const relPendente = relCarregado && rels.length > relVistos ? rels[rels.length - 1] : null;
+  const relatorio = relPendente && <RelatorioCem rel={relPendente} aoFechar={() => setRelVistos(rels.length)} />;
+
   useEffect(() => { setEscolha(null); window.scrollTo({ top: 0 }); }, [bloco?.indice, bloco?.fase]);
 
   const iniciar = () => {
@@ -57,6 +65,7 @@ export function Estudo() {
   if (!carregado) return null;
 
   if (!bloco) {
+    if (relatorio) return relatorio;
     return (
       <div className="space-y-4">
         <div className="cartao">
@@ -73,6 +82,9 @@ export function Estudo() {
           {!vencidas && !novas && (
             <p className="mt-3 text-sm text-slate-500">Nada para hoje: todas as questões já foram vistas e as revisões ainda não venceram. Volte depois! 🎉</p>
           )}
+          <p className="mt-3 text-center text-xs text-slate-500">
+            📋 Faltam {faltamParaRelatorio(s.respostas)} questões para o próximo relatório de erros
+          </p>
         </div>
       </div>
     );
@@ -169,6 +181,8 @@ export function Estudo() {
       />
     );
   }
+
+  if (relatorio) return relatorio;
 
   return (
     <div className="cartao space-y-3 text-center">

@@ -8,7 +8,10 @@ function traduzir(msg: string): string {
   return msg;
 }
 
-/** Login por e-mail e senha (sem link mágico). O usuário é criado no painel do Supabase. */
+/**
+ * Entrar na conta é OPCIONAL: só serve para sincronizar celular e PC.
+ * Login por e-mail e senha (sem link mágico); o usuário é criado no painel do Supabase.
+ */
 export function Login() {
   const [email, setEmail] = useState('');
   const [senha, setSenha] = useState('');
@@ -26,11 +29,11 @@ export function Login() {
   };
 
   return (
-    <div className="flex min-h-screen items-center justify-center p-4">
-      <form onSubmit={entrar} className="cartao w-full max-w-sm space-y-4">
+    <div>
+      <form onSubmit={entrar} className="cartao space-y-4">
         <div>
-          <h1 className="text-xl font-bold text-blue-800 dark:text-blue-300">Estudo Fatec</h1>
-          <p className="text-sm text-slate-500">Entre para sincronizar seu progresso entre o celular e o PC.</p>
+          <h2 className="font-semibold">Sincronizar celular e PC (opcional)</h2>
+          <p className="text-sm text-slate-500">Não precisa para estudar. Entre só se quiser o mesmo progresso nos dois aparelhos.</p>
         </div>
         <div>
           <label className="rotulo" htmlFor="email">E-mail</label>
