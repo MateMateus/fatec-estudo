@@ -98,7 +98,7 @@ export function ProvedorStore({ children, conta = null }: { children: ReactNode;
     espera.current = setTimeout(() => void sincronizarAgora(), 1500);
   }, [conta, sincronizarAgora]);
 
-  // Sincroniza ao abrir, ao voltar para a aba, ao voltar a internet e, se sobrar algo, a cada 2 minutos.
+  // Sincroniza ao abrir, ao voltar para a aba, ao voltar a internet e a cada minuto com a aba aberta.
   useEffect(() => {
     if (!conta || !supabase || !banco) return;
     void sincronizarAgora();
@@ -108,7 +108,8 @@ export function ProvedorStore({ children, conta = null }: { children: ReactNode;
     document.addEventListener('visibilitychange', aoVoltar);
     window.addEventListener('online', aoOnline);
     window.addEventListener('offline', aoOffline);
-    const t = setInterval(async () => { if (await db.contarFila()) void sincronizarAgora(); }, 120000);
+    // A cada minuto com a aba aberta: envia o que sobrou e baixa o que veio do outro aparelho.
+    const t = setInterval(() => { if (document.visibilityState === 'visible') void sincronizarAgora(); }, 60000);
     return () => {
       document.removeEventListener('visibilitychange', aoVoltar);
       window.removeEventListener('online', aoOnline);
