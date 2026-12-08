@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom';
 import { gerarBackup, lerBackup } from '../lib/backup';
 import { diaLocal } from '../lib/datas';
 import { useStore } from '../estado/Store';
-import { supabase } from '../sync/supabase';
+import { loginAutomatico, supabase } from '../sync/supabase';
+import { erroLoginAutomatico } from '../sync/autoLogin';
 import { Login } from './Login';
 
 export function Config() {
@@ -99,15 +100,22 @@ export function Config() {
           {s.status.tipo === 'erro' && <p className="text-sm text-rose-600">Último erro: {s.status.mensagem}</p>}
           <div className="flex flex-col gap-2 sm:flex-row">
             <button className="botao-secundario" onClick={s.sincronizarAgora}>🔄 Sincronizar agora</button>
-            <button className="botao-fantasma" onClick={async () => {
+            {!loginAutomatico && <button className="botao-fantasma" onClick={async () => {
               const pend = s.status.tipo === 'pendente' || s.status.tipo === 'offline' || s.status.tipo === 'erro' ? s.status.pendentes : 0;
               if (pend && !confirm(`Há ${pend} alterações ainda não enviadas. Elas continuam guardadas neste aparelho e sobem quando você entrar de novo. Sair mesmo assim?`)) return;
               await supabase?.auth.signOut();
-            }}>Sair da conta</button>
+            }}>Sair da conta</button>}
           </div>
         </div>
       ) : supabase ? (
-        <Login />
+        <>
+          {loginAutomatico && (
+            <p className={`px-1 text-sm ${erroLoginAutomatico ? 'text-rose-600' : 'text-slate-500'}`}>
+              {erroLoginAutomatico ?? 'Conectando sozinho para sincronizar… (precisa de internet na primeira vez)'}
+            </p>
+          )}
+          <Login />
+        </>
       ) : (
         <p className="px-1 text-xs text-slate-400">Seus dados ficam salvos neste aparelho. Para levar para outro aparelho, use o backup acima.</p>
       )}

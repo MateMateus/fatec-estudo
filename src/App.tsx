@@ -4,6 +4,7 @@ import { BrowserRouter, NavLink, Navigate, Route, Routes } from 'react-router-do
 import { diaLocal, diasEntre } from './lib/datas';
 import { ProvedorStore, useStore, type Conta } from './estado/Store';
 import { erroConfiguracao, supabase } from './sync/supabase';
+import { tentarLoginAutomatico } from './sync/autoLogin';
 import { Config } from './paginas/Config';
 import { Estudo } from './paginas/Estudo';
 import { Painel } from './paginas/Painel';
@@ -81,7 +82,11 @@ function useConta(): { pronto: boolean; conta: Conta | null } {
   useEffect(() => {
     if (!supabase) return;
     const deSessao = (s: Session | null): Conta | null => (s ? { userId: s.user.id, email: s.user.email ?? '' } : null);
-    supabase.auth.getSession().then(({ data }) => setEstado({ pronto: true, conta: deSessao(data.session) }));
+    supabase.auth.getSession().then(({ data }) => {
+      setEstado({ pronto: true, conta: deSessao(data.session) });
+      // Sem sessão: entra sozinho se o login automático estiver configurado (o app já abre em modo local).
+      if (!data.session) void tentarLoginAutomatico();
+    });
     const { data } = supabase.auth.onAuthStateChange((_ev, s) => setEstado((a) => {
       const c = deSessao(s);
       return a.conta?.userId === c?.userId ? { ...a, pronto: true } : { pronto: true, conta: c };

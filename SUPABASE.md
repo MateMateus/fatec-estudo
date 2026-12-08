@@ -83,6 +83,11 @@ O `.env.local` está no `.gitignore`: ele **não** vai para o GitHub.
 2. **Settings → Environment Variables**, adicione as duas, marcando **Production** e **Preview**:
    - `VITE_SUPABASE_URL` = Project URL
    - `VITE_SUPABASE_ANON_KEY` = chave pública
+   - **Opcional, para não ter login em nenhum aparelho:** adicione também
+     `VITE_SYNC_EMAIL` = o e-mail do usuário do passo 4 e `VITE_SYNC_SENHA` = a senha dele.
+     O site entra sozinho na primeira vez que abrir com internet. Atenção: essas duas ficam dentro do
+     código do site publicado, e quem abrir o código consegue ler. Use uma senha que você não usa em
+     nenhum outro lugar.
 3. **Deployments** → nos três pontinhos do último deploy → **Redeploy** (as variáveis só valem em um
    build novo).
 4. Abra o site no PC e no celular e, em **Config → Sincronizar celular e PC**, entre com o usuário do passo 4. No celular, use

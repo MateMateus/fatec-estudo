@@ -33,6 +33,16 @@ export const supabase: SupabaseClient | null =
     ? createClient(URL_SUPABASE, CHAVE, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: false } })
     : null;
 
+/**
+ * Login automático (opcional): se VITE_SYNC_EMAIL e VITE_SYNC_SENHA estiverem definidos, o app entra
+ * sozinho com esse usuário em todo aparelho, sem tela de login.
+ * ATENÇÃO: variáveis VITE_ vão dentro do JavaScript publicado; quem abrir o código do site consegue ler.
+ */
+const EMAIL_AUTO = (import.meta.env.VITE_SYNC_EMAIL as string | undefined)?.trim();
+const SENHA_AUTO = import.meta.env.VITE_SYNC_SENHA as string | undefined;
+export const loginAutomatico: { email: string; senha: string } | null =
+  supabase && EMAIL_AUTO && SENHA_AUTO ? { email: EMAIL_AUTO, senha: SENHA_AUTO } : null;
+
 // ---- conversão app ↔ colunas ----
 const deConfig = (c: Config) => ({ data_prova: c.dataProva, pesos: c.pesos, updated_at: c.updated_at });
 const paraConfig = (r: Record<string, unknown>): Config => ({ dataProva: String(r.data_prova), pesos: (r.pesos ?? {}) as Record<string, number>, updated_at: new Date(String(r.updated_at)).toISOString() });
